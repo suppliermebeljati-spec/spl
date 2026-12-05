@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:30:22",
-  "count": 366,
+  "generated_at": "2026-12-05T15:52:15",
+  "count": 367,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9150,6 +9150,31 @@
       "price": "77500000",
       "image_files": [
         "pintu-klasik-kayu-mahon-gold-leaf-2.jpg"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Mewah dengan Aksen Emas Megah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Mewah dengan Aksen Emas Megah",
+      "sku": "SKF-RQ49NU",
+      "base_sku": "SKF-RQ49NU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Gold Leaf & Natural Wood",
+      "color": "Cokelat Madu & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah ini memancarkan kemewahan abadi, ideal untuk ruang utama bernuansa royal dan elegan.",
+      "extra": "Desain panel ganda dengan ukiran detail dan aksen bingkai emas tebal, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan finishing emas dan panel kaca",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Emas Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-klasik-kayu-jati-ukir-emas.jpg"
       ]
     }
   ]

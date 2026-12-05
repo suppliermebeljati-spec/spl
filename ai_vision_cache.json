@@ -8204,5 +8204,27 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 68.0,
     "from_cache": false
+  },
+  "pintu-klasik-kayu-jati-ukir-emas.jpg::425193::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Mewah dengan Aksen Emas Megah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Gold Leaf & Natural Wood",
+    "color": "Cokelat Madu & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah ini memancarkan kemewahan abadi, ideal untuk ruang utama bernuansa royal dan elegan.",
+    "extra": "Desain panel ganda dengan ukiran detail dan aksen bingkai emas tebal, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah dengan finishing emas dan panel kaca",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Emas Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-klasik-kayu-jati-ukir-emas.jpg",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.9,
+    "from_cache": false
   }
 }
