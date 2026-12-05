@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:js='false' b:version='2' class='v2' lang='id' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+  <head>
+    <meta charset='utf-8'/>
+    <meta content='width=device-width,initial-scale=1' name='viewport'/>
+    <link href='https://blogger.googleusercontent.com' rel='preconnect'/>
+    <link href='https://blogger.googleusercontent.com' rel='dns-prefetch'/>
+    <meta content='#E02866' name='theme-color'/>
+    <title>
+      <b:if cond='data:view.isHomepage'>Sultan Klasik Furniture<b:elseif cond='data:view.isLabelSearch'/>
+      <data:blog.searchLabel/> - Sultan Klasik Furniture<b:elseif cond='data:blog.pageName'/>
+    <data:blog.pageName/> - Sultan Klasik Furniture<b:else/>
+  <data:blog.pageTitle/>
+</b:if>
+</title>
+<b:if cond='data:view.isArchive or data:blog.searchQuery or data:view.isError'>
+<meta content='noindex,follow' name='robots'/>
+<b:else/>
+<meta content='index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1' name='robots'/>
+</b:if>
+<!-- Meta Description Khusus Google Search (Unik per Halaman) -->
+<b:if cond='data:view.isHomepage'>
+<b:if cond='data:blog.metaDescription'>
+<meta expr:content='data:blog.metaDescription' name='description'/>
+<b:else/>
+<meta content='Sultan Klasik Furniture Jepara menjual furniture klasik mewah kayu jati dan mahoni untuk kamar tidur, ruang tamu, dan ruang makan. Pesan custom harga pengrajin (Rp).' name='description'/>
+</b:if>
+<b:elseif cond='data:view.isLabelSearch'/>
+<meta expr:content='&quot;Katalog &quot; + data:blog.searchLabel + &quot; kayu jati dan mahoni asli pengrajin Jepara dari Sultan Klasik Furniture. Bisa custom ukuran, model, dan finishing mewah.&quot;' name='description'/>
+<b:elseif cond='data:view.description'/>
+<meta expr:content='data:view.description' name='description'/>
+<b:elseif cond='data:blog.pageName'/>
+<meta expr:content='data:blog.pageName + &quot; kayu jati dan mahoni asli Jepara dari Sultan Klasik Furniture. Cek detail ukuran, warna finishing, dan info harga Rupiah langsung dari pengrajin.&quot;' name='description'/>
+<b:else/>
+<meta content='Katalog mebel dan furniture klasik kayu jati dan mahoni asli pengrajin Jepara dari Sultan Klasik Furniture.' name='description'/>
+</b:if>
+<link expr:href='data:blog.canonicalUrl' rel='canonical'/>
+<link expr:href='data:blog.canonicalUrl' hreflang='id' rel='alternate'/>
+<!-- Open Graph & Twitter Cards (Deskripsi & Judul Berbeda dari Meta Description Google) -->
+<meta content='Sultan Klasik Furniture' property='og:site_name'/>
+<meta content='id_ID' property='og:locale'/>
+<meta expr:content='data:blog.canonicalUrl' property='og:url'/>
+<meta expr:content='data:view.isSingleItem and data:view.isPost ? &quot;article&quot; : &quot;website&quot;' property='og:type'/>
+<b:if cond='data:view.isHomepage'>
+<meta content='Furniture Klasik Mewah Jepara Jati &amp; Mahoni | Sultan Klasik Furniture' property='og:title'/>
+<meta content='Furniture Klasik Mewah Jepara Jati &amp; Mahoni | Sultan Klasik Furniture' name='twitter:title'/>
+<meta content='Intip koleksi foto furniture klasik mewah untuk kamar tidur, ruang tamu, dan ruang makan buatan pengrajin Jepara. Bisa pesan custom dan kirim seluruh Indonesia.' property='og:description'/>
+<meta content='Intip koleksi foto furniture klasik mewah untuk kamar tidur, ruang tamu, dan ruang makan buatan pengrajin Jepara. Bisa pesan custom dan kirim seluruh Indonesia.' name='twitter:description'/>
+<b:elseif cond='data:view.isLabelSearch'/>
+<meta expr:content='&quot;Galeri &quot; + data:blog.searchLabel + &quot; Jepara | Sultan Klasik Furniture&quot;' property='og:title'/>
+<meta expr:content='&quot;Galeri &quot; + data:blog.searchLabel + &quot; Jepara | Sultan Klasik Furniture&quot;' name='twitter:title'/>
+<meta expr:content='&quot;Jelajahi galeri foto dan inspirasi &quot; + data:blog.searchLabel + &quot; buatan tangan pengrajin Jepara. Konsultasi desain dan harga langsung via WhatsApp.&quot;' property='og:description'/>
+<meta expr:content='&quot;Jelajahi galeri foto dan inspirasi &quot; + data:blog.searchLabel + &quot; buatan tangan pengrajin Jepara. Konsultasi desain dan harga langsung via WhatsApp.&quot;' name='twitter:description'/>
+<b:elseif cond='data:blog.pageName'/>
+<meta expr:content='data:blog.pageName + &quot; | Galeri Sultan Klasik Furniture Jepara&quot;' property='og:title'/>
+<meta expr:content='data:blog.pageName + &quot; | Galeri Sultan Klasik Furniture Jepara&quot;' name='twitter:title'/>
+<meta expr:content='&quot;Lihat galeri foto lengkap dan detail &quot; + data:blog.pageName + &quot; dari Sultan Klasik Furniture Jepara. Bisa pesan ukuran custom sesuai ruangan Anda.&quot;' property='og:description'/>
+<meta expr:content='&quot;Lihat galeri foto lengkap dan detail &quot; + data:blog.pageName + &quot; dari Sultan Klasik Furniture Jepara. Bisa pesan ukuran custom sesuai ruangan Anda.&quot;' name='twitter:description'/>
+<b:else/>
+<meta expr:content='data:blog.pageTitle' property='og:title'/>
+<meta expr:content='data:blog.pageTitle' name='twitter:title'/>
+<meta content='Jelajahi galeri foto furniture jati dan mahoni klasik buatan pengrajin Jepara. Konsultasi pesanan custom via WhatsApp.' property='og:description'/>
+<meta content='Jelajahi galeri foto furniture jati dan mahoni klasik buatan pengrajin Jepara. Konsultasi pesanan custom via WhatsApp.' name='twitter:description'/>
+</b:if>
+<meta content='summary_large_image' name='twitter:card'/>
+<b:if cond='data:view.featuredImage'>
+<meta expr:content='resizeImage(data:view.featuredImage, 1200)' property='og:image'/>
+<meta content='1200' property='og:image:width'/>
+<meta content='image/webp' property='og:image:type'/>
+<meta expr:content='(data:blog.pageName ?: &quot;Sultan Klasik Furniture&quot;) + &quot; Furniture Jepara&quot;' property='og:image:alt'/>
+<meta expr:content='resizeImage(data:view.featuredImage, 1200)' name='twitter:image'/>
+<meta expr:content='(data:blog.pageName ?: &quot;Sultan Klasik Furniture&quot;) + &quot; Furniture Jepara&quot;' name='twitter:image:alt'/>
+<b:else/>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp' property='og:image'/>
+<meta content='1200' property='og:image:width'/>
+<meta content='image/webp' property='og:image:type'/>
+<meta content='Ruang tamu klasik mewah dengan sofa ukir dan wall panel bermolding emas Sultan Klasik Furniture Jepara' property='og:image:alt'/>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp' name='twitter:image'/>
+<meta content='Ruang tamu klasik mewah dengan sofa ukir dan wall panel bermolding emas Sultan Klasik Furniture Jepara' name='twitter:image:alt'/>
+</b:if>
+<!-- Preload LCP Image 1-to-1 -->
+<b:if cond='data:view.isHomepage'>
+<link as='image' fetchpriority='high' href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp' imagesizes='(max-width:900px) 100vw, 56vw' imagesrcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp 800w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp 1200w' rel='preload'/>
+</b:if>
+<b:if cond='data:view.isPost and data:view.featuredImage'>
+<link as='image' expr:href='resizeImage(data:view.featuredImage, 600)' expr:imagesrcset='resizeImage(data:view.featuredImage, 480) + &quot; 480w, &quot; + resizeImage(data:view.featuredImage, 600) + &quot; 600w, &quot; + resizeImage(data:view.featuredImage, 1200) + &quot; 1200w&quot;' fetchpriority='high' imagesizes='(max-width:760px) 92vw, 600px' rel='preload'/>
+</b:if>
+<meta content='ID-JT' name='geo.region'/>
+<meta content='Jepara' name='geo.placename'/>
+<link expr:href='data:blog.homepageUrl + &quot;feeds/posts/default&quot;' rel='alternate' title='Sultan Klasik Furniture' type='application/atom+xml'/>
+<b:if cond='data:view.isHomepage'>
+<!-- Sesuaikan rentang priceRange (Rp) di bawah ini bila diperlukan -->
+<script type='application/ld+json'>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;WebSite&quot;,&quot;@id&quot;:&quot;<data:blog.homepageUrl.canonical/>#website&quot;,&quot;url&quot;:&quot;<data:blog.homepageUrl.canonical/>&quot;,&quot;name&quot;:&quot;Sultan Klasik Furniture&quot;,&quot;inLanguage&quot;:&quot;id-ID&quot;,&quot;potentialAction&quot;:{&quot;@type&quot;:&quot;SearchAction&quot;,&quot;target&quot;:&quot;<data:blog.homepageUrl.canonical/>search?q={search_term_string}&quot;,&quot;query-input&quot;:&quot;required name=search_term_string&quot;}},{&quot;@type&quot;:&quot;FurnitureStore&quot;,&quot;@id&quot;:&quot;<data:blog.homepageUrl.canonical/>#org&quot;,&quot;name&quot;:&quot;Sultan Klasik Furniture&quot;,&quot;url&quot;:&quot;<data:blog.homepageUrl.canonical/>&quot;,&quot;image&quot;:&quot;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp&quot;,&quot;logo&quot;:&quot;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBwto65U_cu_wAd9bdWQmAl-iUmp0ZvZFj03IiWnrql_rYDTG-Vov1ApOMEc51kyFxZFj0rM13wGVlm_tBHm48rZF80viNGRwYjlyJPwIqaCpB5j-uUzCODIb5Fr9zd0Nj4np0l20H52G/s320/sultan+furniture+logo.webp&quot;,&quot;telephone&quot;:&quot;+6281229909657&quot;,&quot;currenciesAccepted&quot;:&quot;IDR&quot;,&quot;priceRange&quot;:&quot;Rp 1.500.000 - Rp 150.000.000&quot;,&quot;paymentAccepted&quot;:&quot;Transfer Bank, Tunai&quot;,&quot;description&quot;:&quot;Furniture klasik mewah kayu jati dan mahoni buatan pengrajin Jepara untuk kamar tidur, ruang tamu, ruang makan, villa, dan hotel.&quot;,&quot;address&quot;:{&quot;@type&quot;:&quot;PostalAddress&quot;,&quot;addressLocality&quot;:&quot;Jepara&quot;,&quot;addressRegion&quot;:&quot;Jawa Tengah&quot;,&quot;addressCountry&quot;:&quot;ID&quot;},&quot;areaServed&quot;:{&quot;@type&quot;:&quot;Country&quot;,&quot;name&quot;:&quot;Indonesia&quot;}}]}</script>
+</b:if>
+<b:skin><![CDATA[]]></b:skin>
+<style>:root{--wine:#1B5620;--wine2:#29702B;--leaf:#7CE622;--leaf-bright:#97F43B;--leaf-d:#26731A;--forest-ink:#143B17;--ivory:#FFF6F9;--card:#FFFFFF;--ink:#1D4420;--muted:#4A684B;--line:#FBC2D7;--pink:#FF5C91;--pink2:#FFE0EC;--berry:#E02866;--gg:linear-gradient(135deg,#FF5A8F 0%,#DE2462 100%);--w:1200px;--serif:Georgia,&#39;Times New Roman&#39;,serif;--sans:system-ui,-apple-system,&#39;Segoe UI&#39;,Roboto,Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#FFF5F9 0%,#FFF9FB 46%,#F2FDE6 100%);color:var(--ink);font:16px/1.7 var(--sans);-webkit-text-size-adjust:100%}a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}h1,h2,h3,h4,h5,h6,p{margin-top:0}h1,h2,h3,h4,h5,h6{font-family:var(--serif);font-weight:400;color:var(--wine);line-height:1.22;text-wrap:balance}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:20px}h4{font-size:18px}h5,h6{font-size:16px}:focus-visible{outline:2px solid var(--berry);outline-offset:3px}.skip{position:absolute;left:-999px;top:0;z-index:99;padding:8px 12px;background:#FFF5F9}.skip:focus{left:8px}.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}.header{background:linear-gradient(90deg,#FFFFFF 0%,#FFF0F6 60%,#EEFCDE 100%);border-bottom:3px solid var(--leaf);box-shadow:0 6px 22px rgba(224,40,102,.08)}.header .wrap{display:flex;align-items:center;gap:20px;min-height:76px}.brand-logo{display:block;width:200px;height:50px;object-fit:contain}.nav{display:flex;align-items:center;gap:4px;margin:0 auto;font-size:14px;color:var(--wine2)}.nav a{padding:8px 14px;border-radius:22px;white-space:nowrap;font-weight:500;transition:background .2s,color .2s}.nav a:hover{color:var(--berry);background:#FFE6F0}.nav a.on{background:var(--gg);color:#FFFFFF;font-weight:700;box-shadow:0 4px 14px rgba(222,36,98,.3)}.search{display:flex}.search input{width:170px;height:42px;padding:0 16px;border:1.5px solid var(--leaf);border-right:0;border-radius:22px 0 0 22px;background:#FFFFFF;color:var(--ink);font:14px var(--sans)}.search button{height:42px;padding:0 18px;border:0;border-radius:0 22px 22px 0;background:linear-gradient(135deg,#2B7E20,#1B5620);color:#FFFFFF;font:700 14px var(--sans);cursor:pointer}.button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:0 28px;border:1.5px solid var(--leaf-bright);border-radius:30px;background:var(--gg);color:#FFFFFF;font-size:15px;font-weight:700;box-shadow:0 8px 22px rgba(222,36,98,.3);cursor:pointer;transition:transform .2s,box-shadow .2s,filter .2s}.button:hover{filter:brightness(1.05);transform:translateY(-2px);box-shadow:0 10px 26px rgba(222,36,98,.38)}.button-dark{background:linear-gradient(135deg,#2B7E20,#1B5620);border-color:var(--leaf);color:#FFFFFF;box-shadow:none}.button-line{background:rgba(255,255,255,.92);border:1.5px solid var(--berry);color:var(--berry);box-shadow:0 4px 14px rgba(224,40,102,.12)}.button-line:hover{background:var(--berry);color:#FFFFFF}.eyebrow{color:var(--berry);font:italic 15px var(--serif);font-weight:700;letter-spacing:.01em}.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#FFB3CD 0%,#FFE0EC 38%,#FFF8FA 62%,#E0FCBA 100%)}.hero-inner{position:relative;z-index:1;min-height:540px;display:flex;align-items:center}.hero-text{max-width:540px;padding:64px 0}.hero h1{margin:0 0 12px;font-size:clamp(32px,5vw,65px);line-height:1.02;letter-spacing:-.025em;color:#069311}.hero-sub{margin:0 0 16px;color:#A6194B;font:italic clamp(20px,2.4vw,27px)/1.32 var(--serif);text-wrap:balance}.hero-copy{max-width:485px;margin:0 0 28px;color:var(--forest-ink);font-size:16.5px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-art{position:absolute;top:0;right:0;bottom:0;width:56%}.hero-art picture,.hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% center}.hero-art img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}.feat{background:linear-gradient(90deg,#FFFFFF 0%,#FFF2F7 50%,#F1FDE2 100%);border-top:2.5px solid var(--leaf);border-bottom:1px solid #e50909}.feat ul{max-width:var(--w);margin:auto;padding:0 24px;display:grid;grid-template-columns:repeat(5,1fr);list-style:none}.feat li{display:flex;align-items:center;justify-content:center;gap:12px;padding:20px 8px;border-left:1px solid #e50909;color:var(--muted);font-size:13px;line-height:1.35}.feat li:first-child{border-left:0}.feat strong{display:block;color:var(--wine);font:15px var(--serif)}.feat svg{flex:0 0 30px;width:30px;height:30px;fill:none;stroke:var(--berry);stroke-width:1.6}.section{max-width:var(--w);margin:auto;padding:52px 24px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px;padding-bottom:16px;border-bottom:1.5px solid #e50909}.section-head h2{margin:4px 0 0}.section-head p{max-width:440px;margin:0;color:var(--muted);font-size:15px}.coll-sec{background:linear-gradient(180deg,#FFD8E7 0%,#FFF5F9 52%,#EAFCDA 100%)}.coll-sec .section{padding-bottom:44px}.coll-sec,#produk.home-grid,.story,#sketsa-3d,.cta,.site-footer,.desc{content-visibility:auto;contain-intrinsic-size:auto 500px}.title-orn{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 12px}.title-orn h2{margin:0;text-align:center}.title-orn:before,.title-orn:after{content:&#39;&#39;;flex:1;max-width:200px;height:2.5px;border-radius:2px;background:linear-gradient(90deg,var(--leaf),var(--pink))}.coll-sub{max-width:660px;margin:0 auto 28px;text-align:center;color:var(--muted);font-size:15.5px}.coll{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}.coll-card{display:flex;flex-direction:column;overflow:hidden;border:1.5px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 10px 26px rgba(224,40,102,.11);transition:transform .25s,box-shadow .25s,border-color .25s}.coll-card:hover{transform:translateY(-4px);border-color:var(--leaf);box-shadow:0 14px 32px rgba(124,230,34,.22)}.coll-card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.coll-card-body{flex:1;padding:18px 20px 22px;border-top:3px solid var(--leaf)}.coll-card h3{margin:0 0 6px;font-size:21px;line-height:1.25;color:var(--wine)}.coll-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}#produk{max-width:var(--w);margin:auto;padding:34px 24px 48px}#produk.single{padding-top:28px}#main .widget{margin:0}.blog-posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.blog-card{min-width:0;overflow:hidden;border:1.5px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 8px 24px rgba(224,40,102,.09);transition:transform .25s,box-shadow .25s,border-color .25s}.blog-card:hover{transform:translateY(-4px);border-color:var(--leaf);box-shadow:0 16px 34px rgba(224,40,102,.18)}.blog-card-link{display:flex;flex-direction:column;height:100%}.blog-card-media{aspect-ratio:1/1;overflow:hidden;background:#FFE8F1}.blog-card-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.blog-card:hover img{transform:scale(1.04)}.product-placeholder{display:grid;height:100%;place-items:center;color:var(--muted);font-size:13px}.blog-card-copy{flex:1;display:flex;flex-direction:column;padding:16px 18px 20px;border-top:3px solid var(--leaf)}.blog-card h2,.blog-card h3{margin:0 0 4px;font-size:19px;line-height:1.32}.blog-card-link:hover h2,.blog-card-link:hover h3{color:var(--berry)}.archive-title{margin:0 0 28px;font-size:clamp(30px,4.5vw,46px)}.blog-pager{display:flex;justify-content:space-between;gap:16px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}.blog-pager a{padding:10px 20px;border:1.5px solid var(--leaf);border-radius:24px;background:#FFFFFF;color:var(--wine);font-size:14px;font-weight:700}.blog-pager a:hover{background:var(--gg);border-color:var(--berry);color:#FFFFFF}.breadcrumbs{margin-bottom:20px;color:var(--muted);font-size:14px}.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}.breadcrumbs li{display:inline-flex;align-items:center;gap:6px}.breadcrumbs li+li:before{content:&#39;/&#39;;color:var(--berry)}.breadcrumbs a{color:var(--leaf-d);text-decoration:underline}.pdp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:start}.gal{position:sticky;top:16px;min-width:0}.gal-main{position:relative;aspect-ratio:16/9;overflow:hidden;border:1.5px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 10px 26px rgba(224,40,102,.1)}.gal-main img{display:block;width:100%;height:100%;object-fit:contain}.gal-btn{position:absolute;top:50%;width:44px;height:44px;transform:translateY(-50%);border:1.5px solid var(--leaf);border-radius:50%;background:rgba(27,86,32,.9);color:#FFFFFF;font-size:22px;cursor:pointer}.gal-prev{left:10px}.gal-next{right:10px}.gal-btn[hidden]{display:none}.gal-thumbs{display:flex;gap:8px;min-height:76px;margin-top:10px;overflow-x:auto}.gal-thumbs button{flex:0 0 72px;height:72px;padding:0;border:2px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden;cursor:pointer}.gal-thumbs button[aria-current=true]{border-color:var(--berry)}.gal-thumbs img{display:block;width:100%;height:100%;object-fit:cover}.summary h1{margin:0 0 12px;font-size:clamp(28px,4vw,42px);letter-spacing:-.01em}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.chips a{padding:5px 14px;border:1.5px solid var(--leaf);border-radius:20px;background:#F3FDE6;color:var(--wine);font-size:13px;font-weight:600}.chips a:hover{background:var(--gg);border-color:var(--berry);color:#FFFFFF}.lead{margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line);color:var(--muted)}.buy{display:flex;flex-wrap:wrap;gap:8px}.buy .button{flex:0 1 auto}.desc{margin-top:36px;padding-top:8px;border-top:2.5px solid var(--leaf)}.desc h2{margin:20px 0 18px}.desc .post-body{max-width:none}.post-body{max-width:860px;color:#1D4420;font-size:17px;line-height:1.8;overflow-wrap:anywhere}.post-body img{display:block;margin:0 auto 20px;border:1.5px solid var(--line);border-radius:14px;background:#FFE8F1}.post-body h2,.post-body h3,.post-body h4{margin:1.5em 0 .5em}.post-body ul,.post-body ol{padding-left:24px}.post-body a{color:var(--berry);text-decoration:underline}.post-body&gt;.pdp-lead{display:none}.post-body table.pdp-spec{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:15px;line-height:1.6}.post-body details.pdp-more{margin:18px 0;padding:14px 18px;border:1px solid #d9ccb8;background:#fcfaf5;border-radius:10px}.post-body details.pdp-more summary{cursor:pointer;font-weight:700;color:var(--wine);list-style:none}.post-body details.pdp-more summary::-webkit-details-marker{display:none}.post-body details.pdp-more summary:before{content:'+ ';color:var(--berry);font-weight:700}.post-body details.pdp-more[open] summary:before{content:'- '}.page-article{max-width:860px;margin:auto}.page-article h1{margin-bottom:20px;font-size:clamp(30px,5vw,48px)}.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;padding:12px 22px;border:1.5px solid var(--leaf-bright);border-radius:30px;background:var(--gg);color:#FFFFFF;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(222,36,98,.36)}.story{background:linear-gradient(130deg,#FFD4E4 0%,#FFF4F8 50%,#E2FBC7 100%)}.story-inner{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.story h2{max-width:540px;margin:8px 0 14px}.story-copy{max-width:520px;margin-bottom:20px;color:#245026}.story-link{display:inline-flex;align-items:center;gap:6px;color:var(--berry);font-weight:700;text-decoration:underline}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.story-tile{padding:20px;border:1px solid var(--line);border-top:3px solid var(--leaf);border-radius:18px;background:var(--card);box-shadow:0 8px 20px rgba(224,40,102,.08)}.story-tile h3{margin:0 0 6px;font-size:19px}.story-tile p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}.sketch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.sketch-card{display:flex;flex-direction:column;overflow:hidden;border:1.5px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 10px 26px rgba(224,40,102,.1);transition:transform .25s,border-color .25s}.sketch-card:hover{transform:translateY(-4px);border-color:var(--leaf)}.sketch-media{aspect-ratio:4/3;overflow:hidden;background:#FFE8F1}.sketch-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.sketch-card:hover .sketch-media img{transform:scale(1.03)}.sketch-body{flex:1;padding:18px 20px 22px;border-top:3px solid var(--leaf)}.sketch-body h3{margin:0 0 8px;font-size:20px;line-height:1.3}.sketch-body p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}.sketch-cta{margin-top:30px;text-align:center}.cta{padding:56px 24px;background:linear-gradient(125deg,#FFB0CC 0%,#FFE1EC 48%,#CEF99B 100%);border-top:2.5px solid var(--leaf);text-align:center}.cta h2{max-width:720px;margin:0 auto 12px;color:var(--forest-ink)}.cta p{max-width:580px;margin:0 auto 26px;color:var(--forest-ink);font-size:16px}.cta .hero-actions{justify-content:center}.site-footer{background:linear-gradient(135deg,#174D1B 0%,#236B27 58%,#1A5220 100%);border-top:4px solid var(--leaf-bright);color:#FFF5F8}.footer-main{max-width:var(--w);margin:auto;padding:44px 24px 30px;display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:36px}.footer-brand{color:#FFFFFF;font:26px var(--serif)}.footer-note{max-width:340px;margin:8px 0 18px;color:#E6F9D8;font-size:14px}.site-footer h2{margin:0 0 10px;color:#B2F763;font-size:18px}.site-footer ul{margin:0;padding:0;list-style:none}.site-footer li a{display:block;padding:6px 0;color:#FFE6F0;font-size:14px}.site-footer li a:hover{color:#B2F763;text-decoration:underline}.copy{max-width:var(--w);margin:auto;padding:16px 24px 24px;border-top:1px solid rgba(151,244,59,.3);color:#DAF2CE;font-size:13px}@media(max-width:1000px){.nav{display:flex;order:3;flex:0 0 100%;width:100%;margin:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.search{order:2}.header .wrap{justify-content:space-between;flex-wrap:wrap}.coll{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.feat ul{grid-template-columns:repeat(3,1fr)}.feat li:nth-child(4){border-left:0}.blog-posts{grid-template-columns:repeat(3,1fr)}.pdp{grid-template-columns:1fr;gap:26px}.gal{position:static}.footer-main{grid-template-columns:1fr 1fr}.footer-main&gt;div:first-child{grid-column:1/-1}.story-inner{gap:32px}}@media(max-width:900px){.hero-inner{min-height:0}.hero-text{max-width:none;padding:44px 0 28px}.hero-art{position:relative;width:100%;height:280px}.hero-art img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%);mask-image:linear-gradient(180deg,transparent,#000 22%)}}@media(max-width:760px){.header .wrap{flex-wrap:wrap;gap:10px;min-height:0;padding-top:10px;padding-bottom:10px}.brand-logo{width:clamp(120px,38vw,150px);height:auto}.search{min-width:0}.search input{width:clamp(84px,26vw,130px);height:40px}.search button{height:40px;padding:0 12px}.nav{gap:2px}.nav a{padding:7px 10px;font-size:13px}.section{padding:38px 18px}.wrap,.feat ul,.footer-main,.copy{padding-left:18px;padding-right:18px}#produk{padding:24px 18px 36px}.section-head{align-items:flex-start;flex-direction:column;gap:8px}.feat ul{grid-template-columns:repeat(2,1fr);padding:0 10px}.feat li{justify-content:flex-start;border-left:0}.feat li:last-child{grid-column:1/-1;justify-content:center}.coll{grid-template-columns:1fr;gap:16px}.coll-card-body{padding:14px 16px 18px}.coll-card h3{font-size:18px}.hero-actions .button{flex:1 1 165px;min-height:44px;padding:0 16px}.title-orn:before,.title-orn:after{display:none}.blog-posts{grid-template-columns:repeat(2,1fr);gap:14px}.blog-card-copy{padding:12px 12px 16px}.blog-card h2,.blog-card h3{font-size:15.5px}.sketch-grid,.story-inner{grid-template-columns:1fr;gap:16px}.footer-main{grid-template-columns:1fr;padding-top:34px}.post-body{font-size:16px}}@media(max-width:380px){.story-grid{grid-template-columns:1fr}.blog-card-copy{padding:10px}.blog-card h2,.blog-card h3{font-size:14.5px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blog-card-media img,.sketch-media img,.coll-card,.blog-card,.sketch-card,.button{transition:none}}</style>
+</head>
+<body>
+<a class='skip' href='#produk'>Lompat ke konten</a>
+<header class='header'>
+<div class='wrap'>
+<a aria-label='Beranda Sultan Klasik Furniture' expr:href='data:blog.homepageUrl'>
+<img alt='Sultan Klasik Furniture' class='brand-logo' decoding='async' height='50' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBwto65U_cu_wAd9bdWQmAl-iUmp0ZvZFj03IiWnrql_rYDTG-Vov1ApOMEc51kyFxZFj0rM13wGVlm_tBHm48rZF80viNGRwYjlyJPwIqaCpB5j-uUzCODIb5Fr9zd0Nj4np0l20H52G/s320/sultan+furniture+logo.webp' width='200'/>
+</a>
+<nav aria-label='Navigasi utama' class='nav'>
+<a expr:class='data:view.isHomepage ? &quot;on&quot; : &quot;&quot;' expr:href='data:blog.homepageUrl'>Beranda</a>
+<a expr:href='data:blog.homepageUrl + &quot;#koleksi&quot;'>Furniture</a>
+<a href='/p/hubungi-kami.html'>Kontak Kami</a>
+<a href='/p/mengenai-kami.html'>Tentang Kami</a>
+</nav>
+<form action='/search' class='search' method='get' role='search'>
+<input aria-label='Cari produk' name='q' placeholder='Cari produk' type='search'/>
+<button type='submit'>Cari</button>
+</form>
+</div>
+</header>
+<b:if cond='data:view.isHomepage'>
+<section class='hero'>
+<div class='wrap hero-inner'>
+<div class='hero-text'>
+<h1>Sultan Klasik Furniture</h1>
+<p class='hero-sub'>Sentuhan Mewah Bak Istana yang Membuat Setiap Tamu Jatuh Cinta Seketika</p>
+<p class='hero-copy'>Rasakan kebanggaan memiliki rumah yang tampak begitu anggun, hangat, dan berkelas. Setiap ukiran kayu jati dan mahoni kami dipahat halus oleh tangan pengrajin terbaik Jepara, lalu disesuaikan ukuran dan warnanya khusus untuk ruangan impian Anda.</p>
+<div class='hero-actions'>
+  <a class='button' href='#produk'>Lihat Koleksi Mewah &#8594;</a>
+  <a class='button button-line' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20konsultasi%20desain%20dan%20tanya%20harga%20(Rp)' rel='noopener noreferrer nofollow'>Konsultasi Sekarang Juga</a>
+</div>
+</div>
+</div>
+<div class='hero-art'>
+<picture>
+  <source sizes='(max-width:900px) 100vw, 56vw' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp 800w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp 1200w' type='image/webp'/>
+  <img alt='Ruang tamu klasik mewah dengan sofa ukir dan wall panel pink bermolding emas' decoding='async' fetchpriority='high' height='675' loading='eager' sizes='(max-width:900px) 100vw, 56vw' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp 800w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w1200-rw/ruang-tamu-sultan.webp 1200w' width='1200'/>
+</picture>
+</div>
+</section>
+<div class='feat'>
+<ul>
+<li>
+<svg aria-hidden='true' viewBox='0 0 32 32'>
+  <path d='M8 6h16l5 7-13 14L3 13zM3 13h26M12 6l4 21M20 6l-4 21'/>
+</svg>
+<div>
+  <strong>Jati &amp; Mahoni Pilihan</strong>Awet indah puluhan tahun</div>
+</li>
+<li>
+<svg aria-hidden='true' viewBox='0 0 32 32'>
+  <path d='M5 8h22M7 8v3h18V8M10 11v14M16 11v14M22 11v14M6 25h20v3H6z'/>
+</svg>
+<div>
+  <strong>Ukiran Tangan Halus</strong>Detail 3D mewah dan hidup</div>
+</li>
+<li>
+<svg aria-hidden='true' viewBox='0 0 32 32'>
+  <path d='M3 14l6-5 6 3 6-3 8 6-6 8-4-3-3 3-5-3-4 3z'/>
+</svg>
+<div>
+  <strong>Sketsa 3D Tangan</strong>Lihat desain sebelum dibuat</div>
+</li>
+<li>
+<svg aria-hidden='true' viewBox='0 0 32 32'>
+  <circle cx='16' cy='16' r='12'/>
+  <path d='M4 16h24M16 4c-6 6-6 18 0 24M16 4c6 6 6 18 0 24'/>
+</svg>
+<div>
+  <strong>Kirim Seluruh Indonesia</strong>Aman langsung dari Jepara</div>
+</li>
+<li>
+<svg aria-hidden='true' viewBox='0 0 32 32'>
+  <path d='M16 3l11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7z'/>
+  <path d='M11 16l4 4 7-8'/>
+</svg>
+<div>
+  <strong>Custom Warna &amp; Ukuran</strong>Serasi sempurna di rumah Anda</div>
+</li>
+</ul>
+</div>
+<section aria-labelledby='categories-title' class='coll-sec' id='koleksi'>
+<div class='section'>
+<div class='title-orn'>
+<h2 id='categories-title'>Wujudkan Ruangan Cantik dan Bergaya Klasik Mewah yang Selalu Anda Impikan</h2>
+</div>
+<p class='coll-sub'>Setiap sudut rumah menyimpan cerita kemewahan pemiliknya. Dari kamar tidur yang memanjakan istirahat hingga ruang tamu yang memikat setiap tamu, kami siap merancangnya penuh ketelitian dari kayu jati dan mahoni bergaya klasik Jepara.</p>
+<div class='coll'>
+<!-- GANTI_GAMBAR_KAMAR_TIDUR: ganti URL gambar di bawah ini dengan foto Set Kamar Tidur klasik Anda (w320-rw & w480-rw) -->
+<article class='coll-card'>
+  <picture>
+    <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQBZgz-42tJRVBDjtmaGNAoZMc5ePhNkqFFrWGvHBKsGPOa5x4YYUlbqABHky7W-flgKWtaNUKqBrHthY7ACARovpYT3eMDrPvCr-bY-noLx8AfprQoz9t-wEnLLaiinCZoBvtJ-YFWF8TnvAnLmwnUJD6IJu8fDjzpPSXNEwRCmUzDU3RXTQT1lt7swP/s1600/kamar-tidur.jpg 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQBZgz-42tJRVBDjtmaGNAoZMc5ePhNkqFFrWGvHBKsGPOa5x4YYUlbqABHky7W-flgKWtaNUKqBrHthY7ACARovpYT3eMDrPvCr-bY-noLx8AfprQoz9t-wEnLLaiinCZoBvtJ-YFWF8TnvAnLmwnUJD6IJu8fDjzpPSXNEwRCmUzDU3RXTQT1lt7swP/s1600/kamar-tidur.jpg 800w' type='image/webp'/>
+    <img alt='Furniture kamar tidur klasik mewah ukiran Jepara Sultan Klasik Furniture' decoding='async' height='300' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQBZgz-42tJRVBDjtmaGNAoZMc5ePhNkqFFrWGvHBKsGPOa5x4YYUlbqABHky7W-flgKWtaNUKqBrHthY7ACARovpYT3eMDrPvCr-bY-noLx8AfprQoz9t-wEnLLaiinCZoBvtJ-YFWF8TnvAnLmwnUJD6IJu8fDjzpPSXNEwRCmUzDU3RXTQT1lt7swP/s1600/kamar-tidur.jpg' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQBZgz-42tJRVBDjtmaGNAoZMc5ePhNkqFFrWGvHBKsGPOa5x4YYUlbqABHky7W-flgKWtaNUKqBrHthY7ACARovpYT3eMDrPvCr-bY-noLx8AfprQoz9t-wEnLLaiinCZoBvtJ-YFWF8TnvAnLmwnUJD6IJu8fDjzpPSXNEwRCmUzDU3RXTQT1lt7swP/s1600/kamar-tidur.jpg 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQBZgz-42tJRVBDjtmaGNAoZMc5ePhNkqFFrWGvHBKsGPOa5x4YYUlbqABHky7W-flgKWtaNUKqBrHthY7ACARovpYT3eMDrPvCr-bY-noLx8AfprQoz9t-wEnLLaiinCZoBvtJ-YFWF8TnvAnLmwnUJD6IJu8fDjzpPSXNEwRCmUzDU3RXTQT1lt7swP/s1600/kamar-tidur.jpg 800w' width='480'/>
+  </picture>
+  <div class='coll-card-body'>
+    <h3>Kamar Tidur</h3>
+    <p>Bangun setiap pagi dalam suasana kamar bak hotel bintang lima dengan dipan ukir klasik, meja rias anggun, dan sentuhan warna mewah pilihan Anda.</p>
+  </div>
+</article>
+<article class='coll-card'>
+  <picture>
+    <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp 800w' type='image/webp'/>
+    <img alt='Furniture ruang tamu klasik mewah ukiran Jepara Sultan Klasik Furniture' decoding='async' height='300' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w480-rw/ruang-tamu-sultan.webp 480w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf42hgGYJM6DDpZ1bvIBZ06WGUXiNlOSumDQr19USSJFo1H8GOcv-wIayUll1geJHl6iXlqR7oed_7UCURcUXZ4pacp7P-h5rflU8WEEeTxYDKRStFqr4rX6W2YW1UL51KgBejnUpKOQdY44_8mXRS_olYqwNAnFie_iQAdBw0vq572mPEHy636XJymaeq/w800-rw/ruang-tamu-sultan.webp 800w' width='480'/>
+  </picture>
+  <div class='coll-card-body'>
+    <h3>Ruang Tamu</h3>
+    <p>Ciptakan kesan pertama yang tak terlupakan lewat set sofa ukir klasik empuk dan megah yang langsung mengangkat pamor ruang tamu Anda.</p>
+  </div>
+</article>
+<article class='coll-card'>
+  <picture>
+    <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYFSW7hs2wM7p-GkEmZ3KGpCdGlHBx5FbUBnFBQWsp2jP-Qcbo3xCwrpqNLLaOwCM8VCXSEYnMDTXrPzos5JQh15pv53_DIgeKHHk6NlVSc7YVvzK3HzhdNdrC0F78jLEsTVE7svKRkrD0nTg8aTpuLVmujBdOO50YTqUPB3Sq1suE1knzDrbWKPuKBHt/s1600/ruang-makan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYFSW7hs2wM7p-GkEmZ3KGpCdGlHBx5FbUBnFBQWsp2jP-Qcbo3xCwrpqNLLaOwCM8VCXSEYnMDTXrPzos5JQh15pv53_DIgeKHHk6NlVSc7YVvzK3HzhdNdrC0F78jLEsTVE7svKRkrD0nTg8aTpuLVmujBdOO50YTqUPB3Sq1suE1knzDrbWKPuKBHt/s1600/ruang-makan.jpg 480w' type='image/webp'/>
+    <img alt='Furniture ruang makan klasik mewah kursi makan jati Jepara Sultan Klasik Furniture' decoding='async' height='300' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYFSW7hs2wM7p-GkEmZ3KGpCdGlHBx5FbUBnFBQWsp2jP-Qcbo3xCwrpqNLLaOwCM8VCXSEYnMDTXrPzos5JQh15pv53_DIgeKHHk6NlVSc7YVvzK3HzhdNdrC0F78jLEsTVE7svKRkrD0nTg8aTpuLVmujBdOO50YTqUPB3Sq1suE1knzDrbWKPuKBHt/s1600/ruang-makan.jpg' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYFSW7hs2wM7p-GkEmZ3KGpCdGlHBx5FbUBnFBQWsp2jP-Qcbo3xCwrpqNLLaOwCM8VCXSEYnMDTXrPzos5JQh15pv53_DIgeKHHk6NlVSc7YVvzK3HzhdNdrC0F78jLEsTVE7svKRkrD0nTg8aTpuLVmujBdOO50YTqUPB3Sq1suE1knzDrbWKPuKBHt/s1600/ruang-makan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYFSW7hs2wM7p-GkEmZ3KGpCdGlHBx5FbUBnFBQWsp2jP-Qcbo3xCwrpqNLLaOwCM8VCXSEYnMDTXrPzos5JQh15pv53_DIgeKHHk6NlVSc7YVvzK3HzhdNdrC0F78jLEsTVE7svKRkrD0nTg8aTpuLVmujBdOO50YTqUPB3Sq1suE1knzDrbWKPuKBHt/s1600/ruang-makan.jpg 480w' width='480'/>
+  </picture>
+  <div class='coll-card-body'>
+    <h3>Ruang Makan</h3>
+    <p>Jadikan momen makan bersama keluarga dan jamuan spesial terasa lebih hangat, elegan, dan berkesan dengan set meja kursi makan ukir Jepara.</p>
+  </div>
+</article>
+</div>
+</div>
+</section>
+</b:if>
+
+<main expr:class='data:view.isSingleItem ? &quot;single&quot; : (data:view.isHomepage ? &quot;home-grid&quot; : &quot;&quot;)' id='produk'>
+<b:section id='main' showaddelement='yes'>
+  <b:widget id='Blog1' locked='true' title='Postingan Blog' type='Blog' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+      <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+      <b:widget-setting name='showCommentLink'>false</b:widget-setting>
+      <b:widget-setting name='showAuthor'>false</b:widget-setting>
+      <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+      <b:widget-setting name='reactionsLabel'/>
+      <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+      <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+      <b:widget-setting name='showLabels'>true</b:widget-setting>
+      <b:widget-setting name='showLocation'>false</b:widget-setting>
+      <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+      <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+      <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+      <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+      <b:widget-setting name='showReactions'>false</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main' var='top'>
+<b:if cond='data:view.isHomepage'>
+  <div class='section-head'>
+    <div>
+      <div class='eyebrow'>Furniture Pilihan Paling Diminati</div>
+      <h2>Karya Furniture Klasik Jepara Siap Mempercantik Rumah Anda</h2>
+    </div>
+    <p>Sentuh model yang paling mencuri hati Anda. Ukuran, kain jok, hingga warna finishing emas atau duco dapat langsung kami sesuaikan dengan selera Anda.</p>
+  </div>
+  <b:elseif cond='data:view.isMultipleItems'/>
+  <h1 class='archive-title'>
+    <b:if cond='data:view.isLabelSearch'>Furniture <data:blog.searchLabel/> Jepara<b:else/><data:blog.pageName/></b:if>
+  </h1>
+</b:if>
+<b:if cond='data:view.isSingleItem'>
+<b:loop values='data:posts' var='post'>
+<b:if cond='data:view.isPost'>
+  <article class='pdp-wrap'>
+    <nav aria-label='Breadcrumb' class='breadcrumbs'>
+      <ol>
+        <li><a expr:href='data:blog.homepageUrl'>Beranda</a></li>
+        <b:if cond='data:post.labels'>
+          <b:loop index='i' values='data:post.labels' var='label'>
+            <b:if cond='data:i == 0'>
+              <li><a expr:href='data:label.url'><data:label.name/></a></li>
+            </b:if>
+          </b:loop>
+        </b:if>
+        <li aria-current='page'><data:post.title/></li>
+      </ol>
+    </nav>
+    <div class='pdp'>
+      <div class='gal'>
+        <div class='gal-main'>
+          <b:if cond='data:view.featuredImage'>
+            <img decoding='async' expr:alt='data:post.title + &quot; Sultan Klasik Furniture Jepara&quot;' expr:src='resizeImage(data:view.featuredImage, 600)' expr:srcset='resizeImage(data:view.featuredImage, 480) + &quot; 480w, &quot; + resizeImage(data:view.featuredImage, 600) + &quot; 600w, &quot; + resizeImage(data:view.featuredImage, 1200) + &quot; 1200w&quot;' expr:title='data:post.title' fetchpriority='high' height='338' id='gal-main' loading='eager' sizes='(max-width:760px) 92vw, 600px' width='600'/>
+          </b:if>
+          <button aria-label='Foto sebelumnya' class='gal-btn gal-prev' data-d='p' hidden='hidden' type='button'>&#8249;</button>
+          <button aria-label='Foto berikutnya' class='gal-btn gal-next' data-d='n' hidden='hidden' type='button'>&#8250;</button>
+        </div>
+        <div class='gal-thumbs' id='gal-thumbs'/>
+      </div>
+      <div class='summary'>
+        <h1><data:post.title/></h1>
+        <b:if cond='data:post.labels'>
+          <div class='chips'>
+            <b:loop values='data:post.labels' var='label'>
+              <a expr:href='data:label.url' rel='tag'><data:label.name/></a>
+            </b:loop>
+          </div>
+        </b:if>
+        <p class='lead' id='pdp-lead'>
+          <b:eval expr='snippet(data:post.body, {length: 220, links: false, linebreaks: false})'/>
+        </p>
+        <div class='buy'>
+          <a class='button' expr:href='&quot;https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20tertarik%20memesan%20dan%20ingin%20tanya%20harga%20(Rp)%20produk%20ini%3A%20&quot; + data:post.title + &quot;%20&quot; + data:post.url' rel='noopener noreferrer nofollow'>Pesan &amp; Tanya Harga via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <section class='desc'>
+      <div class='post-body'>
+        <data:post.body/>
+      </div>
+    </section>
+    <script type='application/ld+json'>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;name&quot;:&quot;Beranda&quot;,&quot;item&quot;:&quot;<data:blog.homepageUrl.canonical/>&quot;}<b:if cond='data:post.labels'><b:loop index='i' values='data:post.labels' var='label'><b:if cond='data:i == 0'> ,{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;<data:label.name.jsonEscaped/>&quot;,&quot;item&quot;:&quot;<data:label.url.canonical/>&quot;}</b:if></b:loop>,{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;name&quot;:&quot;<data:post.title.jsonEscaped/>&quot;,&quot;item&quot;:&quot;<data:post.url.canonical/>&quot;}<b:else/>,{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;<data:post.title.jsonEscaped/>&quot;,&quot;item&quot;:&quot;<data:post.url.canonical/>&quot;}</b:if>]}</script>
+<b:if cond='data:view.featuredImage'>
+<script type='application/ld+json'>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;ImageObject&quot;,&quot;url&quot;:&quot;<b:eval expr='resizeImage(data:view.featuredImage, 1200)'/>&quot;,&quot;contentUrl&quot;:&quot;<b:eval expr='resizeImage(data:view.featuredImage, 1200)'/>&quot;,&quot;width&quot;:1200,&quot;representativeOfPage&quot;:true,&quot;name&quot;:&quot;<data:post.title.jsonEscaped/>&quot;,&quot;caption&quot;:&quot;<data:post.title.jsonEscaped/> Sultan Klasik Furniture Jepara&quot;,&quot;creditText&quot;:&quot;Sultan Klasik Furniture&quot;,&quot;creator&quot;:{&quot;@type&quot;:&quot;Organization&quot;,&quot;name&quot;:&quot;Sultan Klasik Furniture&quot;},&quot;copyrightNotice&quot;:&quot;Sultan Klasik Furniture&quot;,&quot;acquireLicensePage&quot;:&quot;https://www.furnituresultan.com/p/hubungi-kami.html&quot;}</script>
+</b:if>
+</article>
+<b:else/>
+<article class='page-article'>
+<h1><data:post.title/></h1>
+<div class='post-body'>
+<data:post.body/>
+</div>
+</article>
+</b:if>
+</b:loop>
+<script>
+//<![CDATA[
+(function(){var p=document.querySelector('.post-body'),h=document.querySelector('h1'),mi=document.getElementById('gal-main'),th=document.getElementById('gal-thumbs'),ld=document.getElementById('pdp-lead');if(!p)return;var pl=p.querySelector('.pdp-lead');if(pl&&ld){ld.textContent=pl.textContent.trim();pl.remove();}var t=h?h.textContent.trim():'Furniture Jepara',L=[],a=p.querySelectorAll('img');function sz(s,n){return/=s\d+|=w\d+/.test(s)?s.replace(/=(s|w)\d+[^&]*/,'=w'+n+'-rw'):s.replace(/\/(s\d+|w\d+(?:-h\d+)?[^\/]*?)(-rw)?\//,'/w'+n+'-rw/')}function sm(el,s,al,szs){el.src=sz(s,600);el.srcset=sz(s,480)+' 480w,'+sz(s,600)+' 600w,'+sz(s,1200)+' 1200w';el.sizes=szs;if(al)el.alt=al}for(var i=0;i<a.length;i++){var m=a[i],s=m.getAttribute('src')||'',g=/googleusercontent|bp\.blogspot/.test(s),w=m.getAttribute('data-original-width'),e=m.getAttribute('data-original-height');if(!m.getAttribute('width')){m.setAttribute('width',w||'600');m.setAttribute('height',e||'338')}m.decoding='async';m.loading='lazy';if(!m.alt)m.alt=t+' foto '+(i+1)+' Sultan Klasik Furniture';if(!m.title)m.title=m.alt;if(g){sm(m,s,'','(max-width:760px) 92vw,600px');var k=sz(s,1);if(!L.some(function(x){return x.k===k}))L.push({s:s,k:k,a:m.alt})}}if(L.length>1&&mi&&th){var c=0,fr=document.createDocumentFragment();function go(n){c=(n+L.length)%L.length;sm(mi,L[c].s,L[c].a,'(max-width:760px) 92vw,600px');for(var j=0;j<th.children.length;j++)th.children[j].setAttribute('aria-current',j===c?'true':'false')}L.forEach(function(o,j){var b=document.createElement('button'),im=document.createElement('img');b.type='button';b.dataset.i=j;b.setAttribute('aria-label','Foto '+(j+1));if(!j)b.setAttribute('aria-current','true');im.src=sz(o.s,160);im.alt='';im.width=72;im.height=72;im.decoding='async';im.loading='lazy';b.appendChild(im);fr.appendChild(b)});th.appendChild(fr);th.addEventListener('click',function(v){var b=v.target.closest('button[data-i]');if(b)go(+b.dataset.i)});document.querySelectorAll('.gal-btn').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){go(c+(b.dataset.d==='n'?1:-1))})});var x=0,bx=mi.parentNode;bx.addEventListener('touchstart',function(v){x=v.changedTouches[0].clientX},{passive:true});bx.addEventListener('touchend',function(v){var d=v.changedTouches[0].clientX-x;if(Math.abs(d)>45)go(c+(d<0?1:-1))},{passive:true})}})();
+//]]>
+</script>
+<b:else/>
+<div class='blog-posts'>
+<b:loop index='i' values='data:posts' var='post'>
+<b:if cond='!data:view.isHomepage or data:i &lt; 6'>
+<article class='blog-card'>
+<a class='blog-card-link' expr:href='data:post.url'>
+<div class='blog-card-media'>
+<b:if cond='data:post.thumbnailUrl'>
+<img decoding='async' expr:alt='data:post.title + &quot; Sultan Klasik Furniture Jepara&quot;' expr:fetchpriority='(!data:view.isHomepage and data:i &lt; 2) ? &quot;high&quot; : &quot;auto&quot;' expr:loading='data:view.isHomepage ? &quot;lazy&quot; : (data:i &lt; 2 ? &quot;eager&quot; : &quot;lazy&quot;)' expr:src='resizeImage(data:post.thumbnailUrl, 480)' expr:srcset='resizeImage(data:post.thumbnailUrl, 320) + &quot; 320w, &quot; + resizeImage(data:post.thumbnailUrl, 480) + &quot; 480w&quot;' expr:title='data:post.title' height='480' sizes='(max-width:760px) 48vw, (max-width:1000px) 31vw, 370px' width='480'/>
+<b:else/>
+<div class='product-placeholder'>Sultan Klasik Furniture</div>
+</b:if>
+</div>
+<div class='blog-card-copy'>
+<b:if cond='data:view.isHomepage'>
+<h3><data:post.title/></h3>
+<b:else/>
+<h2><data:post.title/></h2>
+</b:if>
+</div>
+</a>
+</article>
+</b:if>
+</b:loop>
+</div>
+</b:if>
+<b:if cond='data:newerPageUrl or data:olderPageUrl'>
+<nav aria-label='Navigasi halaman' class='blog-pager'>
+<b:if cond='data:newerPageUrl'>
+<a expr:href='data:newerPageUrl' rel='prev'>Produk Terbaru</a>
+</b:if>
+<b:if cond='data:olderPageUrl'>
+<a expr:href='data:olderPageUrl' rel='next'>Produk Sebelumnya</a>
+</b:if>
+</nav>
+</b:if>
+</b:includable>
+    <b:includable id='aboutPostAuthor'>
+<div class='author-name'>
+<a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+<span>
+<data:post.author.name/>
+</span>
+</a>
+</div>
+<div>
+<span class='author-desc'>
+<data:post.author.aboutMe/>
+</span>
+</div>
+</b:includable>
+    <b:includable id='addComments'>
+<a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+<b:message name='messages.postAComment'/>
+</a>
+</b:includable>
+    <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+    <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+    <b:includable id='commentAuthorAvatar'>
+<div class='avatar-image-container'>
+<img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+</div>
+</b:includable>
+    <b:includable id='commentDeleteIcon' var='comment'>
+<span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+<b:if cond='data:showCmtPopup'>
+<div class='goog-toggle-button'>
+<div class='goog-inline-block comment-action-icon'/>
+</div>
+<b:else/>
+<a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+<img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+</a>
+</b:if>
+</span>
+</b:includable>
+    <b:includable id='commentForm' var='post'>
+<div class='comment-form'>
+<a name='comment-form'/>
+<h4 id='comment-post-message'>
+<data:messages.postAComment/>
+</h4>
+<b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+<p>
+<data:this.messages.blogComment/>
+</p>
+</b:if>
+<b:include data='post' name='commentFormIframeSrc'/>
+<iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+<data:post.cmtfpIframe/>
+<script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>
+&#39;);
+</script>
+</div>
+</b:includable>
+    <b:includable id='commentFormIframeSrc' var='post'>
+<a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+    <b:includable id='commentItem' var='comment'>
+<div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+<b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+<div class='comment-block'>
+<div class='comment-author'>
+<b:if cond='data:comment.authorUrl'>
+<b:message name='messages.authorSaidWithLink'>
+<b:param expr:value='data:comment.author' name='authorName'/>
+<b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+</b:message>
+<b:else/>
+<b:message name='messages.authorSaid'>
+<b:param expr:value='data:comment.author' name='authorName'/>
+</b:message>
+</b:if>
+</div>
+<div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+<data:comment.body/>
+</div>
+<div class='comment-footer'>
+<span class='comment-timestamp'>
+<a expr:href='data:comment.url' title='comment permalink'>
+<data:comment.timestamp/>
+</a>
+<b:include data='comment' name='commentDeleteIcon'/>
+</span>
+</div>
+</div>
+</div>
+</b:includable>
+    <b:includable id='commentList' var='comments'>
+<div id='comments-block'>
+<b:loop values='data:comments' var='comment'>
+<b:include data='comment' name='commentItem'/>
+</b:loop>
+</div>
+</b:includable>
+    <b:includable id='commentPicker' var='post'>
+<b:if cond='data:post.showThreadedComments'>
+<b:include data='post' name='threadedComments'/>
+<b:else/>
+<b:include data='post' name='comments'/>
+</b:if>
+</b:includable>
+    <b:includable id='comments' var='post'>
+<section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+<a name='comments'/>
+<b:if cond='data:post.allowComments'>
+
+<b:include name='commentsTitle'/>
+
+<div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+<b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+</div>
+
+<b:if cond='data:post.commentPagingRequired'>
+<div class='paging-control-container'>
+<b:if cond='data:post.hasOlderLinks'>
+<a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+<data:messages.oldest/>
+</a>
+<a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+<data:messages.older/>
+</a>
+</b:if>
+
+<span class='comment-range-text'>
+<data:post.commentRangeText/>
+</span>
+
+<b:if cond='data:post.hasNewerLinks'>
+<a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+<data:messages.newer/>
+</a>
+<a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+<data:messages.newest/>
+</a>
+</b:if>
+</div>
+</b:if>
+
+<div class='footer'>
+<b:if cond='data:post.embedCommentForm'>
+<b:if cond='data:post.allowNewComments'>
+<b:include data='post' name='commentForm'/>
+<b:else/>
+<data:post.noNewCommentsText/>
+</b:if>
+<b:else/>
+<b:if cond='data:post.allowComments'>
+<b:include data='post' name='addComments'/>
+</b:if>
+</b:if>
+</div>
+</b:if>
+<b:if cond='data:showCmtPopup'>
+<div id='comment-popup'>
+<iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+</iframe>
+</div>
+</b:if>
+</section>
+</b:includable>
+    <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+    <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='commentsTitle'>
+<h3 class='title'>
+<data:messages.comments/>
+</h3>
+</b:includable>
+    <b:includable id='defaultAdUnit'>
+  <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+    <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+  </ins>
+  <script>
+   (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</b:includable>
+    <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+    <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='feedLinks'>
+<b:if cond='!data:view.isPost'><!-- Blog feed links -->
+<b:if cond='data:feedLinks'>
+<div class='blog-feeds'>
+<b:include data='feedLinks' name='feedLinksBody'/>
+</div>
+</b:if>
+<b:else/>
+<!--Post feed links -->
+<div class='post-feeds'>
+<b:loop values='data:posts' var='post'>
+<b:if cond='data:post.allowComments and data:post.feedLinks'>
+<b:include data='post.feedLinks' name='feedLinksBody'/>
+</b:if>
+</b:loop>
+</div>
+</b:if>
+</b:includable>
+    <b:includable id='feedLinksBody' var='links'>
+<div class='feed-links'>
+<data:messages.subscribeTo/>
+<b:loop values='data:links' var='f'>
+<a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'>
+<data:f.name/>
+ (<data:f.feedType/>
+)</a>
+</b:loop>
+</div>
+</b:includable>
+    <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+    <b:includable id='googlePlusShare'>
+</b:includable>
+    <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='homePageLink'>
+<a class='home-link' expr:href='data:blog.homepageUrl'>
+<data:messages.home/>
+</a>
+</b:includable>
+    <b:includable id='iframeComments' var='post'>
+<!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='nextPageLink'>
+<a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' title='Produk Sebelumnya'>
+Produk Sebelumnya
+</a>
+</b:includable>
+    <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+    <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+    <b:includable id='post' var='post'>
+<div class='post'>
+<b:include data='post' name='postMeta'/>
+<b:include data='post' name='postTitle'/>
+<b:include name='headerByline'/>
+<b:if cond='data:view.isSingleItem'>
+<b:include data='post' name='postBody'/>
+<b:else/>
+<b:include data='post' name='postBodySnippet'/>
+<b:include data='post' name='postJumpLink'/>
+</b:if>
+<b:include data='post' name='postFooter'/>
+</div>
+</b:includable>
+    <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+    <b:includable id='postBody' var='post'>
+<!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+<div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+<data:post.body/>
+</div>
+</b:includable>
+    <b:includable id='postBodySnippet' var='post'>
+<b:include data='post' name='postBody'/>
+</b:includable>
+    <b:includable id='postCommentsAndAd' var='post'>
+<article class='post-outer-container'>
+<!-- Post title and body -->
+<div class='post-outer'>
+<b:include data='post' name='post'/>
+</div>
+
+<!-- Comments -->
+<b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+</article>
+</b:includable>
+    <b:includable id='postCommentsLink'>
+<b:if cond='data:view.isMultipleItems'>
+<span class='byline post-comment-link container'>
+<b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+</span>
+</b:if>
+</b:includable>
+    <b:includable id='postFooter' var='post'>
+<div class='post-footer'>
+<b:include name='footerBylines'/>
+<b:include data='post' name='postFooterAuthorProfile'/>
+</div>
+</b:includable>
+    <b:includable id='postFooterAuthorProfile' var='post'>
+<b:if cond='data:post.author.aboutMe and data:view.isPost'>
+<div class='author-profile'>
+<b:if cond='data:post.author.authorPhoto.url'>
+<img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+<div class='author-about'>
+<b:include data='post' name='aboutPostAuthor'/>
+</div>
+<b:else/>
+<b:include data='post' name='aboutPostAuthor'/>
+</b:if>
+</div>
+</b:if>
+</b:includable>
+    <b:includable id='postHeader' var='post'>
+<b:include name='headerByline'/>
+</b:includable>
+    <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+    <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+    <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+    <b:includable id='postMeta' var='post'>
+<!-- postMetadataJSON dinonaktifkan agar tidak bentrok dengan Schema Product di postingan -->
+</b:includable>
+    <b:includable id='postMetadataJSONImage'>
+  &quot;image&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+    &quot;height&quot;: 630,
+    &quot;width&quot;: 1200
+    <b:else/>
+    &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+    &quot;height&quot;: 348,
+    &quot;width&quot;: 1200
+    </b:if>
+  },
+</b:includable>
+    <b:includable id='postMetadataJSONPublisher'>
+ &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Blogger&quot;,
+    &quot;logo&quot;: {
+      &quot;@type&quot;: &quot;ImageObject&quot;,
+      &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/h60/&quot;,
+      &quot;width&quot;: 206,
+      &quot;height&quot;: 60
+    }
+  },
+</b:includable>
+    <b:includable id='postPagination'>
+<div class='blog-pager container' id='blog-pager'>
+<b:include cond='data:newerPageUrl' name='previousPageLink'/>
+<b:include cond='data:olderPageUrl' name='nextPageLink'/>
+<b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+</div>
+</b:includable>
+    <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+    <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+    <b:includable id='postTitle' var='post'>
+<a expr:name='data:post.id'/>
+<b:if cond='data:post.title != &quot;&quot;'>
+<h3 class='post-title entry-title'>
+<b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+<a expr:href='data:post.link ?: data:post.url'>
+<data:post.title/>
+</a>
+<b:else/>
+<data:post.title/>
+</b:if>
+</h3>
+</b:if>
+</b:includable>
+    <b:includable id='previousPageLink'>
+<a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' title='Produk Terbaru'>
+Produk Terbaru
+</a>
+</b:includable>
+    <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+    <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+    <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+    <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+    <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+    <b:includable id='threadedCommentForm' var='post'>
+<div class='comment-form'>
+<a name='comment-form'/>
+<h4 id='comment-post-message'>
+<data:messages.postAComment/>
+</h4>
+<b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+<p>
+<data:this.messages.blogComment/>
+</p>
+</b:if>
+<b:include data='post' name='commentFormIframeSrc'/>
+<iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+<data:post.cmtfpIframe/>
+<script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>
+&#39;);
+</script>
+</div>
+</b:includable>
+    <b:includable id='threadedCommentJs' var='post'>
+<script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+<b:template-script inline='true' name='threaded_comments'/>
+<script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+<data:post.commentJso/>
+,
+<data:post.commentMsgs/>
+,
+<data:post.commentConfig/>
+);
+</script>
+</b:includable>
+    <b:includable id='threadedComments' var='post'>
+<section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+<a name='comments'/>
+
+<b:include name='commentsTitle'/>
+
+<div class='comments-content'>
+<b:if cond='data:post.embedCommentForm'>
+<b:include data='post' name='threadedCommentJs'/>
+</b:if>
+<div id='comment-holder'>
+<data:post.commentHtml/>
+</div>
+</div>
+
+<p class='comment-footer'>
+<b:if cond='data:post.allowNewComments'>
+<b:include data='post' name='threadedCommentForm'/>
+<b:else/>
+<data:post.noNewCommentsText/>
+</b:if>
+<b:if cond='data:post.showManageComments'>
+<b:include data='post' name='manageComments'/>
+</b:if>
+</p>
+
+<b:if cond='data:showCmtPopup'>
+<div id='comment-popup'>
+<iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+</iframe>
+</div>
+</b:if>
+</section>
+</b:includable>
+    <b:includable id='tooltipCss'>
+<style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(53, 91, 59, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+</style>
+</b:includable>
+  </b:widget>
+</b:section>
+</main>
+<b:if cond='data:view.isHomepage'>
+<section class='story' id='tentang'>
+<div class='section story-inner'>
+<div>
+<div class='eyebrow'>Kemewahan yang Langsung Terasa di Hati</div>
+<h2>Saat Setiap Sudut Rumah Memancarkan Selera Tinggi Pemiliknya</h2>
+<p class='story-copy'>Rumah yang indah membuat Anda selalu rindu pulang dan bangga menerima tamu. Di Sultan Klasik Furniture Jepara, setiap lekuk ukiran jati dan mahoni kami kerjakan penuh kesabaran agar hasilnya tampak begitu halus, berkelas, dan benar benar menyatu dengan suasana ruangan Anda.</p>
+<a class='story-link' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20konsultasi%20menata%20ruangan%20dengan%20furniture%20klasik' rel='noopener noreferrer nofollow'>Ceritakan Ruangan Impian Anda Sekarang &#8594;</a>
+</div>
+<div class='story-grid'>
+<div class='story-tile'>
+<h3>Pahatan Tangan Penuh Jiwa</h3>
+<p>Setiap ukiran dipahat langsung oleh pengrajin berpengalaman Jepara sehingga motifnya tampak hidup dan mewah.</p>
+</div>
+<div class='story-tile'>
+<h3>Pas di Ukuran Ruangan Anda</h3>
+<p>Kirim ukuran dinding atau ruangan Anda, lalu kami buatkan proporsi paling manis agar tampil serasi sempurna.</p>
+</div>
+<div class='story-tile'>
+<h3>Harga Jujur dari Pengrajin</h3>
+<p>Nikmati kualitas mebel klasik sekelas butik mewah dengan harga Rupiah yang transparan langsung dari workshop Jepara.</p>
+</div>
+<div class='story-tile'>
+<h3>Tenang Pantau Setiap Tahap</h3>
+<p>Anda menerima kiriman foto dan video perkembangan mulai dari kayu pilihan, proses ukir, hingga warna finishing akhir.</p>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby='sketch-title' class='section' id='sketsa-3d'>
+<div class='section-head'>
+<div>
+<div class='eyebrow'>Keaslian Karya Tangan Sebelum Kayu Dipahat</div>
+<h2 id='sketch-title'>Gambar Desain Sketsa 3D Tangan Original Sultan Klasik Furniture</h2>
+</div>
+<p>Sebelum pesanan Anda masuk tahap produksi, Anda melihat langsung rancangan sketsa 3D gambar tangan original kami. Rasakan ketenangan memesan furniture mewah karena setiap detail ukiran dan proporsinya sudah Anda setujui sejak awal.</p>
+</div>
+<div class='sketch-grid'>
+<!-- SKETSA 1 -->
+<article class='sketch-card'>
+<div class='sketch-media'>
+<picture>
+  <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' type='image/webp'/>
+  <img alt='Gambar desain sketsa 3D tangan original ukiran klasik Sultan Klasik Furniture Jepara' decoding='async' height='360' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' width='480'/>
+</picture>
+</div>
+<div class='sketch-body'>
+<h3>Detail Ukiran 3D Tampak Nyata</h3>
+<p>Setiap lengkungan mahkota dan motif bunga digambar manual dengan proporsi nyata agar hasil pahatannya nanti tampak anggun dan memikat.</p>
+</div>
+</article>
+<!-- GANTI_SKETSA_2: ganti URL gambar di bawah ini dengan sketsa tangan ke-2 Anda -->
+<article class='sketch-card'>
+<div class='sketch-media'>
+<picture>
+  <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' type='image/webp'/>
+  <img alt='Rancangan sketsa 3D tangan custom sesuai ukuran ruangan Sultan Klasik Furniture' decoding='async' height='360' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' width='480'/>
+</picture>
+</div>
+<div class='sketch-body'>
+<h3>Dirancang Khusus untuk Ruang Anda</h3>
+<p>Punya ukuran ruang tersendiri atau foto inspirasi favorit? Kami tuangkan langsung dalam sketsa tangan original sebelum mulai pengerjaan.</p>
+</div>
+</article>
+<!-- GANTI_SKETSA_3: ganti URL gambar di bawah ini dengan sketsa tangan ke-3 Anda -->
+<article class='sketch-card'>
+<div class='sketch-media'>
+<picture>
+  <source sizes='(max-width:760px) 92vw, 370px' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' type='image/webp'/>
+  <img alt='Persetujuan desain sketsa 3D tangan original Sultan Klasik Furniture Jepara' decoding='async' height='360' loading='lazy' sizes='(max-width:760px) 92vw, 370px' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg' srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w320-rw/gambar%20tangan.jpg 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJVVcxXLE4Lrb31OS1HsowiLRuUqFEnstFlqsMczp6XKM0ZxLQcKxptwocxQqrcWjYYzcIyTTPbb5EQqQmNcZQnUYjbge5ip0ATwOBKFt6jUw7TCAoQWtA4M33lnRYjKf03faLO-KzsjbuX71G2PrdTDy_w4C7JcZOq7eapFekLu-rCcvGGgeRQGwspEnI/w480-rw/gambar%20tangan.jpg 480w' width='480'/>
+</picture>
+</div>
+<div class='sketch-body'>
+<h3>Belanja Furniture Mewah Tanpa Ragu</h3>
+<p>Anda bebas menyesuaikan detail ukiran sampai hati benar benar mantap, sehingga furniture yang tiba di rumah persis seperti bayangan Anda.</p>
+</div>
+</article>
+</div>
+<div class='sketch-cta'>
+<a class='button' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20dibuatkan%20sketsa%20desain%203D%20untuk%20ruangan%20saya' rel='noopener noreferrer nofollow'>Minta Sketsa Desain untuk Ruangan Anda &#8594;</a>
+</div>
+</section>
+<section class='cta'>
+<h2>Siap Memanjakan Mata dan Hati dengan Interior Klasik Impian Anda?</h2>
+<p>Kirim foto ruangan atau model kesukaan Anda lewat WhatsApp sekarang. Tim Sultan Klasik Furniture Jepara siap menemani Anda memilih kayu, warna finishing paling cantik, serta menghitung penawaran harga Rupiah terbaik hari ini.</p>
+<div class='hero-actions'>
+<a class='button' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20konsultasi%20dan%20minta%20penawaran%20harga%20(Rp)%20hari%20ini' rel='noopener noreferrer nofollow'>Chat WhatsApp &amp; Minta Harga &#8594;</a>
+<a class='button button-line' href='/p/cara-pesan.html'>Lihat Cara Pemesanan Furniture Sultan</a>
+</div>
+</section>
+</b:if>
+<footer class='site-footer'>
+<div class='footer-main'>
+<div>
+<div class='footer-brand'>Sultan Klasik Furniture</div>
+<p class='footer-note'>Koleksi furniture klasik mewah, set kamar tidur, ruang tamu, ruang makan, dan wall panel ukir kayu jati serta mahoni langsung dari pengrajin terbaik Jepara.</p>
+<a class='button' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20konsultasi%20pemesanan%20furniture' rel='noopener noreferrer nofollow'>Hubungi Kami via WhatsApp</a>
+</div>
+<nav aria-label='Belanja'>
+<h2>Belanja</h2>
+<ul>
+<li><a href='https://www.furnituresultan.com/search/label/wall%20Panel'>Wall panel</a></li>
+<li><a href='/search/label/Set%20Ruang%20Tamu'>Set ruang tamu</a></li>
+<li><a href='/search/label/Tempat%20Tidur'>Tempat tidur</a></li>
+<li><a href='/search/label/Kitchen%20Set'>Kitchen set</a></li>
+</ul>
+</nav>
+<nav aria-label='Informasi'>
+<h2>Informasi</h2>
+<ul>
+<li><a href='/p/mengenai-kami.html'>Mengenai Kami</a></li>
+<li><a href='/p/cara-pesan.html'>Cara Pesan</a></li>
+<li><a href='/p/hubungi-kami.html'>Hubungi Kami</a></li>
+<li><a href='/p/kebijakan-pengiriman.html'>Kebijakan Pengiriman</a></li>
+<li><a href='/p/kebijakan-pengembalian-dan-pengembalian.html'>Kebijakan Pengembalian dan Pengembalian Dana</a></li>
+<li><a href='/p/kebijakan-privasi.html'>Kebijakan Privasi</a></li>
+<li><a href='/p/syarat-dan-ketentuan.html'>Syarat dan Ketentuan</a></li>
+</ul>
+</nav>
+</div>
+<div class='copy'>Hak cipta Sultan Klasik Furniture. Furniture jati dan mahoni Jepara.</div>
+</footer>
+<a aria-label='Konsultasi via WhatsApp Sultan Klasik Furniture' class='wa-float' href='https://wa.me/6281229909657?text=Halo%20Sultan%20Klasik%20Furniture%2C%20saya%20ingin%20konsultasi%20desain%20dan%20harga%20(Rp)' rel='noopener noreferrer nofollow'>Konsultasi WhatsApp</a>
+</body>
+</html>
