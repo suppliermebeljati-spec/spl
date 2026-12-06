@@ -8248,5 +8248,27 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 91.4,
     "from_cache": false
+  },
+  "pintu-kayu-jati-klasik-ukir-gebyok.jpg::388820::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Gebyok Kayu Jati Klasik Mewah Motif Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Cokelat gelap, Emas",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir gebyok menampilkan kemewahan ukiran detail dan sentuhan aksen emas yang anggun. Cocok mempercantik ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel ukiran relief yang kaya detail, memberikan kesan megah dan berkelas pada interior rumah.",
+    "seo_alt": "Pintu kayu jati ukir gebyok klasik dengan aksen emas mewah untuk ruang tamu utama",
+    "seo_title": "Pintu Kayu Jati Ukir Gebyok Klasik Emas Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-gebyok-klasik-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-kayu-jati-klasik-ukir-gebyok.jpg",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 120.0,
+    "from_cache": false
   }
 }
