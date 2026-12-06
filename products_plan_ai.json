@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:52:15",
-  "count": 367,
+  "generated_at": "2026-12-06T00:55:35",
+  "count": 368,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9175,6 +9175,31 @@
       "price": "75000000",
       "image_files": [
         "pintu-klasik-kayu-jati-ukir-emas.jpg"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Mewah Motif Panel Berlapis Emas",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Mewah Motif Panel Berlapis Emas",
+      "sku": "SKF-KJXL3Q",
+      "base_sku": "SKF-KJXL3Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural dengan aksen emas",
+      "color": "Cokelat gelap, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan panel mewah, menampilkan kemewahan ukiran tradisional Jepara. Cocok mempercantik ruang utama Anda.",
+      "extra": "Memiliki dua daun pintu utama dengan detail ukiran relief yang kaya dan bingkai aksen emas elegan.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan panel besar dan aksen emas untuk ruang tamu utama",
+      "seo_title": "Pintu Ukir Jati Klasik Mewah Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-mewah-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-kayu-jati-mewah.jpg"
       ]
     }
   ]

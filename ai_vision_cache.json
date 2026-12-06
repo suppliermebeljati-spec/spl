@@ -8226,5 +8226,27 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 86.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-kayu-jati-mewah.jpg::390915::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Mewah Motif Panel Berlapis Emas",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Cokelat gelap, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan panel mewah, menampilkan kemewahan ukiran tradisional Jepara. Cocok mempercantik ruang utama Anda.",
+    "extra": "Memiliki dua daun pintu utama dengan detail ukiran relief yang kaya dan bingkai aksen emas elegan.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah dengan panel besar dan aksen emas untuk ruang tamu utama",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-mewah-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-kayu-jati-mewah.jpg",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 91.4,
+    "from_cache": false
   }
 }
