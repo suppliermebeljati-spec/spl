@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:03:32",
-  "count": 369,
+  "generated_at": "2026-12-06T12:14:14",
+  "count": 370,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9225,6 +9225,31 @@
       "price": "75000000",
       "image_files": [
         "pintu-kayu-jati-klasik-ukir-gebyok.jpg"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Gebyok Mewah Motif Emas Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Gebyok Mewah Motif Emas Elegan",
+      "sku": "SKF-QKZYWC",
+      "base_sku": "SKF-QKZYWC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural dengan aksen emas",
+      "color": "Cokelat gelap, Emas",
+      "style": "Klasik Gebyok",
+      "ai_description": "Pintu ukir jati mewah ini memancarkan keagungan klasik dengan detail ukiran mendalam dan sentuhan aksen emas yang memukau.",
+      "extra": "Desain panel ganda dengan ukiran relief motif flora yang sangat detail, cocok untuk ruang utama atau lobi mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik gebyok mewah dengan finishing cokelat dan aksen emas",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah Emas",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-jati-klasik-gebyok-mewah.jpg"
       ]
     }
   ]
