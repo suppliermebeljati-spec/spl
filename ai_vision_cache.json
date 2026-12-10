@@ -11306,5 +11306,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 63.2,
     "from_cache": false
+  },
+  "pintu-135.webp::47436::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Mahkota Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran detail motif daun mahkota, menampilkan kesan kemewahan alami pada ruang utama Anda.",
+    "extra": "Ukiran relief mendalam pada seluruh permukaan, menampilkan pola simetris yang elegan, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif daun mahkota finishing natural cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Mahkota Natural",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-135.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.4,
+    "from_cache": false
+  },
+  "pintu-136.webp::32414::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir megah dengan detail flora yang kaya, menampilkan kesan kemewahan otentik pada ruang utama Anda.",
+    "extra": "Memiliki lengkungan atas (arch top) dan panel tengah solid, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara dengan motif flora cokelat tua",
+    "seo_title": "Pintu Ukir Kayu Jati Klasik Motif Flora",
+    "seo_slug": "pintu-ukir-kayu-jati-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJF",
+    "source_image": "pintu-136.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.2,
+    "from_cache": false
   }
 }
