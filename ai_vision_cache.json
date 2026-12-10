@@ -10778,5 +10778,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 59.4,
     "from_cache": false
+  },
+  "pintu-111.webp::32254::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Rustic, Finishing Natural Cokelat Madu Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Rustic",
+    "description": "Pintu kayu jati dengan detail ukiran panel yang menawan, menampilkan kesan hangat dan kokoh pada interior rumah Anda.",
+    "extra": "Memiliki panel ukiran di bagian atas dan desain panel vertikal pada bagian bawah, sangat cocok untuk ruang tamu bergaya tradisional.",
+    "seo_alt": "Pintu kayu jati ukir panel rustic warna cokelat madu untuk ruang tamu",
+    "seo_title": "Pintu Jati Ukir Rustic Klasik Cokelat Madu",
+    "seo_slug": "pintu-jati-ukir-rustic-klasik-coklat-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-111.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 89.1,
+    "from_cache": false
+  },
+  "pintu-112.webp::33870::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Daun Mewah Gaya Gebyok Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Gebyok",
+    "description": "Pintu kayu jati ukir megah dengan motif dedaunan timbul, menampilkan kesan kemewahan klasik pada ruang utama Anda.",
+    "extra": "Ukiran relief daun yang sangat detail menutupi seluruh panel pintu, cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif daun klasik warna cokelat gelap gaya gebyok",
+    "seo_title": "Pintu Jati Ukir Motif Daun Klasik Gebyok",
+    "seo_slug": "pintu-jati-ukir-motif-daun-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-112.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.3,
+    "from_cache": false
   }
 }
