@@ -11086,5 +11086,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.1,
     "from_cache": false
+  },
+  "pintu-125.webp::29916::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Klasik Motif Melati Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu jati solid dengan sentuhan ukiran melati elegan, memberikan karakter mewah pada setiap ruangan. Desainnya memadukan kehangatan kayu jati dengan detail ukiran artistik.",
+    "extra": "Memiliki panel tengah berukir melati yang menonjol, serta desain panel horizontal yang memberikan kesan kokoh dan berkelas. Cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir melati natural finishing cokelat muda gaya klasik kontemporer",
+    "seo_title": "Pintu Jati Ukir Melati Natural Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-melati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-125.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 118.4,
+    "from_cache": false
+  },
+  "pintu-126.webp::38486::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Premium Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati solid dengan ukiran gebyok mewah, menampilkan kesan elegan dan kokoh pada hunian Anda. Desain klasik ini sangat cocok untuk ruang utama.",
+    "extra": "Memiliki panel kaca di bagian tengah, ukiran detail pada kusen, dan finishing kayu jati alami yang menonjolkan serat kayu.",
+    "seo_alt": "Pintu kayu jati ukir gebyok klasik warna cokelat madu dengan panel kaca",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-126.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.1,
+    "from_cache": false
   }
 }
