@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:51:26",
-  "count": 523,
+  "generated_at": "2026-12-10T22:55:54",
+  "count": 525,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13075,6 +13075,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-150.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Klasik Natural Motif Gebyok Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Klasik Natural Motif Gebyok Mewah",
+      "sku": "SKF-DXFXG6",
+      "base_sku": "SKF-DXFXG6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan ukiran klasik mendalam, menampilkan kehangatan serat alami dan kemewahan desain tradisional Jepara.",
+      "extra": "Memiliki panel ukiran oval di bagian tengah, memberikan kesan megah dan kokoh untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik natural dengan motif gebyok cokelat madu",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-151.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Flora Gebyok Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Flora Gebyok Elegan",
+      "sku": "SKF-YX6JLR",
+      "base_sku": "SKF-YX6JLR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif flora yang kaya, menampilkan kesan kemewahan otentik pada ruang utama Anda.",
+      "extra": "Ukiran relief penuh pada seluruh permukaan panel, memberikan kedalaman visual yang dramatis. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora cokelat tua dengan finishing natural",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-motif-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-152.webp"
       ]
     }
   ]
