@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:07:05",
-  "count": 433,
+  "generated_at": "2026-12-10T19:12:38",
+  "count": 435,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10825,6 +10825,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-60.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-8WCEUU",
+      "base_sku": "SKF-8WCEUU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu jati ukir megah dengan detail relief klasik, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Memiliki panel ukiran penuh dengan motif flora dan fauna yang sangat detail, cocok untuk ruang utama atau pintu masuk utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara finishing dark walnut dengan motif gebyok mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-61.webp"
+      ]
+    },
+    {
+      "title": "Pintu Panel Modern Kayu Jati Finishing Dark Grey Minimalis Elegan",
+      "base_title": "Pintu Panel Modern Kayu Jati Finishing Dark Grey Minimalis Elegan",
+      "sku": "SKF-SBJA7W",
+      "base_sku": "SKF-SBJA7W",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Solid",
+      "color": "Abu-abu gelap",
+      "style": "Modern Kontemporer",
+      "ai_description": "Pintu panel ganda dari Kayu Jati dengan finishing abu-abu gelap memberikan kesan modern dan kokoh untuk ruang utama Anda.",
+      "extra": "Desain panel bergaris diagonal yang tegas, memberikan tekstur visual yang kuat pada pintu.",
+      "seo_alt": "Pintu panel ganda Kayu Jati finishing abu-abu gelap gaya modern minimalis",
+      "seo_title": "Pintu Panel Kayu Jati Abu-abu Gelap Modern",
+      "seo_slug": "pintu-panel-kayu-jati-abu-abu-gelap-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-62.webp"
       ]
     }
   ]
