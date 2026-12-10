@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:13:21",
-  "count": 387,
+  "generated_at": "2026-12-10T17:18:07",
+  "count": 389,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9675,6 +9675,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-14.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Hitam, Detail Relief Megah Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Hitam, Detail Relief Megah Kayu Mahoni",
+      "sku": "SKF-RTL8WX",
+      "base_sku": "SKF-RTL8WX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco hitam. Desain ukiran relief yang sangat detail memberikan kesan kemewahan abadi.",
+      "extra": "Pintu terdiri dari dua panel vertikal dengan ukiran relief penuh, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda ukir hitam Kayu Mahoni gaya klasik dengan relief detail",
+      "seo_title": "Pintu Klasik Hitam Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-hitam-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-15.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Tebal Motif Daun Emas Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Tebal Motif Daun Emas Mewah",
+      "sku": "SKF-KBPRUP",
+      "base_sku": "SKF-KBPRUP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran detail motif daun yang elegan. menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+      "extra": "Memiliki panel tengah dengan ukiran relief yang mendalam, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan motif daun mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Sultan",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-16.webp"
       ]
     }
   ]
