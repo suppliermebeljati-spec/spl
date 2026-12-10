@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:24:34",
-  "count": 537,
+  "generated_at": "2026-12-10T23:28:50",
+  "count": 539,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13425,6 +13425,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-164.webp"
+      ]
+    },
+    {
+      "title": "Pintu Panel Kayu Jati Klasik Putih Ukir Motif Floral Elegan",
+      "base_title": "Pintu Panel Kayu Jati Klasik Putih Ukir Motif Floral Elegan",
+      "sku": "SKF-CBTX2X",
+      "base_sku": "SKF-CBTX2X",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Putih Gading",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu panel kayu jati dengan finishing duco putih, memadukan desain modern dan ukiran floral klasik yang mewah.",
+      "extra": "Dilengkapi panel louver horizontal dan ukiran relief bunga yang detail pada bagian bawah pintu.",
+      "seo_alt": "Pintu kayu jati putih dengan panel louver dan ukiran floral klasik",
+      "seo_title": "Pintu Kayu Jati Putih Ukir Floral Klasik",
+      "seo_slug": "pintu-kayu-jati-putih-ukir-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-165.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Geometris Klasik Modern Minimalis Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Geometris Klasik Modern Minimalis Mewah",
+      "sku": "SKF-FQSHUW",
+      "base_sku": "SKF-FQSHUW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan panel ukiran geometris yang elegan. Desainnya memadukan kekokohan kayu alami dengan sentuhan modern yang mewah.",
+      "extra": "Terdiri dari dua daun pintu, menampilkan pola ukiran geometris yang presisi pada setiap panelnya. Cocok untuk ruang utama atau ruang keluarga premium.",
+      "seo_alt": "Pintu kayu jati ukir geometris natural untuk rumah mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Geometris Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-geometris-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-166.webp"
       ]
     }
   ]

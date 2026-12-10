@@ -11966,5 +11966,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.0,
     "from_cache": false
+  },
+  "pintu-165.webp::22678::gemma4:e4b::v3.3": {
+    "title": "Pintu Panel Kayu Jati Klasik Putih Ukir Motif Floral Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco",
+    "color": "Putih Gading",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu panel kayu jati dengan finishing duco putih, memadukan desain modern dan ukiran floral klasik yang mewah.",
+    "extra": "Dilengkapi panel louver horizontal dan ukiran relief bunga yang detail pada bagian bawah pintu.",
+    "seo_alt": "Pintu kayu jati putih dengan panel louver dan ukiran floral klasik",
+    "seo_title": "Pintu Kayu Jati Putih Ukir Floral Klasik",
+    "seo_slug": "pintu-kayu-jati-putih-ukir-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-165.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.9,
+    "from_cache": false
+  },
+  "pintu-166.webp::38086::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Geometris Klasik Modern Minimalis Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan panel ukiran geometris yang elegan. Desainnya memadukan kekokohan kayu alami dengan sentuhan modern yang mewah.",
+    "extra": "Terdiri dari dua daun pintu, menampilkan pola ukiran geometris yang presisi pada setiap panelnya. Cocok untuk ruang utama atau ruang keluarga premium.",
+    "seo_alt": "Pintu kayu jati ukir geometris natural untuk rumah mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Geometris Natural",
+    "seo_slug": "pintu-kayu-jati-ukir-geometris-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-166.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.8,
+    "from_cache": false
   }
 }
