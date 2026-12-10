@@ -8622,5 +8622,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.9,
     "from_cache": false
+  },
+  "pintu-13.webp::35748::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Medali Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran medali detail, menampilkan kemewahan ukiran tradisional Jepara. Cocok memperkuat karakter ruang utama Anda.",
+    "extra": "Ukiran relief penuh dengan pola simetris, memberikan kesan megah dan kokoh pada pintu masuk.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif medali cokelat madu Sultan Klasik Furniture",
+    "seo_title": "Pintu Kayu Jati Ukir Medali Klasik Natural",
+    "seo_slug": "pintu-kayu-jati-ukir-medali-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-13.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.2,
+    "from_cache": false
+  },
+  "pintu-14.webp::42282::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jawa",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan ornamen gebyok, memberikan kemewahan otentik pada hunian Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian tengah dan bingkai berornamen mewah, sangat cocok untuk ruang utama atau pintu masuk utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif gebyok berwarna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Gebyok Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-14.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.6,
+    "from_cache": false
   }
 }
