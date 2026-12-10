@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:45:44",
-  "count": 449,
+  "generated_at": "2026-12-10T19:50:19",
+  "count": 451,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11225,6 +11225,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-76.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Floral Mewah untuk Rumah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Motif Floral Mewah untuk Rumah Elegan",
+      "sku": "SKF-2M2DMP",
+      "base_sku": "SKF-2M2DMP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+      "extra": "Desain panel tiga bagian dengan ukiran relief motif daun dan bunga yang sangat detail, cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Floral Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-77.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Natural Premium",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Natural Premium",
+      "sku": "SKF-WF9N9E",
+      "base_sku": "SKF-WF9N9E",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu jati ukir dengan desain gebyok mewah, menampilkan serat kayu alami yang kaya. Cocok mempercantik pintu utama rumah bergaya tradisional.",
+      "extra": "Ukiran relief mendalam pada panel pintu, memberikan kesan megah dan kokoh. Finishing natural menonjolkan keaslian Kayu Jati.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu natural",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-78.webp"
       ]
     }
   ]
