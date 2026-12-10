@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:09:37",
-  "count": 505,
+  "generated_at": "2026-12-10T22:14:39",
+  "count": 507,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12625,6 +12625,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-132.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Finishing Rustic, Elegan Untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Finishing Rustic, Elegan Untuk Ruang Utama",
+      "sku": "SKF-PRTZ3G",
+      "base_sku": "SKF-PRTZ3G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan ukiran detail dan finishing rustic menampilkan kesan hangat elegan pada interior rumah Anda.",
+      "extra": "Dilengkapi panel ukir bertekstur, desain panel vertikal, dan gagang pintu klasik.",
+      "seo_alt": "Pintu kayu jati ukir rustic dengan panel vertikal untuk ruang tamu mewah",
+      "seo_title": "Pintu Jati Ukir Rustic Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-ukir-rustic-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-133.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Relief Tebal Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Relief Tebal Mewah",
+      "sku": "SKF-FFJALQ",
+      "base_sku": "SKF-FFJALQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Abu Coklat Tua",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati ukir megah dengan finishing natural rustic, menampilkan detail relief mendalam khas Jepara untuk kesan elegan.",
+      "extra": "Memiliki panel tengah dengan ukiran geometris dan motif flora yang padat, sangat cocok untuk ruang utama atau pintu masuk utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing abu coklat tua motif relief tebal",
+      "seo_title": "Pintu Jati Ukir Klasik Relief Abu Coklat Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-relief-abu-coklat",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-134.webp"
       ]
     }
   ]
