@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:24:40",
-  "count": 415,
+  "generated_at": "2026-12-10T18:29:40",
+  "count": 417,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10375,6 +10375,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-42.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Klasik Motif Daun Natural Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Klasik Motif Daun Natural Mewah",
+      "sku": "SKF-A4TK4S",
+      "base_sku": "SKF-A4TK4S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail. menampilkan kesan kehangatan dan kemewahan alami pada setiap ruangan.",
+      "extra": "Pintu panel dengan susunan ukiran horizontal, menampilkan detail serat kayu jati yang menonjol. Cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Daun",
+      "seo_slug": "pintu-kayu-jati-ukir-motif-daun-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-43.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Model Gebyok Motif Flora Mewah",
+      "base_title": "Pintu Ukir Jati Klasik Model Gebyok Motif Flora Mewah",
+      "sku": "SKF-LNR3QF",
+      "base_sku": "SKF-LNR3QF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan motif flora alami, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain pintu ganda dengan panel ukiran relief yang detail, sangat cocok untuk ruang tamu utama atau area formal.",
+      "seo_alt": "Pintu kayu jati ukir klasik model gebyok dengan motif flora cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Gebyok Motif Flora",
+      "seo_slug": "pintu-jati-ukir-klasik-gebyok-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-44.webp"
       ]
     }
   ]
