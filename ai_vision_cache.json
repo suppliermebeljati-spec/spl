@@ -11614,5 +11614,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 80.8,
     "from_cache": false
+  },
+  "pintu-149.webp::38114::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Motif Ombak Klasik Elegan Modern",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran motif ombak yang mengalir, menampilkan kesan hangat dan kemewahan alami pada interior rumah Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief natural, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif ombak natural finishing cokelat madu",
+    "seo_title": "Pintu Kayu Jati Ukir Motif Ombak Natural",
+    "seo_slug": "pintu-kayu-jati-ukir-motif-ombak-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-149.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 127.4,
+    "from_cache": false
+  },
+  "pintu-150.webp::33600::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah Elegan Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, menampilkan kemewahan ukiran tradisional Jepara yang kokoh dan berkarakter.",
+    "extra": "Memiliki panel ukir vertikal yang kaya detail, sangat cocok untuk pintu utama rumah bergaya tradisional atau mewah.",
+    "seo_alt": "Pintu kayu jati ukir gebyok cokelat tua dengan motif klasik Jepara",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-150.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.6,
+    "from_cache": false
   }
 }
