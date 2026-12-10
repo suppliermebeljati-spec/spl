@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:34:37",
-  "count": 419,
+  "generated_at": "2026-12-10T18:39:12",
+  "count": 421,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10475,6 +10475,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-46.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Finishing Rustic Madu Elegan",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Finishing Rustic Madu Elegan",
+      "sku": "SKF-UXNAXB",
+      "base_sku": "SKF-UXNAXB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan ukiran relief artistik, menampilkan kesan mewah alami. Desainnya sangat cocok untuk mempercantik ruang utama Anda.",
+      "extra": "Memiliki panel tengah vertikal dengan ornamen ukiran floral yang detail, menampilkan kesan kehangatan pada interior.",
+      "seo_alt": "Pintu kayu jati ukir relief rustic madu dengan panel vertikal elegan",
+      "seo_title": "Pintu Kayu Jati Ukir Rustic Madu Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-rustic-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-47.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Daun, Elegan Mewah Nusantara",
+      "base_title": "Pintu Ukir Jati Klasik Motif Daun, Elegan Mewah Nusantara",
+      "sku": "SKF-BX7NZQ",
+      "base_sku": "SKF-BX7NZQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Nusantara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Memiliki panel ukiran sentral berbentuk dedaunan yang sangat detail, cocok untuk ruang tamu utama atau area formal.",
+      "seo_alt": "Pintu kayu jati ukir motif daun klasik warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Daun",
+      "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-48.webp"
       ]
     }
   ]

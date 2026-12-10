@@ -9370,5 +9370,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.4,
     "from_cache": false
+  },
+  "pintu-47.webp::24810::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Finishing Rustic Madu Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan ukiran relief artistik, menampilkan kesan mewah alami. Desainnya sangat cocok untuk mempercantik ruang utama Anda.",
+    "extra": "Memiliki panel tengah vertikal dengan ornamen ukiran floral yang detail, menampilkan kesan kehangatan pada interior.",
+    "seo_alt": "Pintu kayu jati ukir relief rustic madu dengan panel vertikal elegan",
+    "seo_title": "Pintu Kayu Jati Ukir Rustic Madu Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-rustic-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-47.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.6,
+    "from_cache": false
+  },
+  "pintu-48.webp::35344::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Daun, Elegan Mewah Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Nusantara",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Memiliki panel ukiran sentral berbentuk dedaunan yang sangat detail, cocok untuk ruang tamu utama atau area formal.",
+    "seo_alt": "Pintu kayu jati ukir motif daun klasik warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Daun",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-48.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.2,
+    "from_cache": false
   }
 }
