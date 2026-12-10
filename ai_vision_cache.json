@@ -12142,5 +12142,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.0,
     "from_cache": false
+  },
+  "pintu-173.webp::20302::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hitam Mewah, Detail Panel Kayu Jati Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Hitam",
+    "color": "Hitam pekat dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati dengan finishing hitam elegan, menampilkan panel ukiran mewah beraksen emas. Cocok memperkuat nuansa megah ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan bingkai ukir detail berwarna emas, memberikan kesan formal dan berkelas tinggi.",
+    "seo_alt": "Pintu kayu jati ukir hitam dengan panel emas gaya klasik mewah",
+    "seo_title": "Pintu Klasik Kayu Jati Hitam Ukir Emas",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-hitam",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-173.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.4,
+    "from_cache": false
+  },
+  "pintu-174.webp::36784::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Klasik Ukir Megah Model Dobel Jati Brown Tua",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati solid dengan ukiran relief mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+    "extra": "Desain pintu ganda dengan lengkungan atas (arch), menampilkan motif ukiran flora yang sangat detail dan kaya tekstur.",
+    "seo_alt": "Pintu kayu jati ukir klasik model dobel warna cokelat tua dengan lengkungan atas",
+    "seo_title": "Pintu Jati Ukir Klasik Dobel Brown Tua",
+    "seo_slug": "pintu-jati-ukir-klasik-dobel-brown-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-174.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.4,
+    "from_cache": false
   }
 }

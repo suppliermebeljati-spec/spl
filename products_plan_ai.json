@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:42:58",
-  "count": 545,
+  "generated_at": "2026-12-10T23:47:21",
+  "count": 547,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13625,6 +13625,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-172.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hitam Mewah, Detail Panel Kayu Jati Premium",
+      "base_title": "Pintu Ukir Klasik Hitam Mewah, Detail Panel Kayu Jati Premium",
+      "sku": "SKF-FQ8J26",
+      "base_sku": "SKF-FQ8J26",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Hitam",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing hitam elegan, menampilkan panel ukiran mewah beraksen emas. Cocok memperkuat nuansa megah ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan bingkai ukir detail berwarna emas, memberikan kesan formal dan berkelas tinggi.",
+      "seo_alt": "Pintu kayu jati ukir hitam dengan panel emas gaya klasik mewah",
+      "seo_title": "Pintu Klasik Kayu Jati Hitam Ukir Emas",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-173.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Klasik Ukir Megah Model Dobel Jati Brown Tua",
+      "base_title": "Pintu Jati Klasik Ukir Megah Model Dobel Jati Brown Tua",
+      "sku": "SKF-F6UT48",
+      "base_sku": "SKF-F6UT48",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+      "extra": "Desain pintu ganda dengan lengkungan atas (arch), menampilkan motif ukiran flora yang sangat detail dan kaya tekstur.",
+      "seo_alt": "Pintu kayu jati ukir klasik model dobel warna cokelat tua dengan lengkungan atas",
+      "seo_title": "Pintu Jati Ukir Klasik Dobel Brown Tua",
+      "seo_slug": "pintu-jati-ukir-klasik-dobel-brown-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-174.webp"
       ]
     }
   ]
