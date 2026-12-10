@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:44:59",
-  "count": 401,
+  "generated_at": "2026-12-10T17:49:11",
+  "count": 403,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10025,6 +10025,56 @@
       "price": "37500000",
       "image_files": [
         "pintu-28.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hitam Mewah, Elegan untuk Ruang Utama Anda",
+      "base_title": "Pintu Ukir Klasik Hitam Mewah, Elegan untuk Ruang Utama Anda",
+      "sku": "SKF-M63JE9",
+      "base_sku": "SKF-M63JE9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hitam elegan, menampilkan ukiran timbul mewah yang sangat cocok untuk interior premium.",
+      "extra": "Desain panel vertikal dengan ukiran sulur klasik yang mendominasi, memberikan kesan megah pada pintu utama.",
+      "seo_alt": "Pintu kayu Mahoni hitam duco ukiran sulur klasik gaya Eropa",
+      "seo_title": "Pintu Klasik Hitam Mahoni Ukir Mewah",
+      "seo_slug": "pintu-klasik-hitam-ukir-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-29.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Tebal Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Panel Tebal Mewah",
+      "sku": "SKF-XEGKGP",
+      "base_sku": "SKF-XEGKGP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan panel ukir mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain pintu ganda dengan panel persegi panjang berbingkai tebal, menampilkan kekayaan serat alami Kayu Jati.",
+      "seo_alt": "Pintu kayu jati ukir klasik ganda dengan finishing cokelat tua",
+      "seo_title": "Pintu Kayu Jati Klasik Panel Tebal Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-klasik-panel-tebal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-30.webp"
       ]
     }
   ]

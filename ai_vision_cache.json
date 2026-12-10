@@ -8974,5 +8974,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 80.8,
     "from_cache": false
+  },
+  "pintu-29.webp::17176::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hitam Mewah, Elegan untuk Ruang Utama Anda",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam pekat",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hitam elegan, menampilkan ukiran timbul mewah yang sangat cocok untuk interior premium.",
+    "extra": "Desain panel vertikal dengan ukiran sulur klasik yang mendominasi, memberikan kesan megah pada pintu utama.",
+    "seo_alt": "Pintu kayu Mahoni hitam duco ukiran sulur klasik gaya Eropa",
+    "seo_title": "Pintu Klasik Hitam Mahoni Ukir Mewah",
+    "seo_slug": "pintu-klasik-hitam-ukir-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-29.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.1,
+    "from_cache": false
+  },
+  "pintu-30.webp::36916::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Tebal Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu ganda elegan dari Kayu Jati dengan panel ukir mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Desain pintu ganda dengan panel persegi panjang berbingkai tebal, menampilkan kekayaan serat alami Kayu Jati.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda dengan finishing cokelat tua",
+    "seo_title": "Pintu Kayu Jati Klasik Panel Tebal Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-klasik-panel-tebal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-30.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.1,
+    "from_cache": false
   }
 }
