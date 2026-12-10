@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:50:19",
-  "count": 451,
+  "generated_at": "2026-12-10T19:54:47",
+  "count": 453,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11275,6 +11275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-78.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Geometris Modern Mewah",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Geometris Modern Mewah",
+      "sku": "SKF-FRPDVR",
+      "base_sku": "SKF-FRPDVR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris modern yang elegan. Desainnya memadukan kekayaan ukiran tradisional dengan sentuhan kontemporer.",
+      "extra": "Pintu ganda dengan panel ukir berulang membentuk pola chevron dan spiral yang simetris, sangat cocok untuk ruang utama atau ruang tamu mewah.",
+      "seo_alt": "Pintu kayu jati ukir geometris cokelat tua gaya klasik kontemporer",
+      "seo_title": "Pintu Kayu Jati Ukir Geometris Klasik Mewah",
+      "seo_slug": "pintu-kayu-jati-ukir-geometris-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-79.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Floral Elegan Finishing Natural",
+      "base_title": "Pintu Ukir Klasik Jati Motif Floral Elegan Finishing Natural",
+      "sku": "SKF-TFGWDC",
+      "base_sku": "SKF-TFGWDC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Muda",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati ukir mewah menampilkan motif floral timbul yang artistik. Desainnya memadukan keanggunan klasik dengan sentuhan modern elegan.",
+      "extra": "Ukiran relief floral yang detail menutupi seluruh panel pintu, memberikan kesan megah untuk ruang utama atau ruang tamu.",
+      "seo_alt": "Pintu kayu jati ukir motif floral klasik finishing natural untuk ruang tamu mewah",
+      "seo_title": "Pintu Jati Ukir Floral Klasik Finishing Natural",
+      "seo_slug": "pintu-jati-ukir-floral-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-80.webp"
       ]
     }
   ]
