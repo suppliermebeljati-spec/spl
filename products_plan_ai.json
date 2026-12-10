@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:04:44",
-  "count": 503,
+  "generated_at": "2026-12-10T22:09:37",
+  "count": 505,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12575,6 +12575,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-130.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Megah Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Megah Mewah",
+      "sku": "SKF-PZMD7D",
+      "base_sku": "SKF-PZMD7D",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Megah",
+      "ai_description": "Pintu kayu jati ukir mewah dengan detail motif daun yang sangat kaya. Memberikan aura elegan dan berwibawa pada setiap ruangan.",
+      "extra": "Ukiran relief tiga dimensi dengan detail dedaunan yang padat, cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat tua Sultan Klasik Furniture",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Daun Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-131.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Modern Minimalis Motif Chevron Klasik Mewah",
+      "base_title": "Pintu Jati Ukir Modern Minimalis Motif Chevron Klasik Mewah",
+      "sku": "SKF-LJBYVF",
+      "base_sku": "SKF-LJBYVF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Modern Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain modern elegan. Motif chevron geometris menampilkan kesan hangat dan kemewahan alami pada ruangan Anda.",
+      "extra": "Desain panel vertikal dengan pola chevron berulang, memberikan kesan kokoh dan bertekstur. Cocok untuk ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati solid modern dengan motif chevron cokelat madu untuk interior mewah",
+      "seo_title": "Pintu Jati Chevron Modern, Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-modern-chevron-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-132.webp"
       ]
     }
   ]
