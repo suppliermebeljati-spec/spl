@@ -9590,5 +9590,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 78.8,
     "from_cache": false
+  },
+  "pintu-57.webp::48786::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Klasik Jepara Motif Daun Emas Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran detail motif daun yang memancarkan kemewahan otentik. Cocok mempercantik ruang utama bernuansa tradisional.",
+    "extra": "Terdiri dari dua daun pintu dengan panel kaca di bagian tengah, menampilkan detail ukiran relief yang kaya.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara motif daun cokelat madu dengan panel kaca",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Jepara",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-57.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.9,
+    "from_cache": false
+  },
+  "pintu-58.webp::37362::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Flora Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Wood",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan motif flora timbul, menampilkan kesan kemewahan abadi pada ruang utama Anda.",
+    "extra": "Ukiran relief detail pada seluruh permukaan panel, memberikan kedalaman visual yang dramatis. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif flora cokelat tua Sultan Klasik Furniture",
+    "seo_title": "Pintu Jati Ukir Klasik Flora Cokelat Tua",
+    "seo_slug": "pintu-ukir-jati-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-58.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.9,
+    "from_cache": false
   }
 }
