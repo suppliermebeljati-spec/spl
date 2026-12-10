@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:35:03",
-  "count": 397,
+  "generated_at": "2026-12-10T17:38:48",
+  "count": 399,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9925,6 +9925,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-24.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Elegan Nusantara",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Elegan Nusantara",
+      "sku": "SKF-DTD6YY",
+      "base_sku": "SKF-DTD6YY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain gebyok tradisional. menampilkan kesan kemewahan otentik pada ruang utama Anda.",
+      "extra": "Memiliki panel ukiran detail di bagian atas dan bawah, serta panel kaca berukir di bagian tengah untuk pencahayaan alami.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua motif gebyok mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Gebyok Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-25.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Gebyok Mewah untuk Rumah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Motif Gebyok Mewah untuk Rumah Elegan",
+      "sku": "SKF-MDC45Z",
+      "base_sku": "SKF-MDC45Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, menampilkan kemewahan alami dan sentuhan arsitektur klasik yang kokoh.",
+      "extra": "Memiliki panel kaca lengkung di bagian atas dan panel kayu berukir di bagian bawah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir gebyok warna cokelat madu dengan panel kaca lengkung",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-26.webp"
       ]
     }
   ]
