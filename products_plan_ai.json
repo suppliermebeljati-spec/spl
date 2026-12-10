@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:35:55",
-  "count": 517,
+  "generated_at": "2026-12-10T22:40:55",
+  "count": 519,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12925,6 +12925,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-144.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Panel Vertikal Motif Alam Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Panel Vertikal Motif Alam Mewah",
+      "sku": "SKF-79B7DC",
+      "base_sku": "SKF-79B7DC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan panel vertikal elegan dan ukiran motif alam yang kaya. menampilkan kesan hangat dan berkelas pada setiap ruangan.",
+      "extra": "Dilengkapi panel ukiran di bagian atas pintu, desain dua daun pintu, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati solid dengan panel vertikal cokelat madu dan ukiran motif alam klasik",
+      "seo_title": "Pintu Kayu Jati Klasik Ukir Panel Vertikal",
+      "seo_slug": "pintu-kayu-jati-klasik-ukir-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-145.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Panel Tebal Finishing Dark Brown",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Panel Tebal Finishing Dark Brown",
+      "sku": "SKF-TKPP6B",
+      "base_sku": "SKF-TKPP6B",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu jati mewah dengan panel ukiran elegan, menampilkan kesan kemegahan klasik pada setiap ruangan hunian Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran daun pada bingkai, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir panel dark brown bergaya klasik kontemporer",
+      "seo_title": "Pintu Jati Ukir Klasik Dark Brown Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-dark-brown",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-146.webp"
       ]
     }
   ]
