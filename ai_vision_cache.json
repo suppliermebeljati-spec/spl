@@ -9986,5 +9986,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.7,
     "from_cache": false
+  },
+  "pintu-75.webp::21146::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Dark Walnut Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Dark Walnut",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran daun natural yang elegan. menampilkan kesan kemewahan klasik pada setiap ruang hunian Anda.",
+    "extra": "Desain panel vertikal dengan motif ukiran daun yang detail, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir daun dark walnut model klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Ukir Daun Dark Walnut Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-daun-dark-walnut",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-75.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.9,
+    "from_cache": false
+  },
+  "pintu-76.webp::44444::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Klasik Jepara Motif Daun Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran relief motif daun yang sangat detail. menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Desain pintu ganda dengan lengkungan atas (arch top) dan detail ukiran flora yang padat, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat madu dengan lengkungan atas",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Daun",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-76.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.4,
+    "from_cache": false
   }
 }
