@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:46:59",
-  "count": 471,
+  "generated_at": "2026-12-10T20:52:24",
+  "count": 473,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11775,6 +11775,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-98.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Gebyok Motif Panel Kayu Madu",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Gebyok Motif Panel Kayu Madu",
+      "sku": "SKF-RA8VZP",
+      "base_sku": "SKF-RA8VZP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok khas Jepara, menampilkan serat alami kayu madu yang elegan untuk kesan berkelas.",
+      "extra": "Desain panel ganda dengan detail ukiran geometris dan motif floral di bagian atas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir gebyok warna cokelat madu dengan panel kayu klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Gebyok Klasik Sultan",
+      "seo_slug": "pintu-kayu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-99.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Hitam Solid, Elegan Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Hitam Solid, Elegan Mewah untuk Ruang Utama",
+      "sku": "SKF-62FAUT",
+      "base_sku": "SKF-62FAUT",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Doff Hitam",
+      "color": "Hitam pekat",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan finishing hitam doff, menampilkan detail ukiran elegan yang memperkuat kesan mewah dan kokoh.",
+      "extra": "Desain panel ganda dengan bingkai ukiran detail di sekeliling panel utama, cocok untuk pintu ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati hitam doff dengan ukiran klasik elegan untuk interior mewah",
+      "seo_title": "Pintu Jati Hitam Ukir Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-hitam-ukir-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-100.webp"
       ]
     }
   ]
