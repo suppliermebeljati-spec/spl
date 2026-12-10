@@ -10470,5 +10470,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.4,
     "from_cache": false
+  },
+  "pintu-97.webp::24194::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Klasik dengan Ventilasi Horizontal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid menampilkan perpaduan ukiran detail dan kisi-kisi ventilasi horizontal yang mewah. Cocok mempercantik ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran floral di bagian bawah dan kisi-kisi louver pada bagian atas, memberikan sirkulasi udara alami.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan ventilasi louver warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Ventilasi Klasik Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-ventilasi-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-97.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.3,
+    "from_cache": false
+  },
+  "pintu-98.webp::50990::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Floral Gebyok Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Gebyok",
+    "description": "Pintu kayu jati ukir megah dengan detail floral yang kaya, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau area formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu gaya gebyok",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral",
+    "seo_slug": "pintu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-98.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.5,
+    "from_cache": false
   }
 }
