@@ -11834,5 +11834,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.6,
     "from_cache": false
+  },
+  "pintu-159.webp::34686::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Klasik Ukir Panel Horizontal Modern Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan panel ukiran geometris horizontal, menawarkan perpaduan elegan antara nuansa klasik dan sentuhan modern.",
+    "extra": "Desain panel terbagi menjadi beberapa bagian dengan pola ukiran geometris yang terstruktur rapi, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati solid dengan panel ukiran geometris cokelat madu gaya klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Panel Geometris Klasik",
+    "seo_slug": "pintu-kayu-jati-panel-geometris-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-159.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 109.7,
+    "from_cache": false
+  },
+  "pintu-160.webp::22820::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Finishing Natural Motif Panel Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural/Rustic",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel ukiran elegan, menawarkan sentuhan kemewahan klasik pada interior rumah Anda. Desainnya memadukan kehangatan kayu alami dengan detail ukiran yang presisi.",
+    "extra": "Memiliki panel tengah dengan desain geometris yang terbagi dua, memberikan kesan kokoh dan berkelas. Cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik finishing natural dengan panel paneling mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Finishing Natural Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-160.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 92.8,
+    "from_cache": false
   }
 }
