@@ -9062,5 +9062,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.4,
     "from_cache": false
+  },
+  "pintu-33.webp::38208::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Bintang Mewah untuk Rumah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran motif bintang geometris yang memukau. menampilkan kesan kemewahan abadi pada setiap ruangan.",
+    "extra": "Desain lengkung atas (arch), ukiran detail penuh pada panel pintu, cocok untuk ruang utama atau foyer.",
+    "seo_alt": "Pintu kayu jati ukir motif bintang klasik warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Bintang",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-bintang",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-33.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.8,
+    "from_cache": false
+  },
+  "pintu-34.webp::41468::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran relief motif daun yang sangat detail. menampilkan kesan kemewahan tradisional pada setiap ruangan.",
+    "extra": "Desain panel ganda dengan ukiran relief mendalam, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat tua Sultan Klasik Furniture",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Daun Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-34.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.1,
+    "from_cache": false
   }
 }
