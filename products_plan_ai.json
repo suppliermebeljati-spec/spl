@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:49:11",
-  "count": 403,
+  "generated_at": "2026-12-10T17:54:06",
+  "count": 405,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10075,6 +10075,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-30.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Flora Mewah Jepara",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Flora Mewah Jepara",
+      "sku": "SKF-EK49A9",
+      "base_sku": "SKF-EK49A9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kemewahan alami dan detail seni Jepara yang otentik.",
+      "extra": "Ukiran panel tengah menampilkan motif dedaunan dan burung dengan detail relief yang sangat kaya, cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat madu",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Flora",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-31.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Klasik Ukir Panel Horizontal Motif Kayu Solid Mewah",
+      "base_title": "Pintu Jati Klasik Ukir Panel Horizontal Motif Kayu Solid Mewah",
+      "sku": "SKF-D7TZ9T",
+      "base_sku": "SKF-D7TZ9T",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain panel horizontal elegan. Ukiran detail menampilkan kesan kemewahan alami untuk ruang utama Anda.",
+      "extra": "Terdiri dari dua daun pintu, menampilkan kombinasi panel louvered dan panel ukir solid pada bagian bawah.",
+      "seo_alt": "Pintu kayu jati klasik dua daun dengan panel louvered dan ukiran cokelat tua",
+      "seo_title": "Pintu Jati Klasik Panel Horizontal Ukir Mewah",
+      "seo_slug": "pintu-jati-klasik-panel-horizontal-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-32.webp"
       ]
     }
   ]
