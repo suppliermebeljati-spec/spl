@@ -9194,5 +9194,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.2,
     "from_cache": false
+  },
+  "pintu-39.webp::21224::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Klasik Motif Vertikal Ukir Daun Jati Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu jati solid dengan desain vertikal elegan dan aksen ukiran bundar. menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Memiliki panel vertikal yang tegas dan satu panel tengah dengan ukiran motif matahari/daun yang detail. Cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati solid dengan finishing cokelat madu, menampilkan panel vertikal dan ukiran bundar klasik.",
+    "seo_title": "Pintu Kayu Jati Vertikal Ukir Daun Klasik",
+    "seo_slug": "pintu-kayu-jati-vertikal-ukir-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-39.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.1,
+    "from_cache": false
+  },
+  "pintu-40.webp::39972::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Rustic Klasik Motif Panel Vertikal Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Abu-abu",
+    "style": "Rustic Klasik",
+    "description": "Pintu kayu jati dengan finishing rustic natural, menampilkan panel vertikal tegas dan ukiran detail yang memberikan karakter kuat pada interior.",
+    "extra": "Desain panel vertikal yang menonjolkan serat alami kayu jati, cocok untuk ruang tamu bergaya pedesaan mewah.",
+    "seo_alt": "Pintu kayu jati rustic klasik dengan panel vertikal dan ukiran detail warna cokelat abu-abu",
+    "seo_title": "Pintu Kayu Jati Rustic Panel Vertikal Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-rustic-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-40.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.3,
+    "from_cache": false
   }
 }

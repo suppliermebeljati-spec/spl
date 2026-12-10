@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:14:20",
-  "count": 411,
+  "generated_at": "2026-12-10T18:19:17",
+  "count": 413,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10230,8 +10230,8 @@
     {
       "title": "Pintu Kayu Jati Ukir Natural Minimalis Modern Klasik Jepara",
       "base_title": "Pintu Kayu Jati Ukir Natural Minimalis Modern Klasik Jepara",
-      "sku": "SKF-WF5ZPL",
-      "base_sku": "SKF-WF5ZPL",
+      "sku": "SKF-DZK256",
+      "base_sku": "SKF-DZK256",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Jati",
@@ -10255,8 +10255,8 @@
     {
       "title": "Pintu Kayu Jati Klasik Ukir Panel Tebal Motif Megah Mewah",
       "base_title": "Pintu Kayu Jati Klasik Ukir Panel Tebal Motif Megah Mewah",
-      "sku": "SKF-JQCSBD",
-      "base_sku": "SKF-JQCSBD",
+      "sku": "SKF-FT3BBB",
+      "base_sku": "SKF-FT3BBB",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Jati",
@@ -10275,6 +10275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-38.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Motif Vertikal Ukir Daun Jati Premium",
+      "base_title": "Pintu Kayu Jati Klasik Motif Vertikal Ukir Daun Jati Premium",
+      "sku": "SKF-6NLTYJ",
+      "base_sku": "SKF-6NLTYJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu jati solid dengan desain vertikal elegan dan aksen ukiran bundar. menampilkan kesan kemewahan alami pada setiap ruangan.",
+      "extra": "Memiliki panel vertikal yang tegas dan satu panel tengah dengan ukiran motif matahari/daun yang detail. Cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati solid dengan finishing cokelat madu, menampilkan panel vertikal dan ukiran bundar klasik.",
+      "seo_title": "Pintu Kayu Jati Vertikal Ukir Daun Klasik",
+      "seo_slug": "pintu-kayu-jati-vertikal-ukir-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-39.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Rustic Klasik Motif Panel Vertikal Tebal",
+      "base_title": "Pintu Kayu Jati Rustic Klasik Motif Panel Vertikal Tebal",
+      "sku": "SKF-2TCZFV",
+      "base_sku": "SKF-2TCZFV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Abu-abu",
+      "style": "Rustic Klasik",
+      "ai_description": "Pintu kayu jati dengan finishing rustic natural, menampilkan panel vertikal tegas dan ukiran detail yang memberikan karakter kuat pada interior.",
+      "extra": "Desain panel vertikal yang menonjolkan serat alami kayu jati, cocok untuk ruang tamu bergaya pedesaan mewah.",
+      "seo_alt": "Pintu kayu jati rustic klasik dengan panel vertikal dan ukiran detail warna cokelat abu-abu",
+      "seo_title": "Pintu Kayu Jati Rustic Panel Vertikal Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-rustic-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-40.webp"
       ]
     }
   ]
