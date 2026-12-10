@@ -8930,5 +8930,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.6,
     "from_cache": false
+  },
+  "pintu-27.webp::45770::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati ukir megah dengan detail motif daun yang kaya. menampilkan kesan kemewahan klasik pada setiap ruang hunian Anda.",
+    "extra": "Pintu ganda dengan ukiran relief mendalam, finishing cokelat tua alami, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat gelap untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Daun Sultan",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-27.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 113.2,
+    "from_cache": false
+  },
+  "pintu-28.webp::29542::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Solid Minimalis Modern Motif Vertikal Klasik",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Minimalis Kontemporer",
+    "description": "Pintu kayu jati solid dengan desain vertikal modern, menampilkan serat alami kayu yang elegan untuk sentuhan hangat pada hunian Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran geometris halus pada bagian tengah, sangat cocok untuk ruang tamu atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu jati solid minimalis modern dengan finishing cokelat madu dan panel vertikal",
+    "seo_title": "Pintu Kayu Jati Minimalis Vertikal Cokelat Madu",
+    "seo_slug": "pintu-kayu-jati-minimalis-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-28.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.8,
+    "from_cache": false
   }
 }
