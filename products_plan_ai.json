@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:32:22",
-  "count": 515,
+  "generated_at": "2026-12-10T22:35:55",
+  "count": 517,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12875,6 +12875,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-142.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Geometri Motif Berlapis Natural Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Geometri Motif Berlapis Natural Mewah",
+      "sku": "SKF-7KEL7R",
+      "base_sku": "SKF-7KEL7R",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan detail ukiran geometri yang elegan. Desainnya memadukan kekokohan kayu alami dengan sentuhan kemewahan visual.",
+      "extra": "Pintu ganda dengan panel ukiran berlapis, memberikan kesan megah untuk ruang utama atau ruang tamu premium.",
+      "seo_alt": "Pintu kayu jati ukir geometri cokelat madu gaya klasik kontemporer",
+      "seo_title": "Pintu Kayu Jati Ukir Geometri Natural Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-geometri-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-143.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Flora Panel Ganda",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Flora Panel Ganda",
+      "sku": "SKF-2PC5MY",
+      "base_sku": "SKF-2PC5MY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Dark Wood",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief yang kaya detail, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat tua dengan panel ganda",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-144.webp"
       ]
     }
   ]
