@@ -8710,5 +8710,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.1,
     "from_cache": false
+  },
+  "pintu-17.webp::47784::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jawa",
+    "description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. Menghadirkan kemewahan tradisional untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran vertikal yang mendominasi, dengan bingkai tebal khas furniture Jepara.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-17.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 109.7,
+    "from_cache": false
+  },
+  "pintu-18.webp::39576::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Floral Rustic Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Rustic",
+    "description": "Pintu jati ukir dengan sentuhan rustic natural, menampilkan detail floral yang mewah. Cocok mempercantik ruang utama dengan nuansa klasik elegan.",
+    "extra": "Pintu panel dengan ukiran relief motif floral yang padat, memberikan kesan kokoh dan berkelas. Ideal untuk ruang tamu atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu jati ukir motif floral rustic natural untuk ruang tamu",
+    "seo_title": "Pintu Jati Ukir Rustic Klasik Sultan Klasik Furniture",
+    "seo_slug": "pintu-jati-ukir-rustic-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-18.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.8,
+    "from_cache": false
   }
 }

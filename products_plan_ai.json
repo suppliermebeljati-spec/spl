@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:18:07",
-  "count": 389,
+  "generated_at": "2026-12-10T17:22:39",
+  "count": 391,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9725,6 +9725,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-16.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-BRSUFK",
+      "base_sku": "SKF-BRSUFK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jawa",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. Menghadirkan kemewahan tradisional untuk ruang utama Anda.",
+      "extra": "Memiliki panel ukiran vertikal yang mendominasi, dengan bingkai tebal khas furniture Jepara.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-17.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Floral Rustic Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Floral Rustic Mewah Elegan",
+      "sku": "SKF-6YNVMG",
+      "base_sku": "SKF-6YNVMG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Rustic",
+      "ai_description": "Pintu jati ukir dengan sentuhan rustic natural, menampilkan detail floral yang mewah. Cocok mempercantik ruang utama dengan nuansa klasik elegan.",
+      "extra": "Pintu panel dengan ukiran relief motif floral yang padat, memberikan kesan kokoh dan berkelas. Ideal untuk ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir motif floral rustic natural untuk ruang tamu",
+      "seo_title": "Pintu Jati Ukir Rustic Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-ukir-rustic-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-18.webp"
       ]
     }
   ]
