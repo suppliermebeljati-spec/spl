@@ -9546,5 +9546,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.9,
     "from_cache": false
+  },
+  "pintu-55.webp::48202::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati ukir megah dengan detail relief mendalam, menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Ukiran penuh motif flora dan fauna, finishing cokelat madu alami, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok cokelat tua untuk rumah mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-55.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.0,
+    "from_cache": false
+  },
+  "pintu-56.webp::20098::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Flora Natural, Elegan Klasik Modern",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan ukiran flora alami yang memukau, menampilkan kesan kehangatan dan kemewahan pada setiap ruangan.",
+    "extra": "Ukiran motif ranting dan bunga yang detail, finishing natural menonjolkan serat kayu jati asli, cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir flora natural finishing cokelat muda gaya klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Ukir Flora Natural Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-flora-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-56.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.8,
+    "from_cache": false
   }
 }
