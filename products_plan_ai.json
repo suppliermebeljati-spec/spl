@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:54:47",
-  "count": 453,
+  "generated_at": "2026-12-10T19:59:33",
+  "count": 455,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11325,6 +11325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-80.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-6YJWNB",
+      "base_sku": "SKF-6YJWNB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kental. menampilkan kesan kemewahan klasik pada setiap ruang utama Anda.",
+      "extra": "Memiliki panel ukiran berlapis dan bingkai tebal, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat tua",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-81.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Daun Emas Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Daun Emas Elegan",
+      "sku": "SKF-YFLEPK",
+      "base_sku": "SKF-YFLEPK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan klasik pada ruang utama Anda.",
+      "extra": "Terdiri dari dua daun pintu, dilengkapi panel kaca transparan di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang keluarga.",
+      "seo_alt": "Pintu kayu jati ukir klasik dua daun dengan panel kaca cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Mewah Motif Daun",
+      "seo_slug": "pintu-jati-ukir-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-82.webp"
       ]
     }
   ]
