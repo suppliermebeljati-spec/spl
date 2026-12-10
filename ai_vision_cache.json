@@ -10734,5 +10734,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.2,
     "from_cache": false
+  },
+  "pintu-109.webp::34646::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Wood",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir megah menampilkan detail flora rumit, menampilkan kesan kemewahan otentik pada ruang utama Anda.",
+    "extra": "Ukiran relief mendalam dengan motif dedaunan dan burung, cocok untuk ruang tamu utama atau ruang keluarga bernuansa tradisional.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat tua dengan motif flora detail",
+    "seo_title": "Pintu Ukir Kayu Jati Klasik Motif Flora Sultan",
+    "seo_slug": "pintu-ukir-kayu-jati-klasik-motif-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-109.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.9,
+    "from_cache": false
+  },
+  "pintu-110.webp::46620::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Relief Tebal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir mewah dengan relief mendalam, menampilkan keagungan desain klasik Jepara yang kokoh dan berkelas.",
+    "extra": "Pintu ganda dengan panel ukiran relief penuh, memberikan kesan megah untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah motif relief cokelat tua untuk ruang tamu",
+    "seo_title": "Pintu Jati Ukir Klasik Mewah Motif Relief",
+    "seo_slug": "pintu-jati-ukir-klasik-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-110.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.4,
+    "from_cache": false
   }
 }
