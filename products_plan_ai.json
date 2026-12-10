@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:59:07",
-  "count": 407,
+  "generated_at": "2026-12-10T18:03:38",
+  "count": 409,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10175,6 +10175,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-34.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Floral Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Jati Klasik Motif Floral Mewah untuk Ruang Utama",
+      "sku": "SKF-DMSPFD",
+      "base_sku": "SKF-DMSPFD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+      "extra": "Ukiran panel tengah menampilkan motif sulur daun yang sangat detail, cocok untuk pintu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir motif floral natural finishing cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Floral Natural",
+      "seo_slug": "pintu-jati-ukir-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-35.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Motif Daun Mega, Finishing Natural Klasik",
+      "base_title": "Pintu Ukir Kayu Jati Motif Daun Mega, Finishing Natural Klasik",
+      "sku": "SKF-HPZVAS",
+      "base_sku": "SKF-HPZVAS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun mega yang megah, menampilkan kesan hangat dan elegan pada ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran relief daun yang sangat detail, cocok untuk ruang keluarga atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir motif daun mega finishing natural untuk interior mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Daun Mega Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-daun-mega-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-36.webp"
       ]
     }
   ]
