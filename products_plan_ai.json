@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:36:49",
-  "count": 445,
+  "generated_at": "2026-12-10T19:40:41",
+  "count": 447,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11125,6 +11125,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-72.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-2JFBQV",
+      "base_sku": "SKF-2JFBQV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jawa",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Pintu ganda dengan panel ukiran relief penuh, finishing cokelat alami yang menonjolkan serat kayu jati.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok cokelat tua untuk ruang utama",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-73.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Klasik Ukir Tebal Motif Rustic Cokelat Madu Mewah",
+      "base_title": "Pintu Jati Klasik Ukir Tebal Motif Rustic Cokelat Madu Mewah",
+      "sku": "SKF-PD5DKT",
+      "base_sku": "SKF-PD5DKT",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan finishing natural rustic, menampilkan serat kayu alami yang kaya dan elegan untuk kesan berkelas ruangan Anda.",
+      "extra": "Desain panel vertikal dengan tekstur serat kayu yang menonjol, memberikan kesan kokoh dan berkarakter kuat.",
+      "seo_alt": "Pintu kayu jati solid dengan finishing cokelat madu motif rustic klasik untuk interior mewah",
+      "seo_title": "Pintu Jati Rustic Klasik Cokelat Madu Sultan Klasik",
+      "seo_slug": "pintu-jati-rustic-klasik-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-74.webp"
       ]
     }
   ]
