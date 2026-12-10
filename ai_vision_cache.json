@@ -12054,5 +12054,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.3,
     "from_cache": false
+  },
+  "pintu-169.webp::28000::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Modern Minimalis dengan Kisi-kisi Horizontal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Muda Natural",
+    "style": "Modern Kontemporer",
+    "description": "Pintu kayu jati modern menampilkan perpaduan kisi-kisi horizontal dan ukiran panel elegan. Desain ini menampilkan kesan hangat pada interior rumah Anda.",
+    "extra": "Memiliki bagian atas dengan kisi-kisi louver horizontal dan panel bawah berukir relief klasik.",
+    "seo_alt": "Pintu kayu jati modern dengan kisi-kisi horizontal dan ukiran panel natural",
+    "seo_title": "Pintu Kayu Jati Modern Kisi-kisi Natural",
+    "seo_slug": "pintu-kayu-jati-modern-kisi-horizontal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-169.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 71.7,
+    "from_cache": false
+  },
+  "pintu-170.webp::41468::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Floral Tebal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir mewah dengan motif floral padat, menampilkan kesan elegan dan megah pada setiap ruangan utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu atau kamar tidur utama bernuansa tradisional.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral Natural",
+    "seo_slug": "pintu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-170.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.7,
+    "from_cache": false
   }
 }
