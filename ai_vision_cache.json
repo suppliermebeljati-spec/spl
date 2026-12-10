@@ -11878,5 +11878,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 92.8,
     "from_cache": false
+  },
+  "pintu-161.webp::45658::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Geometris Mewah Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Vintage",
+    "color": "Abu Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati kokoh dengan ukiran geometris detail, menampilkan kesan elegan bernuansa klasik pada hunian Anda.",
+    "extra": "Desain panel ganda dengan ventilasi ukir di bagian atas, finishing rustic memberikan karakter kayu alami yang kuat.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif geometris finishing rustic abu cokelat",
+    "seo_title": "Pintu Jati Ukir Klasik Rustic Geometris",
+    "seo_slug": "pintu-jati-ukir-klasik-rustic-geometris",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-161.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.4,
+    "from_cache": false
+  },
+  "pintu-162.webp::34074::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Floral Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kehangatan alami dan kemewahan ukiran tradisional Jepara.",
+    "extra": "Ukiran relief motif bunga dan sulur yang sangat detail, memberikan karakter kuat pada pintu utama rumah.",
+    "seo_alt": "Pintu kayu jati ukir floral klasik warna cokelat madu dengan finishing natural",
+    "seo_title": "Pintu Jati Ukir Floral Klasik Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-floral-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-162.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.0,
+    "from_cache": false
   }
 }
