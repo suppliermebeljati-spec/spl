@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:26:52",
-  "count": 441,
+  "generated_at": "2026-12-10T19:32:06",
+  "count": 443,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11025,6 +11025,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-68.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Modern Minimalis dengan Detail Louver Horizontal",
+      "base_title": "Pintu Kayu Jati Modern Minimalis dengan Detail Louver Horizontal",
+      "sku": "SKF-RRVZK8",
+      "base_sku": "SKF-RRVZK8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Muda Natural",
+      "style": "Modern Klasik",
+      "ai_description": "Pintu kayu jati dengan desain modern elegan, menampilkan kombinasi panel louver horizontal dan ukiran klasik halus.",
+      "extra": "Memiliki panel atas bergaris louver dan panel bawah dengan ukiran relief floral yang menawan, cocok untuk ruang tamu bergaya kontemporer.",
+      "seo_alt": "Pintu kayu jati modern dengan panel louver horizontal dan ukiran relief cokelat muda",
+      "seo_title": "Pintu Kayu Jati Louver Modern Rustic",
+      "seo_slug": "pintu-kayu-jati-modern-louver-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "32500000",
+      "image_files": [
+        "pintu-69.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Floral Gebyok Jepara Asli",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Floral Gebyok Jepara Asli",
+      "sku": "SKF-ZUMERE",
+      "base_sku": "SKF-ZUMERE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail floral mendalam, menampilkan kemewahan ukiran tradisional Jepara yang otentik.",
+      "extra": "Desain pintu ganda dengan panel ukiran relief penuh, memberikan kesan agung untuk ruang utama atau ruang tamu.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu gaya Jepara",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Floral Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-motif-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-70.webp"
       ]
     }
   ]
