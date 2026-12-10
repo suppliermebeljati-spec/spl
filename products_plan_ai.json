@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:40:55",
-  "count": 519,
+  "generated_at": "2026-12-10T22:45:30",
+  "count": 521,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12975,6 +12975,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-146.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Klasik Ukir Panel Lengkung Mewah untuk Ruang Utama",
+      "base_title": "Pintu Jati Klasik Ukir Panel Lengkung Mewah untuk Ruang Utama",
+      "sku": "SKF-EJECKB",
+      "base_sku": "SKF-EJECKB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan desain lengkung elegan dan panel ukir detail. menampilkan kesan kemewahan alami pada setiap ruangan.",
+      "extra": "Memiliki dua daun pintu dengan panel ukiran relief yang kaya motif flora, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir panel lengkung warna cokelat tua gaya klasik",
+      "seo_title": "Pintu Jati Ukir Klasik Panel Lengkung",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-lengkung",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-147.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Panel Kayu Solid Tebal",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Panel Kayu Solid Tebal",
+      "sku": "SKF-Z75LD7",
+      "base_sku": "SKF-Z75LD7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan keindahan serat alami dan detail ukiran klasik Jepara yang elegan.",
+      "extra": "Terdiri dari dua daun pintu dengan panel ukiran simetris, memberikan kesan megah untuk ruang utama atau ruang tamu.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif panel cokelat tua untuk rumah mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-panel",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-148.webp"
       ]
     }
   ]

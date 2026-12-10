@@ -11570,5 +11570,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.4,
     "from_cache": false
+  },
+  "pintu-147.webp::32020::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Klasik Ukir Panel Lengkung Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan desain lengkung elegan dan panel ukir detail. menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Memiliki dua daun pintu dengan panel ukiran relief yang kaya motif flora, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir panel lengkung warna cokelat tua gaya klasik",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Lengkung",
+    "seo_slug": "pintu-jati-ukir-klasik-panel-lengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-147.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.9,
+    "from_cache": false
+  },
+  "pintu-148.webp::33334::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Panel Kayu Solid Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan keindahan serat alami dan detail ukiran klasik Jepara yang elegan.",
+    "extra": "Terdiri dari dua daun pintu dengan panel ukiran simetris, memberikan kesan megah untuk ruang utama atau ruang tamu.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif panel cokelat tua untuk rumah mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Panel Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-148.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.8,
+    "from_cache": false
   }
 }
