@@ -10250,5 +10250,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.0,
     "from_cache": false
+  },
+  "pintu-87.webp::32510::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Floral Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief yang kaya, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral cokelat tua Sultan Klasik Furniture",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJF",
+    "source_image": "pintu-87.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.1,
+    "from_cache": false
+  },
+  "pintu-88.webp::33464::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Alam Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun alami yang mendalam, menampilkan kesan elegan dan hangat pada ruang utama Anda.",
+    "extra": "Ukiran relief daun yang detail menutupi seluruh permukaan pintu, cocok untuk ruang tamu atau ruang keluarga bernuansa tradisional mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif daun cokelat tua gaya klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Ukir Daun Klasik Sultan Klasik Furniture",
+    "seo_slug": "pintu-kayu-jati-ukir-daun-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-88.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.5,
+    "from_cache": false
   }
 }
