@@ -10954,5 +10954,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 59.0,
     "from_cache": false
+  },
+  "pintu-119.webp::35892::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Geometris Klasik Mewah Jepara Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan panel ukiran geometris yang elegan. Desainnya menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Memiliki panel ukiran motif sarang lebah yang terbagi dalam dua bagian, memberikan kesan kokoh dan berkelas.",
+    "seo_alt": "Pintu kayu jati ukir geometris warna cokelat madu gaya klasik untuk ruang utama",
+    "seo_title": "Pintu Kayu Jati Ukir Geometris Natural Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-geometris-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-119.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.3,
+    "from_cache": false
+  },
+  "pintu-120.webp::35768::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Modern Motif Chevron Kayu Alami Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Modern Klasik",
+    "description": "Pintu kayu jati dengan desain modern elegan, menampilkan motif chevron geometris yang menawan. Cocok mempercantik ruang tamu atau area utama rumah Anda.",
+    "extra": "Pintu ganda dengan panel ukiran chevron pada bagian atas, memberikan kesan lapang dan mewah. Finishing kayu jati alami menonjolkan serat kayu.",
+    "seo_alt": "Pintu ganda kayu jati modern dengan motif chevron cokelat madu",
+    "seo_title": "Pintu Jati Chevron Modern Finishing Natural",
+    "seo_slug": "pintu-jati-chevron-modern-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-120.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.3,
+    "from_cache": false
   }
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T21:36:46",
-  "count": 491,
+  "generated_at": "2026-12-10T21:40:24",
+  "count": 493,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12275,6 +12275,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-118.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Geometris Klasik Mewah Jepara Premium",
+      "base_title": "Pintu Kayu Jati Ukir Geometris Klasik Mewah Jepara Premium",
+      "sku": "SKF-XC85FP",
+      "base_sku": "SKF-XC85FP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan panel ukiran geometris yang elegan. Desainnya menampilkan kesan kemewahan alami pada setiap ruangan.",
+      "extra": "Memiliki panel ukiran motif sarang lebah yang terbagi dalam dua bagian, memberikan kesan kokoh dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir geometris warna cokelat madu gaya klasik untuk ruang utama",
+      "seo_title": "Pintu Kayu Jati Ukir Geometris Natural Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-geometris-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-119.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Modern Motif Chevron Kayu Alami Mewah",
+      "base_title": "Pintu Jati Ukir Modern Motif Chevron Kayu Alami Mewah",
+      "sku": "SKF-EMU428",
+      "base_sku": "SKF-EMU428",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Modern Klasik",
+      "ai_description": "Pintu kayu jati dengan desain modern elegan, menampilkan motif chevron geometris yang menawan. Cocok mempercantik ruang tamu atau area utama rumah Anda.",
+      "extra": "Pintu ganda dengan panel ukiran chevron pada bagian atas, memberikan kesan lapang dan mewah. Finishing kayu jati alami menonjolkan serat kayu.",
+      "seo_alt": "Pintu ganda kayu jati modern dengan motif chevron cokelat madu",
+      "seo_title": "Pintu Jati Chevron Modern Finishing Natural",
+      "seo_slug": "pintu-jati-chevron-modern-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-120.webp"
       ]
     }
   ]
