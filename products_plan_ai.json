@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:25:26",
-  "count": 467,
+  "generated_at": "2026-12-10T20:31:20",
+  "count": 469,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11675,6 +11675,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-94.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Rumah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Rumah Elegan",
+      "sku": "SKF-ZQ9ETP",
+      "base_sku": "SKF-ZQ9ETP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+      "extra": "Memiliki panel ukiran vertikal yang kaya detail, cocok untuk pintu utama atau ruang keluarga bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir gebyok warna cokelat madu dengan desain klasik mewah",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-95.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Daun Melengkung Mewah Jepara",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Daun Melengkung Mewah Jepara",
+      "sku": "SKF-6VNW32",
+      "base_sku": "SKF-6VNW32",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran daun melengkung yang elegan. menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+      "extra": "Desain panel vertikal dengan ukiran scallop di bagian atas, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir daun melengkung finishing natural gaya klasik",
+      "seo_title": "Pintu Jati Ukir Daun Melengkung Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-daun-melengkung",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-96.webp"
       ]
     }
   ]
