@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:28:50",
-  "count": 539,
+  "generated_at": "2026-12-10T23:33:49",
+  "count": 541,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13475,6 +13475,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-166.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Relief Motif Flora Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Relief Motif Flora Mewah",
+      "sku": "SKF-NM2ZF5",
+      "base_sku": "SKF-NM2ZF5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief flora yang mendalam, menampilkan kesan kemewahan alami pada setiap ruangan.",
+      "extra": "Memiliki panel tengah berukir detail motif sulur daun, finishing natural yang menonjolkan serat kayu jati asli.",
+      "seo_alt": "Pintu kayu jati ukir relief motif flora warna cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Relief Klasik Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-relief-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-167.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Gebyok Motif Flora Mewah Nusantara",
+      "base_title": "Pintu Ukir Jati Klasik Gebyok Motif Flora Mewah Nusantara",
+      "sku": "SKF-QA34KA",
+      "base_sku": "SKF-QA34KA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Gebyok",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora detail, menampilkan kemewahan ukiran tradisional Jepara. Cocok memperkuat karakter ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran relief penuh, menampilkan motif sulur dan bunga khas ukiran Jepara, finishing natural.",
+      "seo_alt": "Pintu kayu jati ukir klasik gebyok motif flora warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Gebyok Natural",
+      "seo_slug": "pintu-jati-ukir-klasik-gebyok-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-168.webp"
       ]
     }
   ]
