@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:59:33",
-  "count": 455,
+  "generated_at": "2026-12-10T20:03:05",
+  "count": 457,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11375,6 +11375,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-82.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Natural Mewah",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Daun Natural Mewah",
+      "sku": "SKF-5P9E5C",
+      "base_sku": "SKF-5P9E5C",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang elegan. menampilkan kesan hangat dan kemewahan alami pada setiap ruangan.",
+      "extra": "Ukiran relief motif dedaunan yang detail, finishing natural yang menonjolkan serat kayu jati asli.",
+      "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu",
+      "seo_title": "Pintu Jati Ukir Daun Klasik Natural",
+      "seo_slug": "pintu-jati-ukir-daun-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-83.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Emas Mewah Jepara",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Daun Emas Mewah Jepara",
+      "sku": "SKF-YZP4BF",
+      "base_sku": "SKF-YZP4BF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural dengan aksen emas",
+      "color": "Cokelat gelap dan emas",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief motif daun yang kaya detail. Memberikan kesan megah dan elegan pada setiap ruangan.",
+      "extra": "Memiliki panel ukiran berlapis dan bingkai dekoratif berwarna emas, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat gelap dengan aksen emas mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-84.webp"
       ]
     }
   ]
