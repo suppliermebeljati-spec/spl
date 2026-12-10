@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:32:06",
-  "count": 443,
+  "generated_at": "2026-12-10T19:36:49",
+  "count": 445,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11075,6 +11075,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-70.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Panel Kayu Solid Mewah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Motif Panel Kayu Solid Mewah Elegan",
+      "sku": "SKF-7ZXB4R",
+      "base_sku": "SKF-7ZXB4R",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan kehangatan serat alami dan desain klasik Jepara yang kokoh.",
+      "extra": "Terdiri dari dua daun pintu dengan panel ukir berbingkai, memberikan kesan megah untuk ruang utama atau ruang tamu.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel cokelat madu, desain tradisional Jepara",
+      "seo_title": "Pintu Jati Ukir Klasik Panel Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-71.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Geometri Klasik Modern Minimalis Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Geometri Klasik Modern Minimalis Mewah",
+      "sku": "SKF-P7LZ8S",
+      "base_sku": "SKF-P7LZ8S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan panel ukiran geometri yang elegan, menawarkan perpaduan sempurna antara nuansa klasik dan sentuhan modern minimalis.",
+      "extra": "Desain panel terbagi menjadi empat bagian dengan pola anyaman geometris yang presisi, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati solid dengan ukiran geometri cokelat madu gaya klasik kontemporer",
+      "seo_title": "Pintu Kayu Jati Geometri Klasik Modern Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-geometri-klasik-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-72.webp"
       ]
     }
   ]
