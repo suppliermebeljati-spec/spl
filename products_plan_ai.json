@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:02:47",
-  "count": 431,
+  "generated_at": "2026-12-10T19:07:05",
+  "count": 433,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10775,6 +10775,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-58.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Gelap Elegan",
+      "sku": "SKF-NNC3XA",
+      "base_sku": "SKF-NNC3XA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Doff/Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Eropa. menampilkan kesan kemewahan dan keagungan pada setiap ruangan utama Anda.",
+      "extra": "Memiliki panel ukiran detail pada setiap daun pintu, cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan desain mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Mewah Cokelat Tua",
+      "seo_slug": "pintu-jati-ukir-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-59.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Rustic Motif Daun Jati Tua",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Rustic Motif Daun Jati Tua",
+      "sku": "SKF-VFQNN4",
+      "base_sku": "SKF-VFQNN4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Tua & Abu-abu Pudar",
+      "style": "Klasik Rustic",
+      "ai_description": "Pintu kayu jati dengan sentuhan rustic elegan, menampilkan ukiran detail motif daun yang menonjolkan karakter alami kayu.",
+      "extra": "Memiliki panel tengah berukir melingkar dengan aksen serat kayu yang sangat terlihat, cocok untuk ruang tamu bernuansa pedesaan mewah.",
+      "seo_alt": "Pintu kayu jati rustic ukir motif daun tua dengan finishing natural cokelat",
+      "seo_title": "Pintu Kayu Jati Rustic Ukir Klasik",
+      "seo_slug": "pintu-kayu-jati-rustic-ukir-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-60.webp"
       ]
     }
   ]
