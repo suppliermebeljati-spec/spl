@@ -11350,5 +11350,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.2,
     "from_cache": false
+  },
+  "pintu-137.webp::19876::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Solid Finishing Hitam Modern Minimalis Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Doff Hitam",
+    "color": "Hitam",
+    "style": "Modern Klasik",
+    "description": "Pintu kayu jati solid dengan finishing hitam pekat, menampilkan sentuhan ukiran elegan pada panel sampingnya.",
+    "extra": "Dilengkapi dengan handle pintu modern berwarna hitam, desain panel vertikal memberikan kesan kokoh dan mewah.",
+    "seo_alt": "Pintu kayu jati hitam modern dengan ukiran panel samping elegan",
+    "seo_title": "Pintu Kayu Jati Hitam Modern Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-hitam-modern",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-137.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.6,
+    "from_cache": false
+  },
+  "pintu-138.webp::24876::gemma4:e4b::v3.3": {
+    "title": "Pintu Panel Kayu Jati Modern Minimalis dengan Lis Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Matte",
+    "color": "Cokelat Muda Natural",
+    "style": "Modern Minimalis",
+    "description": "Pintu panel kayu jati menawarkan perpaduan sempurna antara desain modern dan sentuhan alami. Lis vertikal memberikan kesan tinggi dan elegan pada setiap ruangan.",
+    "extra": "Desain panel terdiri dari bagian atas bergaris horizontal dan bagian bawah dengan ukiran floral minimalis.",
+    "seo_alt": "Pintu kayu jati modern dengan panel bergaris horizontal dan ukiran floral natural",
+    "seo_title": "Pintu Kayu Jati Modern Lis Vertikal Natural",
+    "seo_slug": "pintu-kayu-jati-modern-lis-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-138.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.5,
+    "from_cache": false
   }
 }
