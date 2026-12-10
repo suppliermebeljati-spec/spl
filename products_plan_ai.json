@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:29:40",
-  "count": 417,
+  "generated_at": "2026-12-10T18:34:37",
+  "count": 419,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10425,6 +10425,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-44.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Flora Mewah Ukiran Tangan Jepara",
+      "base_title": "Pintu Ukir Jati Klasik Motif Flora Mewah Ukiran Tangan Jepara",
+      "sku": "SKF-6JGLVJ",
+      "base_sku": "SKF-6JGLVJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora mendetail, menampilkan kemewahan ukiran tangan khas Jepara. Cocok memperkuat karakter ruang utama Anda.",
+      "extra": "Ukiran relief penuh pada kedua panel pintu, memberikan kedalaman visual dan sentuhan warisan budaya.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora",
+      "seo_slug": "pintu-jati-ukir-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-45.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Ruang Utama",
+      "sku": "SKF-ZMUBEM",
+      "base_sku": "SKF-ZMUBEM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+      "extra": "Memiliki panel ukiran simetris dengan detail relief yang kaya, sangat cocok untuk pintu ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir gebyok cokelat tua bergaya klasik untuk interior mewah",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-46.webp"
       ]
     }
   ]
