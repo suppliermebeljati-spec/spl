@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:17:52",
-  "count": 437,
+  "generated_at": "2026-12-10T19:22:28",
+  "count": 439,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10925,6 +10925,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-64.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Motif Gelombang Modern Ukiran Minimalis Elegan",
+      "base_title": "Pintu Kayu Jati Motif Gelombang Modern Ukiran Minimalis Elegan",
+      "sku": "SKF-TNPJ3S",
+      "base_sku": "SKF-TNPJ3S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood Grain",
+      "color": "Cokelat Madu",
+      "style": "Modern Kontemporer",
+      "ai_description": "Pintu kayu jati dengan motif gelombang vertikal menampilkan kesan elegan pada interior modern Anda. Desain serat alami ini memperkuat kesan mewah dan berkelas.",
+      "extra": "Pintu solid dengan tekstur serat kayu jati yang menonjol, memberikan kesan dinamis dan artistik pada setiap panelnya. Cocok untuk ruang utama atau kamar tidur premium.",
+      "seo_alt": "Pintu kayu jati motif gelombang vertikal finishing natural untuk interior modern",
+      "seo_title": "Pintu Kayu Jati Motif Gelombang Natural Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-motif-gelombang-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-65.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Panel Rustic Madu",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Panel Rustic Madu",
+      "sku": "SKF-NWNA4M",
+      "base_sku": "SKF-NWNA4M",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran panel elegan, menawarkan sentuhan hangat dan kemewahan alami untuk ruang utama Anda.",
+      "extra": "Memiliki desain lengkung khas dengan aksen ukiran geometris di sekeliling panel pintu.",
+      "seo_alt": "Pintu kayu jati ukir panel lengkung finishing natural madu",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Rustic Madu",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-rustic-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-66.webp"
       ]
     }
   ]
