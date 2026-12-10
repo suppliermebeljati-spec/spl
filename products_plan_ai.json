@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T16:55:52",
-  "count": 379,
+  "generated_at": "2026-12-10T16:59:45",
+  "count": 381,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -9475,6 +9475,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-6.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Premium Jepara",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Premium Jepara",
+      "sku": "SKF-JHDTBH",
+      "base_sku": "SKF-JHDTBH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. Menghadirkan kemewahan otentik untuk ruang utama Anda.",
+      "extra": "Memiliki panel kayu solid dengan ukiran relief mendalam, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-7.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Jati Natural",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Jati Natural",
+      "sku": "SKF-PSTVRZ",
+      "base_sku": "SKF-PSTVRZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok megah, menampilkan keindahan serat alami dan sentuhan kemewahan tradisional Jepara.",
+      "extra": "Memiliki panel kayu solid dengan detail ukiran relief yang kaya, sangat cocok untuk ruang tamu utama atau pintu masuk utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik gebyok warna cokelat madu dengan finishing natural",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-8.webp"
       ]
     }
   ]
