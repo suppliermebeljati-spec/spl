@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:52:24",
-  "count": 473,
+  "generated_at": "2026-12-10T20:57:55",
+  "count": 475,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -11825,6 +11825,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-100.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Klasik Ukir Tebal Motif Geometris Mewah Jepara",
+      "base_title": "Pintu Jati Klasik Ukir Tebal Motif Geometris Mewah Jepara",
+      "sku": "SKF-VNXSNH",
+      "base_sku": "SKF-VNXSNH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+      "extra": "Desain panel terbagi empat dengan motif ukiran relief yang kaya, cocok untuk ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan motif geometris mewah",
+      "seo_title": "Pintu Jati Klasik Ukir Geometris Sultan Klasik",
+      "seo_slug": "pintu-jati-klasik-ukir-geometris",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-101.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Jepara Motif Flora Mewah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Jepara Motif Flora Mewah Elegan",
+      "sku": "SKF-7FAZDE",
+      "base_sku": "SKF-7FAZDE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan motif flora klasik, menampilkan kesan kemewahan alami pada ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara motif flora cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-102.webp"
       ]
     }
   ]
