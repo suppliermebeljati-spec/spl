@@ -11790,5 +11790,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 79.8,
     "from_cache": false
+  },
+  "pintu-157.webp::32992::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Rustic Klasik Motif Ukir Panel Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Madu Tua",
+    "style": "Rustic Klasik",
+    "description": "Pintu kayu jati dengan finishing rustic natural, menampilkan tekstur serat kayu alami yang kuat dan elegan untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran dekoratif di bagian atas dan desain panel vertikal yang kokoh, sangat cocok untuk rumah bergaya pedesaan mewah.",
+    "seo_alt": "Pintu kayu jati rustic klasik dengan panel ukir dan finishing cokelat madu tua",
+    "seo_title": "Pintu Kayu Jati Rustic Klasik Motif Ukir",
+    "seo_slug": "pintu-kayu-jati-rustic-klasik-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-157.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.0,
+    "from_cache": false
+  },
+  "pintu-158.webp::34752::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Relief Tebal Mewah Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Wood",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir dengan motif relief mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+    "extra": "Desain panel vertikal dengan ukiran floral dan geometris yang kaya, sangat cocok untuk ruang tamu utama atau pintu masuk utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif relief cokelat tua untuk pintu utama",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Relief Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-relief-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-158.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.6,
+    "from_cache": false
   }
 }

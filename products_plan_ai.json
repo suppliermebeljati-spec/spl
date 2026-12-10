@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:04:39",
-  "count": 529,
+  "generated_at": "2026-12-10T23:10:19",
+  "count": 531,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13225,6 +13225,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-156.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Rustic Klasik Motif Ukir Panel Tebal",
+      "base_title": "Pintu Kayu Jati Rustic Klasik Motif Ukir Panel Tebal",
+      "sku": "SKF-5BWRDJ",
+      "base_sku": "SKF-5BWRDJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Madu Tua",
+      "style": "Rustic Klasik",
+      "ai_description": "Pintu kayu jati dengan finishing rustic natural, menampilkan tekstur serat kayu alami yang kuat dan elegan untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran dekoratif di bagian atas dan desain panel vertikal yang kokoh, sangat cocok untuk rumah bergaya pedesaan mewah.",
+      "seo_alt": "Pintu kayu jati rustic klasik dengan panel ukir dan finishing cokelat madu tua",
+      "seo_title": "Pintu Kayu Jati Rustic Klasik Motif Ukir",
+      "seo_slug": "pintu-kayu-jati-rustic-klasik-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-157.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Relief Tebal Mewah Nusantara",
+      "base_title": "Pintu Ukir Klasik Jati Motif Relief Tebal Mewah Nusantara",
+      "sku": "SKF-DSAL3L",
+      "base_sku": "SKF-DSAL3L",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Dark Wood",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir dengan motif relief mendalam, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran floral dan geometris yang kaya, sangat cocok untuk ruang tamu utama atau pintu masuk utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif relief cokelat tua untuk pintu utama",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Relief Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-relief-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-158.webp"
       ]
     }
   ]
