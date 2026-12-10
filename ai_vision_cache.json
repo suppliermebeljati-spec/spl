@@ -11174,5 +11174,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.5,
     "from_cache": false
+  },
+  "pintu-129.webp::33612::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan detail motif floral yang kaya. menampilkan kesan kemewahan tradisional pada ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel ukiran relief yang sangat detail, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat tua",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Floral",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-129.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.7,
+    "from_cache": false
+  },
+  "pintu-130.webp::35816::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Rustic, Finishing Natural Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Rustic",
+    "description": "Pintu jati solid dengan sentuhan ukiran klasik, menampilkan serat kayu alami yang menawan. Cocok memperkuat karakter ruangan bernuansa hangat.",
+    "extra": "Dilengkapi panel ukiran di bagian atas pintu, memberikan kesan megah dan berkarakter alami.",
+    "seo_alt": "Pintu kayu jati ukir klasik rustic dengan finishing cokelat madu alami",
+    "seo_title": "Pintu Jati Ukir Klasik Rustic Natural",
+    "seo_slug": "pintu-jati-ukir-klasik-rustic-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-130.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.2,
+    "from_cache": false
   }
 }

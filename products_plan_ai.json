@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:00:30",
-  "count": 501,
+  "generated_at": "2026-12-10T22:04:44",
+  "count": 503,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12525,6 +12525,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-128.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "sku": "SKF-PP9VQN",
+      "base_sku": "SKF-PP9VQN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif floral yang kaya. menampilkan kesan kemewahan tradisional pada ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran relief yang sangat detail, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat tua",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Floral",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-129.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Rustic, Finishing Natural Madu Mewah",
+      "base_title": "Pintu Ukir Jati Klasik Rustic, Finishing Natural Madu Mewah",
+      "sku": "SKF-6GWBT3",
+      "base_sku": "SKF-6GWBT3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Rustic",
+      "ai_description": "Pintu jati solid dengan sentuhan ukiran klasik, menampilkan serat kayu alami yang menawan. Cocok memperkuat karakter ruangan bernuansa hangat.",
+      "extra": "Dilengkapi panel ukiran di bagian atas pintu, memberikan kesan megah dan berkarakter alami.",
+      "seo_alt": "Pintu kayu jati ukir klasik rustic dengan finishing cokelat madu alami",
+      "seo_title": "Pintu Jati Ukir Klasik Rustic Natural",
+      "seo_slug": "pintu-jati-ukir-klasik-rustic-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-130.webp"
       ]
     }
   ]
