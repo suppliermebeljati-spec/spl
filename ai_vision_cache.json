@@ -9722,5 +9722,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.6,
     "from_cache": false
+  },
+  "pintu-63.webp::29972::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Daun Jati Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Memiliki panel tengah berukir relief daun yang menonjol, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+    "seo_alt": "Pintu kayu jati ukir motif daun cokelat madu gaya klasik",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Daun",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-63.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 107.6,
+    "from_cache": false
+  },
+  "pintu-64.webp::51710::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Panel Mewah Finishing Abu",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Finishing Abu-abu Tua",
+    "color": "Abu-abu Tua, Cokelat Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati ukir megah dengan panel detail, menampilkan kesan kemewahan klasik pada hunian Anda. Desainnya elegan dan kokoh.",
+    "extra": "Pintu ganda dengan ukiran panel geometris dan motif floral yang padat, cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik finishing abu-abu tua dengan panel detail mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Abu-abu Tua Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-abu-abu-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-64.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.5,
+    "from_cache": false
   }
 }

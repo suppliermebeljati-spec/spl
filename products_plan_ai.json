@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:12:38",
-  "count": 435,
+  "generated_at": "2026-12-10T19:17:52",
+  "count": 437,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10875,6 +10875,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-62.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Daun Jati Mewah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Motif Daun Jati Mewah Elegan",
+      "sku": "SKF-Z6K2XX",
+      "base_sku": "SKF-Z6K2XX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan alami pada setiap ruangan.",
+      "extra": "Memiliki panel tengah berukir relief daun yang menonjol, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir motif daun cokelat madu gaya klasik",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Daun",
+      "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-63.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Panel Mewah Finishing Abu",
+      "base_title": "Pintu Ukir Klasik Jati Motif Panel Mewah Finishing Abu",
+      "sku": "SKF-TYJQF8",
+      "base_sku": "SKF-TYJQF8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Finishing Abu-abu Tua",
+      "color": "Abu-abu Tua, Cokelat Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati ukir megah dengan panel detail, menampilkan kesan kemewahan klasik pada hunian Anda. Desainnya elegan dan kokoh.",
+      "extra": "Pintu ganda dengan ukiran panel geometris dan motif floral yang padat, cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing abu-abu tua dengan panel detail mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Abu-abu Tua Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-abu-abu-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-64.webp"
       ]
     }
   ]
