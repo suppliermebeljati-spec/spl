@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T21:40:24",
-  "count": 493,
+  "generated_at": "2026-12-10T21:45:43",
+  "count": 495,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -12325,6 +12325,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-120.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Jepara",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Jepara",
+      "sku": "SKF-V9FRWH",
+      "base_sku": "SKF-V9FRWH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif gebyok yang kaya detail, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain panel berukir berlapis, memberikan kesan kokoh dan elegan, sangat cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu jati ukir motif gebyok warna cokelat madu gaya klasik Jepara",
+      "seo_title": "Pintu Kayu Jati Ukir Gebyok Klasik Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-121.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Geometri Mewah Jepara",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Geometri Mewah Jepara",
+      "sku": "SKF-V8ZZVB",
+      "base_sku": "SKF-V8ZZVB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief geometris yang mendalam, menampilkan kesan kemewahan alami pada interior rumah Anda.",
+      "extra": "Desain panel terbagi dua, menampilkan motif lingkaran berulang dan ukiran floral halus pada bagian samping.",
+      "seo_alt": "Pintu kayu jati ukir motif lingkaran geometris finishing natural untuk ruang tamu mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Geometri Klasik Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-geometri-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-122.webp"
       ]
     }
   ]
