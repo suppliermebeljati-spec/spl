@@ -9502,5 +9502,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 47.1,
     "from_cache": false
+  },
+  "pintu-53.webp::32510::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif gebyok yang kaya detail, menampilkan kesan kemewahan otentik pada hunian Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-53.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 106.3,
+    "from_cache": false
+  },
+  "pintu-54.webp::26934::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Elegan untuk Ruangan Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati kokoh dengan ukiran motif daun yang menawan. Desainnya memadukan keanggunan klasik dengan sentuhan modern minimalis.",
+    "extra": "Ukiran relief motif daun yang detail, finishing kayu natural, cocok untuk pintu utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu jati ukir motif daun natural rustic untuk interior mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Motif Daun Natural",
+    "seo_slug": "pintu-kayu-jati-ukir-motif-daun-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-54.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.9,
+    "from_cache": false
   }
 }

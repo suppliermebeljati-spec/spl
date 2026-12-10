@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:48:54",
-  "count": 425,
+  "generated_at": "2026-12-10T18:53:21",
+  "count": 427,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -10625,6 +10625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-52.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-LRTG5J",
+      "base_sku": "SKF-LRTG5J",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif gebyok yang kaya detail, menampilkan kesan kemewahan otentik pada hunian Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-53.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Elegan untuk Ruangan Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Daun Elegan untuk Ruangan Mewah",
+      "sku": "SKF-TYFL2Z",
+      "base_sku": "SKF-TYFL2Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati kokoh dengan ukiran motif daun yang menawan. Desainnya memadukan keanggunan klasik dengan sentuhan modern minimalis.",
+      "extra": "Ukiran relief motif daun yang detail, finishing kayu natural, cocok untuk pintu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir motif daun natural rustic untuk interior mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Motif Daun Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-motif-daun-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-54.webp"
       ]
     }
   ]
