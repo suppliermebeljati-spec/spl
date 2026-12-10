@@ -11746,5 +11746,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.0,
     "from_cache": false
+  },
+  "pintu-155.webp::21142::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Natural, Desain Panel Vertikal Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan ukiran panel vertikal yang elegan, menampilkan kesan hangat dan kemewahan alami pada interior rumah Anda.",
+    "extra": "Memiliki desain panel ganda dengan motif ukiran flora yang halus, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir panel vertikal natural untuk interior rumah",
+    "seo_title": "Pintu Jati Ukir Panel Natural Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-panel-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-155.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 109.6,
+    "from_cache": false
+  },
+  "pintu-156.webp::48292::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan detail floral yang kaya, menampilkan kesan kemewahan abadi pada ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau ruang keluarga bernuansa tradisional.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat tua dengan motif floral mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Floral Mewah",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-156.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.8,
+    "from_cache": false
   }
 }
