@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:54:21",
-  "count": 1051,
+  "generated_at": "2026-12-11T19:59:28",
+  "count": 1053,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -26275,6 +26275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-678.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Mahkota Finishing Duco Biru Tua Elegan",
+      "base_title": "Gebyok Klasik Mewah Ukir Mahkota Finishing Duco Biru Tua Elegan",
+      "sku": "SKF-WLZDXS",
+      "base_sku": "SKF-WLZDXS",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas memberikan kesan megah pada ruangan Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran detail di bagian atas dan bingkai emas yang menonjol. Cocok sebagai titik fokus ruang tamu utama.",
+      "seo_alt": "Gebyok Kayu Mahoni biru tua dengan ukiran mahkota emas gaya klasik mewah",
+      "seo_title": "Gebyok Klasik Biru Tua Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "gebyok-klasik-biru-mahoni-ukir-mahkota",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "175000000",
+      "image_files": [
+        "pintu-679.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Elegan Jepara",
+      "sku": "SKF-A8PF28",
+      "base_sku": "SKF-A8PF28",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dark Grey & Gold",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco dark grey memberikan kesan megah dan elegan. Detail ukiran mewah siap mempercantik ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran berbingkai emas, desain panel vertikal yang kokoh, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna dark grey dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Dark Grey Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-klasik-dark-grey-kayu-mahoni-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-680.webp"
       ]
     }
   ]
