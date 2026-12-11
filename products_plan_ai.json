@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:16:17",
-  "count": 869,
+  "generated_at": "2026-12-11T12:21:29",
+  "count": 871,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -21725,6 +21725,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-496.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Mahkota Finishing Biru Tua Elegan",
+      "base_title": "Gebyok Klasik Mewah Ukir Mahkota Finishing Biru Tua Elegan",
+      "sku": "SKF-35NWZK",
+      "base_sku": "SKF-35NWZK",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruangan Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran detail di bagian atas dan aksen bingkai emas mewah. Cocok sebagai titik fokus ruang tamu utama.",
+      "seo_alt": "Gebyok kayu mahoni klasik finishing biru tua dengan ukiran mahkota dan aksen emas mewah",
+      "seo_title": "Gebyok Klasik Biru Tua Kayu Mahoni Ukiran Mahkota",
+      "seo_slug": "gebyok-klasik-biru-mahoni-ukiran-mahkota",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-497.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Hitam Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Hitam Modern Elegan",
+      "sku": "SKF-WW3NXW",
+      "base_sku": "SKF-WW3NXW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hitam memberikan kesan megah dan elegan untuk ruang utama Anda. Desain ukiran klasik bertemu sentuhan modern.",
+      "extra": "Memiliki panel ukiran detail di bagian tengah, memberikan kedalaman visual yang mewah. Cocok untuk pintu masuk utama atau ruang kerja premium.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik finishing duco hitam modern",
+      "seo_title": "Pintu Mahoni Duco Hitam Ukir Klasik Mewah",
+      "seo_slug": "pintu-mahoni-duco-hitam-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-498.webp"
       ]
     }
   ]
