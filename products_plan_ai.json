@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:06:10",
-  "count": 581,
+  "generated_at": "2026-12-11T01:10:58",
+  "count": 583,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14525,6 +14525,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-208.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Minimalis Modern Motif Panel Vertikal",
+      "base_title": "Pintu Kayu Jati Ukir Minimalis Modern Motif Panel Vertikal",
+      "sku": "SKF-WEUN96",
+      "base_sku": "SKF-WEUN96",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Modern Klasik",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan desain panel vertikal yang memberikan kesan hangat dan kokoh untuk ruang utama Anda.",
+      "extra": "Pintu memiliki dua panel besar dengan tekstur serat kayu alami yang menonjol, sangat cocok untuk ruang keluarga atau kamar tidur utama.",
+      "seo_alt": "Pintu ganda Kayu Jati modern dengan panel vertikal finishing cokelat madu",
+      "seo_title": "Pintu Kayu Jati Panel Vertikal Modern Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-panel-vertikal-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-209.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Gebyok Klasik Minimalis Modern Elegan",
+      "base_title": "Pintu Jati Ukir Gebyok Klasik Minimalis Modern Elegan",
+      "sku": "SKF-WMKN3F",
+      "base_sku": "SKF-WMKN3F",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain ukiran geometris gebyok, menawarkan sentuhan hangat dan kemewahan alami untuk ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukir berulang, memberikan kesan kokoh dan elegan pada fasad ruangan.",
+      "seo_alt": "Pintu kayu jati ukir gebyok natural modern untuk ruang tamu utama",
+      "seo_title": "Pintu Jati Ukir Gebyok Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-gebyok-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-210.webp"
       ]
     }
   ]
