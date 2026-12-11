@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T14:42:49",
-  "count": 929,
+  "generated_at": "2026-12-11T14:47:31",
+  "count": 931,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -23225,6 +23225,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-556.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Biru Navy Elegan Sultan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Biru Navy Elegan Sultan",
+      "sku": "SKF-CG59FK",
+      "base_sku": "SKF-CG59FK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Navy & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru navy elegan. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Pintu memiliki panel berbingkai dengan aksen ukiran relief emas di bagian atas dan tengah, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik biru navy dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Biru Navy Kayu Mahoni Ukir Emas",
+      "seo_slug": "pintu-klasik-biru-navy-kayu-mahoni-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-557.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Hitam Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Hitam Elegan",
+      "sku": "SKF-CHG9KR",
+      "base_sku": "SKF-CHG9KR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mahoni mewah dengan finishing duco hitam memberikan kesan megah dan elegan pada setiap ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran detail dan aksen kuningan mewah, sangat cocok untuk ruang utama atau kantor eksekutif.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco hitam dengan ukiran detail dan aksen kuningan",
+      "seo_title": "Pintu Mahoni Klasik Duco Hitam Mewah Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-duco-hitam-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-558.webp"
       ]
     }
   ]
