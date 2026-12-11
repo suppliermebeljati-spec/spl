@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:58:22",
-  "count": 709,
+  "generated_at": "2026-12-11T06:03:34",
+  "count": 711,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17725,6 +17725,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-336.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Minimalis Modern Ukir Vertikal Kayu Natural Elegan",
+      "base_title": "Pintu Jati Minimalis Modern Ukir Vertikal Kayu Natural Elegan",
+      "sku": "SKF-X8LAU7",
+      "base_sku": "SKF-X8LAU7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Minimalis Kontemporer",
+      "ai_description": "Pintu jati modern dengan desain panel vertikal yang menonjolkan serat alami kayu. menampilkan kesan hangat dan elegan pada setiap ruangan.",
+      "extra": "Memiliki aksen ukiran geometris tipis di sisi vertikal pintu, cocok untuk ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati minimalis modern dengan panel vertikal dan ukiran geometris natural",
+      "seo_title": "Pintu Jati Minimalis Natural Ukir Vertikal",
+      "seo_slug": "pintu-jati-minimalis-natural-ukir-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-337.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Melati Elegan Finishing Natural",
+      "base_title": "Pintu Ukir Klasik Jati Motif Melati Elegan Finishing Natural",
+      "sku": "SKF-8ZNBCA",
+      "base_sku": "SKF-8ZNBCA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Abu kecoklatan natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan ukiran melati timbul yang mewah. Desainnya memadukan sentuhan klasik dengan garis modern yang elegan.",
+      "extra": "Ukiran melati berbingkai oval di bagian atas, dikombinasikan dengan panel vertikal solid di bagian bawah. Cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir melati oval finishing natural gaya klasik kontemporer",
+      "seo_title": "Pintu Jati Ukir Melati Natural Klasik",
+      "seo_slug": "pintu-jati-ukir-melati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-338.webp"
       ]
     }
   ]
