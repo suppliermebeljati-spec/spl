@@ -18038,5 +18038,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 85.1,
     "from_cache": false
+  },
+  "pintu-441.webp::27496::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Mewah Klasik Emas, Panel Berlapis, Sentuhan Kemewahan Eropa",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Emas Champagne",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan ukiran mewah berlapis emas, menampilkan kemegahan desain klasik untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ornamen ukiran timbul di bagian atas dan tengah, memberikan kesan megah dan elegan.",
+    "seo_alt": "Pintu kayu Mahoni ukir emas mewah gaya klasik Eropa dengan panel berlapis",
+    "seo_title": "Pintu Klasik Emas Kayu Mahoni Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-emas-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-441.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.3,
+    "from_cache": false
+  },
+  "pintu-442.webp::22322::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Biru Muda Ukir Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Muda & Emas",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco biru muda elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+    "extra": "Pintu ganda dengan panel vertikal, aksen ukiran relief emas di bagian tengah, dan bingkai kayu solid.",
+    "seo_alt": "Pintu ganda kayu mahoni finishing biru muda dengan ukiran emas klasik",
+    "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Ukir Emas",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-442.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.3,
+    "from_cache": false
   }
 }
