@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:17:37",
-  "count": 943,
+  "generated_at": "2026-12-11T15:22:57",
+  "count": 945,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -23575,6 +23575,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-570.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Pintu Ukir Klasik Mewah Finishing Duco Hitam Elegan",
+      "base_title": "Gebyok Pintu Ukir Klasik Mewah Finishing Duco Hitam Elegan",
+      "sku": "SKF-9SV3KP",
+      "base_sku": "SKF-9SV3KP",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok pintu mewah dari Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran detail dan aksen bingkai emas, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Gebyok pintu kayu mahoni ukir klasik finishing duco hitam aksen emas",
+      "seo_title": "Gebyok Pintu Klasik Kayu Mahoni Duco Hitam Mewah",
+      "seo_slug": "gebyok-pintu-klasik-kayu-mahoni-hitam",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-571.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "base_title": "Gebyok Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "sku": "SKF-97HGFN",
+      "base_sku": "SKF-97HGFN",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco navy pekat, menampilkan ukiran emas elegan untuk sentuhan kemegahan ruang tamu Anda.",
+      "extra": "Desain panel pintu ganda dengan ornamen ukiran timbul berwarna emas, sangat cocok sebagai aksen utama di ruang keluarga formal.",
+      "seo_alt": "Gebyok Kayu Mahoni navy blue ukiran emas gaya klasik mewah",
+      "seo_title": "Gebyok Mahoni Navy Klasik Ukir Emas Sultan Klasik",
+      "seo_slug": "gebyok-mahoni-navy-klasik-ukir-emas",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-572.webp"
       ]
     }
   ]
