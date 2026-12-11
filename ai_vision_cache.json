@@ -12274,5 +12274,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.2,
     "from_cache": false
+  },
+  "pintu-179.webp::43322::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati ukir megah dengan detail relief mendalam, menampilkan kemewahan ukiran Jepara otentik untuk ruang utama Anda.",
+    "extra": "Ukiran penuh motif floral dan geometris, finishing cokelat tua yang menonjolkan serat alami kayu jati.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara motif gebyok cokelat tua",
+    "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-179.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 110.4,
+    "from_cache": false
+  },
+  "pintu-180.webp::34122::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah, Motif Panel Kayu Solid Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran panel mewah, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+    "extra": "Desain panel ganda dengan bingkai ukir yang detail, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca dan finishing cokelat madu",
+    "seo_title": "Pintu Jati Klasik Ukir Panel Mewah",
+    "seo_slug": "pintu-jati-klasik-ukir-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-180.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.3,
+    "from_cache": false
   }
 }
