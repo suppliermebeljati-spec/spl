@@ -14298,5 +14298,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.7,
     "from_cache": false
+  },
+  "pintu-271.webp::20532::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Floral Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+    "extra": "Desain panel vertikal dengan ukiran relief yang kaya, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+    "seo_alt": "Pintu kayu jati ukir motif floral warna cokelat madu gaya klasik",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Natural",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-271.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.7,
+    "from_cache": false
+  },
+  "pintu-272.webp::32376::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Klasik Ukir Tebal Motif Rustic Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran tebal menampilkan karakter rustic alami. Desainnya elegan, cocok memperkuat nuansa megah ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel vertikal, finishing kayu jati alami, dan detail ukiran relief pada bagian atas.",
+    "seo_alt": "Pintu kayu jati ukir tebal warna cokelat madu gaya klasik untuk ruang tamu mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Rustic Madu",
+    "seo_slug": "pintu-kayu-jati-ukir-rustic-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-272.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.3,
+    "from_cache": false
   }
 }
