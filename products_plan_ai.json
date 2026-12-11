@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:11:04",
-  "count": 557,
+  "generated_at": "2026-12-11T00:15:46",
+  "count": 559,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -13925,6 +13925,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-184.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Modern Finishing Natural Mewah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Modern Finishing Natural Mewah Elegan",
+      "sku": "SKF-2KNX54",
+      "base_sku": "SKF-2KNX54",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Light Oak",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan ukiran relief elegan, menawarkan perpaduan sempurna antara kemewahan klasik dan sentuhan modern minimalis.",
+      "extra": "Desain panel ganda dengan ukiran floral yang detail, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir relief natural modern dengan finishing light oak",
+      "seo_title": "Pintu Jati Ukir Klasik Modern Finishing Natural",
+      "seo_slug": "pintu-jati-ukir-klasik-modern-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-185.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Minimalis Modern Motif Bilik Vertikal Elegan",
+      "base_title": "Pintu Jati Minimalis Modern Motif Bilik Vertikal Elegan",
+      "sku": "SKF-QWZG2X",
+      "base_sku": "SKF-QWZG2X",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Modern Minimalis",
+      "ai_description": "Pintu kayu jati dengan desain bilik vertikal menampilkan kesan hangat dan elegan pada interior rumah Anda. Finishing natural menonjolkan serat kayu asli.",
+      "extra": "Desain panel vertikal yang terstruktur, cocok untuk ruang tamu atau kamar tidur bergaya kontemporer.",
+      "seo_alt": "Pintu kayu jati minimalis modern dengan motif bilik vertikal warna cokelat madu",
+      "seo_title": "Pintu Jati Minimalis Motif Bilik Vertikal",
+      "seo_slug": "pintu-jati-minimalis-bilik-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-186.webp"
       ]
     }
   ]
