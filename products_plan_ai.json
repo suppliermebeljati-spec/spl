@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:41:20",
-  "count": 879,
+  "generated_at": "2026-12-11T12:47:26",
+  "count": 881,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -21975,6 +21975,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-506.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "sku": "SKF-TNPNKP",
+      "base_sku": "SKF-TNPNKP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Gold",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy yang memukau. Desain ukiran klasik menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Dilengkapi panel berbingkai dekoratif dan aksen ornamen ukir emas pada bagian atas pintu.",
+      "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran emas mewah untuk ruang utama",
+      "seo_title": "Pintu Klasik Mahoni Navy Blue Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-navy-blue-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-507.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Panel Biru Tua Kayu Mahoni Premium",
+      "base_title": "Gebyok Klasik Mewah Ukir Panel Biru Tua Kayu Mahoni Premium",
+      "sku": "SKF-M8ZQQU",
+      "base_sku": "SKF-M8ZQQU",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok megah dari Kayu Mahoni dengan finishing duco biru tua elegan. Desain panel ukiran mewah ini sempurna memperkuat nuansa klasik ruangan Anda.",
+      "extra": "Dilengkapi panel pintu ganda dengan aksen ukiran timbul dan detail ornamen emas pada bagian atas dan tengah.",
+      "seo_alt": "Gebyok kayu mahoni biru tua dengan ukiran panel klasik dan aksen emas mewah",
+      "seo_title": "Gebyok Klasik Biru Tua Kayu Mahoni Sultan Klasik",
+      "seo_slug": "gebyok-klasik-biru-tua-kayu-mahoni",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-508.webp"
       ]
     }
   ]
