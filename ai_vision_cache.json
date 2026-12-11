@@ -17026,5 +17026,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.7,
     "from_cache": false
+  },
+  "pintu-395.webp::22054::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Mahoni Finishing Champagne Mewah",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Champagne",
+    "color": "Champagne & Beige",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco champagne elegan. Desain klasik Eropa ini memperkaya kemewahan interior rumah Anda.",
+    "extra": "Pintu panel ganda dengan ukiran relief detail pada setiap panel, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing champagne mewah untuk ruang utama",
+    "seo_title": "Pintu Klasik Mahoni Champagne Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-champagne",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-395.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.6,
+    "from_cache": false
+  },
+  "pintu-396.webp::22720::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Putih Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco putih menampilkan kesan kemewahan klasik pada hunian Anda. Desain ukiran elegan ini sangat cocok untuk ruang utama.",
+    "extra": "Pintu ganda dengan lengkungan atas, panel berukir halus, dan aksen bingkai yang tegas, ideal untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik dengan ukiran panel dan finishing duco putih gading",
+    "seo_title": "Pintu Klasik Mahoni Duco Putih Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-duco-putih-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-396.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.4,
+    "from_cache": false
   }
 }
