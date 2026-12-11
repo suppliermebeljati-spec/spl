@@ -18258,5 +18258,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 72.7,
     "from_cache": false
+  },
+  "pintu-451.webp::29226::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran elegan menampilkan kesan kemegahan pada interior rumah Anda.",
+    "extra": "Dilengkapi panel ukiran detail dan aksen bingkai berwarna emas, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Emas",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-451.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.5,
+    "from_cache": false
+  },
+  "pintu-452.webp::27556::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Premium",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru tua elegan, menampilkan ukiran mahkota mewah bernuansa emas. Cocok mempercantik ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ornamen ukiran timbul di bagian tengah, memberikan kesan megah dan berkelas tinggi.",
+    "seo_alt": "Pintu kayu Mahoni klasik biru tua dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Biru Tua Ukir Mahkota Kayu Mahoni",
+    "seo_slug": "pintu-klasik-biru-mahkota-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-452.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.9,
+    "from_cache": false
   }
 }
