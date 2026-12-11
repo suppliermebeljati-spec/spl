@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:24:59",
-  "count": 589,
+  "generated_at": "2026-12-11T01:29:28",
+  "count": 591,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14725,6 +14725,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-216.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hitam Mewah, Detail Panel Kayu Jati Elegan",
+      "base_title": "Pintu Ukir Klasik Hitam Mewah, Detail Panel Kayu Jati Elegan",
+      "sku": "SKF-BVVB43",
+      "base_sku": "SKF-BVVB43",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hitam pekat dengan aksen cokelat ukiran",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu jati ukir dengan finishing hitam solid, menampilkan panel dekoratif mewah. Desainnya memadukan kemegahan klasik dengan sentuhan modern elegan.",
+      "extra": "Pintu memiliki panel vertikal dengan ukiran relief detail di setiap bagian, memberikan kesan kokoh dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati hitam ukir panel klasik dengan finishing duco mewah",
+      "seo_title": "Pintu Jati Hitam Ukir Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-hitam-ukir-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-217.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Natural Modern, Finishing Rustic Klasik",
+      "base_title": "Pintu Kayu Jati Ukir Natural Modern, Finishing Rustic Klasik",
+      "sku": "SKF-Z72649",
+      "base_sku": "SKF-Z72649",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Rustic Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain panel vertikal modern. Menawarkan kehangatan alami dan sentuhan elegan untuk ruang utama Anda.",
+      "extra": "Desain panel bergaris horizontal dan vertikal, memberikan kesan kokoh dan lapang. Cocok untuk ruang keluarga atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati solid dengan panel vertikal finishing cokelat madu gaya rustic klasik",
+      "seo_title": "Pintu Kayu Jati Panel Vertikal Rustic Klasik",
+      "seo_slug": "pintu-kayu-jati-panel-rustic-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-218.webp"
       ]
     }
   ]
