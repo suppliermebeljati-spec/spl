@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:23:53",
-  "count": 745,
+  "generated_at": "2026-12-11T07:28:45",
+  "count": 747,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18625,6 +18625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-372.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Floral Gebyok Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Floral Gebyok Elegan",
+      "sku": "SKF-JP56K2",
+      "base_sku": "SKF-JP56K2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir mewah dengan detail floral yang kaya, menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel ukiran relief yang mendalam, sangat cocok untuk ruang tamu utama atau ruang keluarga bernuansa tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif floral cokelat madu untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Floral Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-motif-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-373.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Rustic Klasik Motif Ukir Gebyok Elegan",
+      "base_title": "Pintu Kayu Jati Rustic Klasik Motif Ukir Gebyok Elegan",
+      "sku": "SKF-DSQ46T",
+      "base_sku": "SKF-DSQ46T",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan finishing rustic natural, menampilkan detail ukiran geometris yang kokoh dan berkarakter kuat untuk ruang utama.",
+      "extra": "Dilengkapi panel tengah berukir bundar dengan tekstur serat kayu jati yang menonjol, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati rustic dengan ukiran bundar motif klasik untuk pintu utama",
+      "seo_title": "Pintu Kayu Jati Rustic Ukir Gebyok",
+      "seo_slug": "pintu-kayu-jati-rustic-ukir-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-374.webp"
       ]
     }
   ]
