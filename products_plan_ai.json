@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:39:59",
-  "count": 701,
+  "generated_at": "2026-12-11T05:44:33",
+  "count": 703,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17525,6 +17525,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-328.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Rustic Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Rustic Mewah",
+      "sku": "SKF-WJGKTJ",
+      "base_sku": "SKF-WJGKTJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif gebyok yang kaya detail. menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+      "extra": "Memiliki panel ukiran berlapis tiga dengan tekstur serat kayu alami yang menonjol, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat tua finishing rustic",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Rustic",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-329.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Rustic Klasik Ukir Tengah Motif Geometris",
+      "base_title": "Pintu Kayu Jati Rustic Klasik Ukir Tengah Motif Geometris",
+      "sku": "SKF-QYCR5V",
+      "base_sku": "SKF-QYCR5V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Tua",
+      "style": "Rustic Klasik",
+      "ai_description": "Pintu kayu jati dengan finishing rustic natural, menampilkan ukiran geometris elegan di panel tengah. Cocok memperkuat karakter ruang tamu bernuansa hangat.",
+      "extra": "Panel pintu memiliki aksen ukiran bundar dengan motif geometris yang menonjol, menampilkan kesan klasik pada desain rustic.",
+      "seo_alt": "Pintu kayu jati rustic klasik dengan ukiran geometris di panel tengah warna cokelat tua",
+      "seo_title": "Pintu Kayu Jati Rustic Ukir Geometris Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-rustic-ukir-geometris",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-330.webp"
       ]
     }
   ]
