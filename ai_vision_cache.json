@@ -13462,5 +13462,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 79.6,
     "from_cache": false
+  },
+  "pintu-233.webp::16784::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel louver dan ukiran flora detail, menampilkan kesan kemewahan alami pada interior rumah Anda.",
+    "extra": "Dilengkapi panel louver horizontal dan ukiran relief motif daun yang menawan, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel louver dan motif flora natural cokelat muda",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Flora",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJF",
+    "source_image": "pintu-233.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 107.7,
+    "from_cache": false
+  },
+  "pintu-234.webp::29180::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir megah dengan detail flora mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Ukiran relief tiga dimensi yang sangat detail, bingkai pintu kokoh, cocok untuk ruang tamu utama atau ruang keluarga.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara motif flora cokelat tua",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Flora Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-234.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.8,
+    "from_cache": false
   }
 }
