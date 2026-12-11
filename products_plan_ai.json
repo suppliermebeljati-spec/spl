@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:39:41",
-  "count": 673,
+  "generated_at": "2026-12-11T04:44:25",
+  "count": 675,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16825,6 +16825,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-300.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Jati Natural",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Jati Natural",
+      "sku": "SKF-6W6PS2",
+      "base_sku": "SKF-6W6PS2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. Menghadirkan kemewahan alami pada setiap detail ukiran kayu jati berkualitas.",
+      "extra": "Memiliki lengkungan atas (arch top) dan panel pintu solid dengan ukiran relief yang detail, sangat cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural dan lengkungan atas",
+      "seo_title": "Pintu Jati Ukir Klasik Mewah Natural",
+      "seo_slug": "pintu-ukir-klasik-jati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-301.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Ukir Klasik Kayu Jati Motif Floral Mewah Jepara",
+      "base_title": "Gebyok Ukir Klasik Kayu Jati Motif Floral Mewah Jepara",
+      "sku": "SKF-V7MUDL",
+      "base_sku": "SKF-V7MUDL",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan detail motif floral yang kaya dan elegan untuk ruang tamu premium Anda.",
+      "extra": "Memiliki panel ukiran detail di bagian atas dan pintu ganda dengan aksen panel vertikal, sangat cocok sebagai focal point ruang keluarga.",
+      "seo_alt": "Gebyok ukir Kayu Jati klasik dengan motif floral cokelat tua untuk ruang tamu mewah",
+      "seo_title": "Gebyok Ukir Kayu Jati Klasik Motif Floral",
+      "seo_slug": "gebyok-ukir-kayu-jati-klasik-floral",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-302.webp"
       ]
     }
   ]

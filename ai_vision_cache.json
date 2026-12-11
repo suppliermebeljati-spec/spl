@@ -14958,5 +14958,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.4,
     "from_cache": false
+  },
+  "pintu-301.webp::28388::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Jati Natural",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. Menghadirkan kemewahan alami pada setiap detail ukiran kayu jati berkualitas.",
+    "extra": "Memiliki lengkungan atas (arch top) dan panel pintu solid dengan ukiran relief yang detail, sangat cocok untuk ruang utama atau foyer.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural dan lengkungan atas",
+    "seo_title": "Pintu Jati Ukir Klasik Mewah Natural",
+    "seo_slug": "pintu-ukir-klasik-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-301.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.0,
+    "from_cache": false
+  },
+  "pintu-302.webp::30290::gemma4:e4b::v3.3": {
+    "title": "Gebyok Ukir Klasik Kayu Jati Motif Floral Mewah Jepara",
+    "category": "Gebyok",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan detail motif floral yang kaya dan elegan untuk ruang tamu premium Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian atas dan pintu ganda dengan aksen panel vertikal, sangat cocok sebagai focal point ruang keluarga.",
+    "seo_alt": "Gebyok ukir Kayu Jati klasik dengan motif floral cokelat tua untuk ruang tamu mewah",
+    "seo_title": "Gebyok Ukir Kayu Jati Klasik Motif Floral",
+    "seo_slug": "gebyok-ukir-kayu-jati-klasik-floral",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "75000000",
+    "sku_prefix": "KCJ",
+    "source_image": "pintu-302.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.5,
+    "from_cache": false
   }
 }
