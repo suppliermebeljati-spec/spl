@@ -17598,5 +17598,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 68.3,
     "from_cache": false
+  },
+  "pintu-421.webp::20990::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Finishing Silver Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Silver",
+    "color": "Silver dan Abu Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan sentuhan ukiran elegan dan finishing silver mewah. Cocok mempercantik ruang tamu bergaya klasik modern.",
+    "extra": "Memiliki panel vertikal bergaris dengan bingkai ukiran dekoratif di bagian tengah.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik finishing silver untuk ruang tamu mewah",
+    "seo_title": "Pintu Klasik Mahoni Silver Ukir Jepara",
+    "seo_slug": "pintu-klasik-mahoni-silver-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-421.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.9,
+    "from_cache": false
+  },
+  "pintu-422.webp::20290::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Merah Mewah, Detail Panel Berlapis Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Merah Tua & Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco merah mewah, menampilkan panel ukiran elegan untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Pintu panel ganda dengan aksen ukiran klasik di bagian atas dan bingkai tebal, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni klasik warna merah dengan panel ukiran mewah untuk interior elegan",
+    "seo_title": "Pintu Klasik Merah Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-klasik-merah-kayu-mahoni-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-422.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 55.7,
+    "from_cache": false
   }
 }
