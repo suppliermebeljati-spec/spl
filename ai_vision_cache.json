@@ -23846,5 +23846,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 84.4,
     "from_cache": false
+  },
+  "pintu-705.webp::24222::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Sultan, Ukiran Mahkota Finishing Duco Biru Tua",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen bingkai berwarna emas, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukiran Mahkota",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukiran-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-705.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 73.7,
+    "from_cache": false
+  },
+  "pintu-706.webp::25726::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy biru pekat, menampilkan ukiran mewah bernuansa emas. Cocok mempercantik ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran timbul dengan aksen bingkai emas, memberikan kesan megah dan berkelas pada setiap ruangan.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna navy blue dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-navy-mahoni-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-706.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.7,
+    "from_cache": false
   }
 }
