@@ -15486,5 +15486,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 57.4,
     "from_cache": false
+  },
+  "pintu-325.webp::32478::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Sunburst Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Dark Walnut",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan motif sunburst dramatis, menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Detail ukiran relief pada panel pintu, finishing cokelat gelap yang menonjolkan kedalaman serat kayu jati.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif sunburst finishing cokelat tua",
+    "seo_title": "Pintu Jati Ukir Sunburst Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-sunburst-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-325.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.5,
+    "from_cache": false
+  },
+  "pintu-326.webp::30082::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Geometri Mewah untuk Rumah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran geometris mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+    "extra": "Terdiri dari dua daun pintu, menampilkan detail ukiran relief yang kaya dan kokoh, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif geometris cokelat tua untuk rumah mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Geometri Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-geometri",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-326.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.1,
+    "from_cache": false
   }
 }
