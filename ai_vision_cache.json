@@ -22394,5 +22394,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 56.5,
     "from_cache": false
+  },
+  "pintu-639.webp::37488::gemma4:e4b::v3.3": {
+    "title": "Pintu Gebyok Klasik Mewah Ukir Tangan Warna Biru Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Navy & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu Gebyok megah dari Kayu Mahoni dengan finishing duco biru navy. Desain ukiran mewah ini menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Dilengkapi panel ukir detail dan aksen kuningan emas, sangat cocok untuk ruang tamu utama atau ruang keluarga bergaya royal.",
+    "seo_alt": "Pintu Gebyok Kayu Mahoni biru navy ukiran klasik dengan aksen emas",
+    "seo_title": "Pintu Gebyok Klasik Biru Navy Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-gebyok-klasik-biru-navy-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "175000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-639.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.0,
+    "from_cache": false
+  },
+  "pintu-640.webp::27144::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy mewah, menampilkan ukiran mahkota elegan dan aksen emas yang memukau.",
+    "extra": "Desain panel berlapis dengan bingkai ukiran detail, sangat cocok untuk ruang utama atau foyer bergaya megah.",
+    "seo_alt": "Pintu kayu Mahoni klasik navy blue dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Navy Ukir Mahkota Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-navy-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-640.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.0,
+    "from_cache": false
   }
 }
