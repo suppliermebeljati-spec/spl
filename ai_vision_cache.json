@@ -24022,5 +24022,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 86.7,
     "from_cache": false
+  },
+  "pintu-713.webp::27830::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Mewah Klasik Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid & Gold Leaf",
+    "color": "Biru Tua, Emas, Hitam",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan aksen ukiran emas. Desainnya memancarkan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel berbingkai tebal dan ornamen ukiran emas di bagian atas, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Biru Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-biru-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-713.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.5,
+    "from_cache": false
+  },
+  "pintu-714.webp::24922::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy mewah, menampilkan ukiran klasik elegan yang sangat cocok untuk ruang utama.",
+    "extra": "Desain panel berlapis dengan aksen ukiran timbul dan ornamen emas pada bagian tengah pintu.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna navy dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Mewah",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-714.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 50.6,
+    "from_cache": false
   }
 }
