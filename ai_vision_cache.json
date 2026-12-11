@@ -23582,5 +23582,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 87.6,
     "from_cache": false
+  },
+  "pintu-693.webp::22480::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Duco Hitam Ukiran Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam pekat. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail di bagian tengah dan bingkai aksen emas, sangat cocok untuk ruang tamu utama atau kantor eksekutif.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco hitam dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Hitam Ukir Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-klasik-duco-hitam-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-693.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.8,
+    "from_cache": false
+  },
+  "pintu-694.webp::19586::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukiran Mahkota Finishing Duco Hitam Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam pekat dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam solid. Desain ukiran mahkota memberikan kesan megah dan elegan untuk ruang utama Anda.",
+    "extra": "Memiliki panel berbingkai dengan ukiran detail di bagian atas, sangat cocok untuk ruang tamu atau kamar tidur utama bernuansa formal.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco hitam dengan ukiran mahkota emas",
+    "seo_title": "Pintu Klasik Mahoni Hitam Ukiran Mahkota Mewah",
+    "seo_slug": "pintu-klasik-mahoni-hitam-ukiran-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-694.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.2,
+    "from_cache": false
   }
 }
