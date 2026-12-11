@@ -14870,5 +14870,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.4,
     "from_cache": false
+  },
+  "pintu-297.webp::17638::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Vertikal Modern Minimalis Ukir Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Modern Minimalis",
+    "description": "Pintu jati dengan desain vertikal modern, memadukan garis tegas dan ukiran natural yang elegan. Cocok mempercantik ruang tamu atau kamar tidur Anda.",
+    "extra": "Memiliki panel vertikal dominan dengan aksen ukiran flora di sisi kanan, menampilkan kesan klasik pada desain minimalis.",
+    "seo_alt": "Pintu kayu jati modern vertikal dengan ukiran flora natural warna cokelat madu",
+    "seo_title": "Pintu Jati Modern Vertikal Ukir Natural",
+    "seo_slug": "pintu-jati-modern-vertikal-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-297.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 115.8,
+    "from_cache": false
+  },
+  "pintu-298.webp::14392::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Melengkung Modern Minimalis Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Modern Klasik",
+    "description": "Pintu kayu jati dengan ukiran melengkung artistik, menawarkan perpaduan sempurna antara kehangatan alami dan sentuhan desain kontemporer.",
+    "extra": "Desain panel vertikal dengan motif ukiran ombak atau alur melengkung yang memberikan dimensi visual pada pintu.",
+    "seo_alt": "Pintu kayu jati modern dengan ukiran melengkung natural berwarna cokelat muda",
+    "seo_title": "Pintu Kayu Jati Ukir Melengkung Natural Minimalis",
+    "seo_slug": "pintu-kayu-jati-ukir-melengkung-modern",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-298.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.9,
+    "from_cache": false
   }
 }

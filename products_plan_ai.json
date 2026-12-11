@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:29:09",
-  "count": 669,
+  "generated_at": "2026-12-11T04:34:22",
+  "count": 671,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16725,6 +16725,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-296.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Vertikal Modern Minimalis Ukir Natural Elegan",
+      "base_title": "Pintu Kayu Jati Vertikal Modern Minimalis Ukir Natural Elegan",
+      "sku": "SKF-69YYRL",
+      "base_sku": "SKF-69YYRL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Modern Minimalis",
+      "ai_description": "Pintu jati dengan desain vertikal modern, memadukan garis tegas dan ukiran natural yang elegan. Cocok mempercantik ruang tamu atau kamar tidur Anda.",
+      "extra": "Memiliki panel vertikal dominan dengan aksen ukiran flora di sisi kanan, menampilkan kesan klasik pada desain minimalis.",
+      "seo_alt": "Pintu kayu jati modern vertikal dengan ukiran flora natural warna cokelat madu",
+      "seo_title": "Pintu Jati Modern Vertikal Ukir Natural",
+      "seo_slug": "pintu-jati-modern-vertikal-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-297.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Melengkung Modern Minimalis Elegan",
+      "base_title": "Pintu Kayu Jati Ukir Melengkung Modern Minimalis Elegan",
+      "sku": "SKF-WENCVE",
+      "base_sku": "SKF-WENCVE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Modern Klasik",
+      "ai_description": "Pintu kayu jati dengan ukiran melengkung artistik, menawarkan perpaduan sempurna antara kehangatan alami dan sentuhan desain kontemporer.",
+      "extra": "Desain panel vertikal dengan motif ukiran ombak atau alur melengkung yang memberikan dimensi visual pada pintu.",
+      "seo_alt": "Pintu kayu jati modern dengan ukiran melengkung natural berwarna cokelat muda",
+      "seo_title": "Pintu Kayu Jati Ukir Melengkung Natural Minimalis",
+      "seo_slug": "pintu-kayu-jati-ukir-melengkung-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-298.webp"
       ]
     }
   ]
