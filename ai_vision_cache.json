@@ -14254,5 +14254,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 45.2,
     "from_cache": false
+  },
+  "pintu-269.webp::20362::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang elegan. Desainnya memadukan kekayaan ukiran klasik dengan sentuhan modern minimalis.",
+    "extra": "Ukiran relief daun yang detail menutupi panel tengah pintu, memberikan kesan hangat dan berkelas untuk ruang utama.",
+    "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu gaya klasik",
+    "seo_title": "Pintu Kayu Jati Ukir Daun Klasik Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-daun-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-269.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.5,
+    "from_cache": false
+  },
+  "pintu-270.webp::34324::gemma4:e4b::v3.3": {
+    "title": "Lemari Ukir Klasik Jati Mewah Motif Gebyok Nusantara Elegan",
+    "category": "Lemari",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Lemari ukir jati premium dengan finishing cokelat tua, menampilkan detail ukiran gebyok yang mewah dan kokoh untuk ruang keluarga Anda.",
+    "extra": "Memiliki dua pintu besar dengan panel ukiran detail, memberikan kesan megah dan tradisional pada interior ruangan.",
+    "seo_alt": "Lemari kayu jati ukir klasik warna cokelat tua dengan motif gebyok mewah",
+    "seo_title": "Lemari Ukir Jati Klasik Gebyok Cokelat Tua",
+    "seo_slug": "lemari-ukir-jati-klasik-gebyok-coklat-tua",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "92500000",
+    "sku_prefix": "LJK",
+    "source_image": "pintu-270.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.7,
+    "from_cache": false
   }
 }

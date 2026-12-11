@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:22:13",
-  "count": 641,
+  "generated_at": "2026-12-11T03:27:15",
+  "count": 643,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16025,6 +16025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-268.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Natural Mewah",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Daun Natural Mewah",
+      "sku": "SKF-YXRKQL",
+      "base_sku": "SKF-YXRKQL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang elegan. Desainnya memadukan kekayaan ukiran klasik dengan sentuhan modern minimalis.",
+      "extra": "Ukiran relief daun yang detail menutupi panel tengah pintu, memberikan kesan hangat dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Daun Klasik Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-daun-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-269.webp"
+      ]
+    },
+    {
+      "title": "Lemari Ukir Klasik Jati Mewah Motif Gebyok Nusantara Elegan",
+      "base_title": "Lemari Ukir Klasik Jati Mewah Motif Gebyok Nusantara Elegan",
+      "sku": "SKF-D28W6Z",
+      "base_sku": "SKF-D28W6Z",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Lemari ukir jati premium dengan finishing cokelat tua, menampilkan detail ukiran gebyok yang mewah dan kokoh untuk ruang keluarga Anda.",
+      "extra": "Memiliki dua pintu besar dengan panel ukiran detail, memberikan kesan megah dan tradisional pada interior ruangan.",
+      "seo_alt": "Lemari kayu jati ukir klasik warna cokelat tua dengan motif gebyok mewah",
+      "seo_title": "Lemari Ukir Jati Klasik Gebyok Cokelat Tua",
+      "seo_slug": "lemari-ukir-jati-klasik-gebyok-coklat-tua",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-270.webp"
       ]
     }
   ]
