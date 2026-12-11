@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:51:25",
-  "count": 653,
+  "generated_at": "2026-12-11T03:56:22",
+  "count": 655,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16325,6 +16325,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-280.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Motif Geometris Modern Mewah",
+      "base_title": "Pintu Jati Ukir Klasik Motif Geometris Modern Mewah",
+      "sku": "SKF-763JL3",
+      "base_sku": "SKF-763JL3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain geometris modern, menampilkan kehangatan serat alami kayu jati pilihan untuk ruang elegan Anda.",
+      "extra": "Pintu ganda dengan panel ukiran geometris yang terstruktur rapi, memberikan kesan kokoh dan berkelas pada fasad ruangan.",
+      "seo_alt": "Pintu kayu jati ukir geometris modern warna cokelat madu untuk interior mewah",
+      "seo_title": "Pintu Jati Geometris Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-ukir-geometris-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-281.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Motif Geometri Natural Cokelat Madu",
+      "base_title": "Pintu Jati Ukir Klasik Motif Geometri Natural Cokelat Madu",
+      "sku": "SKF-VJDMZJ",
+      "base_sku": "SKF-VJDMZJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan detail ukiran geometris yang elegan. menampilkan kesan hangat dan kemewahan alami pada setiap ruangan.",
+      "extra": "Desain panel ganda dengan tekstur serat kayu yang menonjol, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati solid dengan ukiran geometris natural warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Geometri Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-geometri-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-282.webp"
       ]
     }
   ]
