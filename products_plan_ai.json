@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:01:38",
-  "count": 683,
+  "generated_at": "2026-12-11T05:05:39",
+  "count": 685,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17075,6 +17075,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-310.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Panel Melengkung Motif Tradisional",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Panel Melengkung Motif Tradisional",
+      "sku": "SKF-K7TM8J",
+      "base_sku": "SKF-K7TM8J",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan desain panel melengkung elegan. Ukiran detail dan finishing natural memberikan kesan mewah alami untuk rumah Anda.",
+      "extra": "Terdiri dari dua daun pintu dengan panel tengah berukir geometris dan bagian atas melengkung khas Jepara.",
+      "seo_alt": "Pintu kayu jati ukir panel melengkung warna cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Klasik Ukir Panel Melengkung",
+      "seo_slug": "pintu-kayu-jati-klasik-ukir-panel-melengkung",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-311.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Relief Motif Daun Tebal Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Relief Motif Daun Tebal Mewah",
+      "sku": "SKF-G8CG68",
+      "base_sku": "SKF-G8CG68",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief motif daun yang mendalam, memberikan kesan megah dan kokoh untuk ruang utama Anda.",
+      "extra": "Memiliki panel tengah berukir bunga/daun besar, bingkai tebal, dan finishing kayu jati dengan tekstur alami yang kuat.",
+      "seo_alt": "Pintu kayu jati ukir relief motif daun cokelat tua gaya klasik kontemporer",
+      "seo_title": "Pintu Kayu Jati Ukir Relief Klasik Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-relief-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-312.webp"
       ]
     }
   ]
