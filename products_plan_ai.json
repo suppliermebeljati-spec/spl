@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:14:13",
-  "count": 741,
+  "generated_at": "2026-12-11T07:18:42",
+  "count": 743,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18525,6 +18525,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-368.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-8KL55M",
+      "base_sku": "SKF-8KL55M",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. Memberikan kesan elegan dan kokoh untuk ruang utama Anda.",
+      "extra": "Dilengkapi ukiran detail di bagian atas dan panel kayu solid dengan finishing cokelat alami.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat tua dengan motif gebyok mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Jepara",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-jepara",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-369.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Daun Jati Brown Madu",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Daun Jati Brown Madu",
+      "sku": "SKF-AB746B",
+      "base_sku": "SKF-AB746B",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati kokoh dengan ukiran motif daun yang kaya detail. Desain klasik ini menampilkan kesan elegan pada setiap ruangan.",
+      "extra": "Memiliki panel bergaris horizontal di bagian atas dan ukiran relief motif daun pada bagian tengah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif daun warna cokelat madu",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Daun",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-370.webp"
       ]
     }
   ]
