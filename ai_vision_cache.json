@@ -20942,5 +20942,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 66.8,
     "from_cache": false
+  },
+  "pintu-573.webp::25714::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel berukir detail mahkota dan aksen kuningan emas, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Biru Mahoni Ukir Mahkota Sultan",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-573.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.5,
+    "from_cache": false
+  },
+  "pintu-574.webp::31628::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco biru tua mewah, menampilkan ukiran mahkota elegan dan sentuhan aksen emas.",
+    "extra": "Desain panel berlapis dengan bingkai ukiran detail, cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mahkota",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-574.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.9,
+    "from_cache": false
   }
 }
