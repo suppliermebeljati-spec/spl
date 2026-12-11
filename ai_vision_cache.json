@@ -14166,5 +14166,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.6,
     "from_cache": false
+  },
+  "pintu-265.webp::20988::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Panel Geometris Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran panel geometris yang elegan. menampilkan kesan kemewahan alami pada setiap ruangan berkelas Anda.",
+    "extra": "Memiliki panel ukir tengah berbentuk lingkaran dengan detail relief yang menonjol, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel geometris cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Geometris",
+    "seo_slug": "pintu-jati-ukir-klasik-panel-geometris",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-265.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.7,
+    "from_cache": false
+  },
+  "pintu-266.webp::23010::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Jepara Motif Panel Kayu Solid Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran panel elegan, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+    "extra": "Desain panel vertikal dengan bingkai tebal, sangat cocok untuk ruang tamu utama atau pintu masuk utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara dengan panel vertikal warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-266.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.8,
+    "from_cache": false
   }
 }
