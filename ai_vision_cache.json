@@ -12802,5 +12802,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 84.6,
     "from_cache": false
+  },
+  "pintu-203.webp::35840::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah Elegan Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, menampilkan kemewahan ukiran tradisional Jepara yang kokoh dan berkelas.",
+    "extra": "Desain panel ganda dengan detail ukiran floral dan geometris yang kaya, sangat cocok untuk pintu utama rumah mewah.",
+    "seo_alt": "Pintu kayu jati ukir gebyok klasik warna cokelat tua untuk rumah mewah",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Sultan",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-203.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 92.5,
+    "from_cache": false
+  },
+  "pintu-204.webp::32174::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Klasik Ukir Rustic Motif Daun Jati Tua",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Tua",
+    "style": "Klasik Rustic",
+    "description": "Pintu kayu jati solid dengan sentuhan ukiran klasik dan finishing rustic alami, memberikan karakter hangat pada hunian Anda.",
+    "extra": "Memiliki panel kayu vertikal dengan detail ukiran daun di bagian atas, sangat cocok untuk ruang tamu bergaya tradisional.",
+    "seo_alt": "Pintu kayu jati ukir rustic warna cokelat tua dengan motif daun klasik",
+    "seo_title": "Pintu Kayu Jati Rustic Ukir Klasik",
+    "seo_slug": "pintu-kayu-jati-rustic-ukir-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-204.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.3,
+    "from_cache": false
   }
 }
