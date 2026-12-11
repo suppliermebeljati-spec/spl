@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T17:50:13",
-  "count": 1003,
+  "generated_at": "2026-12-11T17:56:02",
+  "count": 1005,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -25075,6 +25075,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-630.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Sultan, Finishing Duco Biru Tua Ukir Emas",
+      "base_title": "Pintu Klasik Mewah Sultan, Finishing Duco Biru Tua Ukir Emas",
+      "sku": "SKF-9C25ET",
+      "base_sku": "SKF-9C25ET",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Detail ukiran emas menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran berbingkai emas dan gagang kuningan klasik, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran emas mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Emas Sultan",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-631.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukiran Mahkota Finishing Duco Biru Tua",
+      "base_title": "Gebyok Klasik Mewah Ukiran Mahkota Finishing Duco Biru Tua",
+      "sku": "SKF-QLP2QG",
+      "base_sku": "SKF-QLP2QG",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok megah dari Kayu Mahoni dengan finishing duco biru tua elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran mahkota detail dan aksen bingkai emas mewah. Ideal sebagai titik fokus ruang tamu utama.",
+      "seo_alt": "Gebyok kayu mahoni klasik biru tua dengan ukiran emas mewah untuk ruang tamu",
+      "seo_title": "Gebyok Klasik Mahoni Biru Tua Ukiran Emas Sultan Klasik",
+      "seo_slug": "gebyok-klasik-mahoni-biru-tua-ukiran-emas",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "175000000",
+      "image_files": [
+        "pintu-632.webp"
       ]
     }
   ]
