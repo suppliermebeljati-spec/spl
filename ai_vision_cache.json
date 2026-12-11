@@ -16762,5 +16762,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.1,
     "from_cache": false
+  },
+  "pintu-383.webp::18878::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Merah Gelap Motif Daun Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Wood Stain",
+    "color": "Cokelat Merah Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati solid dengan finishing merah tua menampilkan ukiran daun yang mewah, menampilkan kesan elegan pada ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran simetris motif daun yang detail, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna merah tua dengan motif daun mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Merah Tua Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-merah-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-383.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.8,
+    "from_cache": false
+  },
+  "pintu-384.webp::23594::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Krem & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan ukiran detail dan sentuhan gold leaf. Cocok mempercantik ruang utama bernuansa megah.",
+    "extra": "Desain panel vertikal dengan bingkai ukiran simetris, memberikan kesan sangat elegan dan berkelas untuk ruang tamu utama.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing emas mewah untuk ruang tamu",
+    "seo_title": "Pintu Mahoni Ukir Klasik Gold Leaf Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-384.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.9,
+    "from_cache": false
   }
 }
