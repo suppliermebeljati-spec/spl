@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:55:45",
-  "count": 759,
+  "generated_at": "2026-12-11T07:59:45",
+  "count": 761,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18975,6 +18975,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-386.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Hitam Emas Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Hitam Emas Jepara",
+      "sku": "SKF-FV7Z3G",
+      "base_sku": "SKF-FV7Z3G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Hitam dengan Aksen Emas",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu kayu Mahoni megah dengan ukiran detail dan finishing duco hitam elegan. Ciptakan kemewahan abadi pada ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ornamen ukiran bundar berbingkai emas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik hitam emas bergaya Eropa mewah",
+      "seo_title": "Pintu Mahoni Klasik Hitam Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-387.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Mahoni Jepara",
+      "sku": "SKF-FP2ZHY",
+      "base_sku": "SKF-FP2ZHY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dark Grey & Hitam",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco dark grey elegan. Desain ukiran timbul menampilkan kesan kemegahan pada setiap ruangan.",
+      "extra": "Dilengkapi panel vertikal berukir detail dan bingkai tebal, sangat cocok untuk ruang tamu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing dark grey dengan panel vertikal mewah",
+      "seo_title": "Pintu Klasik Dark Grey Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-dark-grey-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-388.webp"
       ]
     }
   ]
