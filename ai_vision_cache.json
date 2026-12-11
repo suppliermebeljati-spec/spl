@@ -13726,5 +13726,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.7,
     "from_cache": false
+  },
+  "pintu-245.webp::34202::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Gebyok Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Cokelat Madu & Emas",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan aksen emas, menciptakan kemewahan abadi untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail motif floral dan geometris, sangat cocok sebagai pintu utama atau ruang keluarga premium.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah dengan aksen emas motif gebyok",
+    "seo_title": "Pintu Jati Ukir Klasik Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-245.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.7,
+    "from_cache": false
+  },
+  "pintu-246.webp::31898::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Gebyok Kayu Natural Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. Menghadirkan kemewahan otentik untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian atas dan tengah, desain dua daun pintu dengan engsel klasik.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Gebyok Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-246.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.5,
+    "from_cache": false
   }
 }
