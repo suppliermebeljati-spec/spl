@@ -17114,5 +17114,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.9,
     "from_cache": false
+  },
+  "pintu-399.webp::19188::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Ivory, Sentuhan Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Krem",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Memiliki panel berukir simetris dengan bingkai tebal, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing ivory dengan ukiran panel mewah",
+    "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-ivory-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-399.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.1,
+    "from_cache": false
+  },
+  "pintu-400.webp::30138::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara Kayu Mahoni Finishing Maroon",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Maroon gelap dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan ukiran detail dan finishing duco maroon elegan. Cocok mempercantik ruang utama bernuansa megah.",
+    "extra": "Desain panel ganda dengan bingkai ukiran mewah dan aksen ornamen emas pada setiap panel.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna maroon dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Maroon Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-maroon",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-400.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.9,
+    "from_cache": false
   }
 }
