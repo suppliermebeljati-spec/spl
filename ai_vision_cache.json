@@ -13858,5 +13858,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.9,
     "from_cache": false
+  },
+  "pintu-251.webp::30096::gemma4:e4b::v3.3": {
+    "title": "Gebyok Ukir Klasik Jepara Kayu Jati Motif Relief Megah",
+    "category": "Gebyok",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Jawa",
+    "description": "Gebyok ukir jati premium ini menampilkan detail relief mendalam, memberikan aura kemewahan tradisional pada ruang tamu Anda.",
+    "extra": "Dilengkapi panel ukiran besar di bagian tengah dengan motif flora dan fauna klasik, sangat cocok sebagai aksen dinding utama.",
+    "seo_alt": "Gebyok ukir kayu jati klasik warna cokelat gelap dengan relief motif tradisional",
+    "seo_title": "Gebyok Ukir Kayu Jati Klasik Sultan",
+    "seo_slug": "gebyok-ukir-kayu-jati-klasik",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "77500000",
+    "sku_prefix": "GJB",
+    "source_image": "pintu-251.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.0,
+    "from_cache": false
+  },
+  "pintu-252.webp::18148::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel ukir elegan, menawarkan sentuhan kemewahan alami untuk mempercantik interior rumah Anda.",
+    "extra": "Desain panel vertikal dengan ukiran mahkota di bagian atas, memberikan kesan megah dan kokoh.",
+    "seo_alt": "Pintu kayu jati ukir panel natural dengan desain klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Ukir Panel Natural Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-panel-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-252.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.0,
+    "from_cache": false
   }
 }
