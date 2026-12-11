@@ -14782,5 +14782,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 90.6,
     "from_cache": false
+  },
+  "pintu-293.webp::21214::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Floral Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan ukiran floral timbul yang elegan, menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+    "extra": "Memiliki panel ukiran tengah yang detail, finishing natural yang menonjolkan serat kayu jati asli.",
+    "seo_alt": "Pintu kayu jati ukir floral natural dengan finishing cokelat madu untuk interior mewah",
+    "seo_title": "Pintu Ukir Kayu Jati Klasik Motif Floral",
+    "seo_slug": "pintu-ukir-kayu-jati-floral-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-293.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.7,
+    "from_cache": false
+  },
+  "pintu-294.webp::24642::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Panel Horizontal Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran panel dan kisi-kisi horizontal, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian bawah dan kisi-kisi louver pada bagian atas, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel dan kisi-kisi horizontal warna cokelat madu",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Panel Horizontal",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-panel-horizontal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-294.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.8,
+    "from_cache": false
   }
 }
