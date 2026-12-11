@@ -16982,5 +16982,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.9,
     "from_cache": false
+  },
+  "pintu-393.webp::26066::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco navy yang mewah. Desain klasik Eropa ini menampilkan kesan kemewahan pada ruang utama Anda.",
+    "extra": "Memiliki panel vertikal ganda dengan aksen ukiran emas di bagian atas dan pegangan kuningan antik.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna navy dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Navy Ukir Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-navy-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-393.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 113.1,
+    "from_cache": false
+  },
+  "pintu-394.webp::16844::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Biru Muda Ukir Elegan Sultan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Muda & Silver",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru muda. Detail ukiran elegan menampilkan kesan kemegahan klasik pada hunian Anda.",
+    "extra": "Dilengkapi panel tengah berukir detail dan aksen bingkai berwarna silver, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing biru muda dengan ukiran detail dan aksen silver",
+    "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-394.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.7,
+    "from_cache": false
   }
 }
