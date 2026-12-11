@@ -21778,5 +21778,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.5,
     "from_cache": false
+  },
+  "pintu-611.webp::27096::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Mewah Ukiran Mahoni Finishing Navy Blue Elegan",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue, Emas",
+    "style": "Klasik Eropa",
+    "description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco navy blue. Desain ukiran elegan menampilkan kesan kemewahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi ukiran mahkota di bagian atas dan aksen kuningan emas pada gagang pintu serta detail bingkai.",
+    "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing navy blue dengan ukiran emas mewah",
+    "seo_title": "Lemari Mahoni Navy Blue Klasik Ukiran Mewah",
+    "seo_slug": "lemari-pakaian-mahoni-navy-blue-klasik",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "125000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-611.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.2,
+    "from_cache": false
+  },
+  "pintu-612.webp::27752::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Duco Gelap Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu-abu Gelap & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco gelap, menampilkan ukiran mahkota elegan untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Dilengkapi panel berukir detail dan aksen kuningan pada bagian tengah, sangat cocok untuk ruang tamu utama atau lobi mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik dengan ukiran mahkota finishing duco abu-abu gelap",
+    "seo_title": "Pintu Klasik Mahoni Ukir Mahkota Duco Gelap",
+    "seo_slug": "pintu-klasik-mahoni-ukir-mahkota-duco",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-612.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 69.2,
+    "from_cache": false
   }
 }

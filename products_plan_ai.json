@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:58:07",
-  "count": 983,
+  "generated_at": "2026-12-11T17:02:48",
+  "count": 985,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -24575,6 +24575,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-610.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Mewah Ukiran Mahoni Finishing Navy Blue Elegan",
+      "base_title": "Lemari Pakaian Klasik Mewah Ukiran Mahoni Finishing Navy Blue Elegan",
+      "sku": "SKF-AZG85U",
+      "base_sku": "SKF-AZG85U",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco navy blue. Desain ukiran elegan menampilkan kesan kemewahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi ukiran mahkota di bagian atas dan aksen kuningan emas pada gagang pintu serta detail bingkai.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing navy blue dengan ukiran emas mewah",
+      "seo_title": "Lemari Mahoni Navy Blue Klasik Ukiran Mewah",
+      "seo_slug": "lemari-pakaian-mahoni-navy-blue-klasik",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-611.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Duco Gelap Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Finishing Duco Gelap Elegan",
+      "sku": "SKF-VNEF5M",
+      "base_sku": "SKF-VNEF5M",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu Gelap & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco gelap, menampilkan ukiran mahkota elegan untuk sentuhan kemegahan ruang utama Anda.",
+      "extra": "Dilengkapi panel berukir detail dan aksen kuningan pada bagian tengah, sangat cocok untuk ruang tamu utama atau lobi mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik dengan ukiran mahkota finishing duco abu-abu gelap",
+      "seo_title": "Pintu Klasik Mahoni Ukir Mahkota Duco Gelap",
+      "seo_slug": "pintu-klasik-mahoni-ukir-mahkota-duco",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-612.webp"
       ]
     }
   ]
