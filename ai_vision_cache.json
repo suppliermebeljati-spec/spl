@@ -21734,5 +21734,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 87.6,
     "from_cache": false
+  },
+  "pintu-609.webp::26564::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah dari Kayu Mahoni dengan finishing duco navy yang memukau. Desain ukiran klasik menampilkan kesan elegan pada hunian Anda.",
+    "extra": "Dilengkapi panel ukiran detail berwarna emas, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing navy dengan aksen emas",
+    "seo_title": "Pintu Mahoni Navy Klasik Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-navy-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-609.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.6,
+    "from_cache": false
+  },
+  "pintu-610.webp::28892::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Duco Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran detail, bingkai tebal, dan aksen kuningan pada bagian atas pintu.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas mewah",
+    "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Mahkota",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-610.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.5,
+    "from_cache": false
   }
 }
