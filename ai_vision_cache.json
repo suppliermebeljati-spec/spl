@@ -20854,5 +20854,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 88.9,
     "from_cache": false
+  },
+  "pintu-569.webp::27458::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Hitam Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam pekat dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco hitam mewah, menampilkan ukiran klasik elegan yang sangat cocok untuk ruang utama.",
+    "extra": "Desain panel berlapis dengan ornamen ukiran mahkota di bagian atas, memberikan kesan megah dan berwibawa.",
+    "seo_alt": "Pintu kayu Mahoni klasik hitam dengan ukiran mewah dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-hitam-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-569.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 120.6,
+    "from_cache": false
+  },
+  "pintu-570.webp::30316::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran berbingkai ganda dan aksen ornamen emas pada bagian tengah pintu.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing navy dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-570.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 93.0,
+    "from_cache": false
   }
 }
