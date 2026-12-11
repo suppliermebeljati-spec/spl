@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:11:33",
-  "count": 715,
+  "generated_at": "2026-12-11T06:16:26",
+  "count": 717,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17875,6 +17875,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-342.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Warna Cokelat Gelap Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Warna Cokelat Gelap Mewah",
+      "sku": "SKF-TCKVUJ",
+      "base_sku": "SKF-TCKVUJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan finishing cokelat gelap, menampilkan detail relief artistik khas Jepara untuk kesan elegan.",
+      "extra": "Memiliki panel ukiran floral vertikal yang detail, cocok untuk pintu utama rumah bergaya tradisional mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel relief floral",
+      "seo_title": "Pintu Ukir Jati Klasik Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-343.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Flora Mewah Jepara",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Flora Mewah Jepara",
+      "sku": "SKF-N8R6KH",
+      "base_sku": "SKF-N8R6KH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir mewah dengan motif flora alami, menampilkan kesan elegan dan hangat pada ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief padat, sangat cocok untuk ruang tamu utama atau ruang keluarga bernuansa tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Flora Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-344.webp"
       ]
     }
   ]
