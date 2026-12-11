@@ -18874,5 +18874,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.7,
     "from_cache": false
+  },
+  "pintu-479.webp::27692::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Blue Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail berwarna emas, memberikan kesan megah dan berkelas. Cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik navy blue dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Navy Blue Ukir Mahkota Kayu Mahoni",
+    "seo_slug": "pintu-klasik-navy-blue-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-479.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 75.4,
+    "from_cache": false
+  },
+  "pintu-480.webp::27796::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco biru tua menampilkan kesan kemewahan klasik pada hunian Anda. Detail ukiran mewah berpadu sempurna dengan aksen emas.",
+    "extra": "Pintu panel ganda dengan ukiran relief detail di bagian tengah, dilengkapi gagang kuningan mewah, sangat cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mewah dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-480.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.4,
+    "from_cache": false
   }
 }
