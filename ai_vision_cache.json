@@ -15310,5 +15310,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 56.6,
     "from_cache": false
+  },
+  "pintu-317.webp::15610::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Minimalis Modern",
+    "description": "Pintu kayu jati dengan desain garis vertikal modern, menampilkan kesan hangat dan elegan pada setiap ruangan Anda.",
+    "extra": "Desain panel vertikal sederhana, cocok untuk interior bergaya Skandinavia atau Japandi.",
+    "seo_alt": "Pintu kayu jati minimalis modern dengan panel garis vertikal finishing natural",
+    "seo_title": "Pintu Kayu Jati Minimalis Garis Vertikal Natural",
+    "seo_slug": "pintu-kayu-jati-minimalis-garis-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "22500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-317.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.7,
+    "from_cache": false
+  },
+  "pintu-318.webp::21988::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Modern Motif Floral Elegan Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood Grain",
+    "color": "Cokelat Abu-abu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel ukiran floral mewah, menawarkan perpaduan sempurna antara keindahan ukiran tradisional dan sentuhan modern.",
+    "extra": "Panel tengah menampilkan ukiran relief bunga yang detail, memberikan karakter elegan pada pintu utama.",
+    "seo_alt": "Pintu kayu jati ukir motif floral warna abu-abu natural untuk pintu utama",
+    "seo_title": "Pintu Jati Ukir Floral Abu-abu Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-floral-abu-abu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-318.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 57.7,
+    "from_cache": false
   }
 }

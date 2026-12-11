@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:14:21",
-  "count": 689,
+  "generated_at": "2026-12-11T05:18:56",
+  "count": 691,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17225,6 +17225,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-316.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+      "base_title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+      "sku": "SKF-VFG56G",
+      "base_sku": "SKF-VFG56G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Minimalis Modern",
+      "ai_description": "Pintu kayu jati dengan desain garis vertikal modern, menampilkan kesan hangat dan elegan pada setiap ruangan Anda.",
+      "extra": "Desain panel vertikal sederhana, cocok untuk interior bergaya Skandinavia atau Japandi.",
+      "seo_alt": "Pintu kayu jati minimalis modern dengan panel garis vertikal finishing natural",
+      "seo_title": "Pintu Kayu Jati Minimalis Garis Vertikal Natural",
+      "seo_slug": "pintu-kayu-jati-minimalis-garis-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "22500000",
+      "image_files": [
+        "pintu-317.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Modern Motif Floral Elegan Tebal",
+      "base_title": "Pintu Ukir Jati Klasik Modern Motif Floral Elegan Tebal",
+      "sku": "SKF-DDYRW8",
+      "base_sku": "SKF-DDYRW8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood Grain",
+      "color": "Cokelat Abu-abu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan panel ukiran floral mewah, menawarkan perpaduan sempurna antara keindahan ukiran tradisional dan sentuhan modern.",
+      "extra": "Panel tengah menampilkan ukiran relief bunga yang detail, memberikan karakter elegan pada pintu utama.",
+      "seo_alt": "Pintu kayu jati ukir motif floral warna abu-abu natural untuk pintu utama",
+      "seo_title": "Pintu Jati Ukir Floral Abu-abu Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-floral-abu-abu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-318.webp"
       ]
     }
   ]
