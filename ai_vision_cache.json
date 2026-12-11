@@ -12758,5 +12758,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 56.9,
     "from_cache": false
+  },
+  "pintu-201.webp::36454::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Mewah Motif Floral Tebal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir dengan desain floral mewah, menampilkan kesan kemegahan klasik pada setiap ruangan utama Anda.",
+    "extra": "Terdiri dari dua panel pintu dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dua panel motif floral cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-201.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.1,
+    "from_cache": false
+  },
+  "pintu-202.webp::31578::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Gebyok Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran gebyok mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Ukiran relief padat menutupi seluruh panel pintu, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir gebyok motif klasik warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Sultan Klasik Furniture",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-202.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.6,
+    "from_cache": false
   }
 }
