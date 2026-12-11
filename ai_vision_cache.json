@@ -14738,5 +14738,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 59.7,
     "from_cache": false
+  },
+  "pintu-291.webp::31702::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Rumah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran gebyok detail, menampilkan kesan kemewahan otentik pada hunian Anda. Desain klasik yang kokoh dan elegan.",
+    "extra": "Pintu ganda dengan panel ukiran floral dan geometris, finishing natural yang menonjolkan serat kayu jati asli.",
+    "seo_alt": "Pintu kayu jati ukir gebyok klasik warna cokelat madu untuk ruang utama",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Natural Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-291.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 125.3,
+    "from_cache": false
+  },
+  "pintu-292.webp::21330::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Jati Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun jati yang mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan.",
+    "extra": "Dilengkapi dengan handle kuningan antik, ukiran relief pada panel tengah sangat detail, cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif daun jati warna cokelat tua dengan handle kuningan",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Daun Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-292.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.6,
+    "from_cache": false
   }
 }

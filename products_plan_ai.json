@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:15:21",
-  "count": 663,
+  "generated_at": "2026-12-11T04:20:29",
+  "count": 665,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16575,6 +16575,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-290.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Rumah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Rumah Elegan",
+      "sku": "SKF-5E4HNH",
+      "base_sku": "SKF-5E4HNH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok detail, menampilkan kesan kemewahan otentik pada hunian Anda. Desain klasik yang kokoh dan elegan.",
+      "extra": "Pintu ganda dengan panel ukiran floral dan geometris, finishing natural yang menonjolkan serat kayu jati asli.",
+      "seo_alt": "Pintu kayu jati ukir gebyok klasik warna cokelat madu untuk ruang utama",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-291.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Daun Jati Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Daun Jati Mewah Elegan",
+      "sku": "SKF-H9RYEV",
+      "base_sku": "SKF-H9RYEV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun jati yang mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan.",
+      "extra": "Dilengkapi dengan handle kuningan antik, ukiran relief pada panel tengah sangat detail, cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir motif daun jati warna cokelat tua dengan handle kuningan",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Daun Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-292.webp"
       ]
     }
   ]
