@@ -16278,5 +16278,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.0,
     "from_cache": false
+  },
+  "pintu-361.webp::33928::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Megah Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Dark Walnut",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah ini menawarkan kemewahan abadi dengan detail ukiran klasik yang sangat detail. Cocok mempercantik pintu utama rumah Anda.",
+    "extra": "Memiliki dua panel pintu dengan ukiran relief yang sangat padat, finishing cokelat tua memberikan kesan sangat berwibawa.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat tua dengan motif megah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Dark Walnut Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-dark-walnut",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-361.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 119.3,
+    "from_cache": false
+  },
+  "pintu-362.webp::26112::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif gebyok mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Ukiran panel berulang dengan detail geometris khas Jepara, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif gebyok cokelat tua gaya klasik Jepara",
+    "seo_title": "Pintu Kayu Jati Ukir Gebyok Klasik Mewah",
+    "seo_slug": "pintu-kayu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-362.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.2,
+    "from_cache": false
   }
 }
