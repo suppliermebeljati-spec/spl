@@ -13814,5 +13814,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.3,
     "from_cache": false
+  },
+  "pintu-249.webp::25386::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Minimalis, Finishing Natural Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran relief elegan, menawarkan sentuhan hangat dan kemewahan alami untuk ruang utama Anda.",
+    "extra": "Memiliki panel atas dengan ukiran daun dan motif floral yang detail, desain panel pintu terbagi dua dengan finishing cokelat madu alami.",
+    "seo_alt": "Pintu kayu jati ukir klasik minimalis warna cokelat madu dengan panel atas berukir",
+    "seo_title": "Pintu Jati Ukir Klasik Natural Madu",
+    "seo_slug": "pintu-jati-ukir-klasik-natural-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-249.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 73.7,
+    "from_cache": false
+  },
+  "pintu-250.webp::25274::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hitam Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Hitam",
+    "color": "Hitam dengan aksen Emas",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan finishing hitam elegan. Desain klasik mewah ini menampilkan kesan kemegahan pada setiap ruangan.",
+    "extra": "Dilengkapi panel ukiran emas detail di bagian tengah, memberikan kontras dramatis pada permukaan kayu hitam.",
+    "seo_alt": "Pintu kayu jati ukir hitam dengan aksen emas mewah gaya klasik",
+    "seo_title": "Pintu Jati Ukir Hitam Emas Klasik",
+    "seo_slug": "pintu-jati-ukir-hitam-emas-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-250.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.9,
+    "from_cache": false
   }
 }

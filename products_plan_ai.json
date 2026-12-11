@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T02:35:44",
-  "count": 621,
+  "generated_at": "2026-12-11T02:40:05",
+  "count": 623,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -15525,6 +15525,56 @@
       "price": "37500000",
       "image_files": [
         "pintu-248.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Minimalis, Finishing Natural Madu Mewah",
+      "base_title": "Pintu Jati Ukir Klasik Minimalis, Finishing Natural Madu Mewah",
+      "sku": "SKF-S8MSZG",
+      "base_sku": "SKF-S8MSZG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran relief elegan, menawarkan sentuhan hangat dan kemewahan alami untuk ruang utama Anda.",
+      "extra": "Memiliki panel atas dengan ukiran daun dan motif floral yang detail, desain panel pintu terbagi dua dengan finishing cokelat madu alami.",
+      "seo_alt": "Pintu kayu jati ukir klasik minimalis warna cokelat madu dengan panel atas berukir",
+      "seo_title": "Pintu Jati Ukir Klasik Natural Madu",
+      "seo_slug": "pintu-jati-ukir-klasik-natural-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-249.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hitam Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hitam Mewah",
+      "sku": "SKF-EN59AB",
+      "base_sku": "SKF-EN59AB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Hitam",
+      "color": "Hitam dengan aksen Emas",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir megah dengan finishing hitam elegan. Desain klasik mewah ini menampilkan kesan kemegahan pada setiap ruangan.",
+      "extra": "Dilengkapi panel ukiran emas detail di bagian tengah, memberikan kontras dramatis pada permukaan kayu hitam.",
+      "seo_alt": "Pintu kayu jati ukir hitam dengan aksen emas mewah gaya klasik",
+      "seo_title": "Pintu Jati Ukir Hitam Emas Klasik",
+      "seo_slug": "pintu-jati-ukir-hitam-emas-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-250.webp"
       ]
     }
   ]
