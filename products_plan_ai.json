@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:53:26",
-  "count": 1123,
+  "generated_at": "2026-12-11T22:57:24",
+  "count": 1125,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -28075,6 +28075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-750.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Panel Biru Tua Kayu Mahoni Elegan",
+      "base_title": "Gebyok Klasik Mewah Ukir Panel Biru Tua Kayu Mahoni Elegan",
+      "sku": "SKF-SD7BMC",
+      "base_sku": "SKF-SD7BMC",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain panel ukir elegan ini memperkuat nuansa kemewahan ruangan Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran detail di bagian atas dan aksen bingkai emas mewah. Cocok sebagai titik fokus ruang tamu utama.",
+      "seo_alt": "Gebyok kayu mahoni biru tua dengan ukiran panel klasik dan aksen emas",
+      "seo_title": "Gebyok Klasik Biru Tua Kayu Mahoni Sultan Klasik",
+      "seo_slug": "gebyok-klasik-biru-mahoni-mewah",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-751.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Ukir Mahkota Finishing Gold Mewah",
+      "base_title": "Lemari Pakaian Klasik Ukir Mahkota Finishing Gold Mewah",
+      "sku": "SKF-S22TEL",
+      "base_sku": "SKF-S22TEL",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan aksen ukiran megah dan finishing emas. Cocok mempercantik ruang tidur utama Anda.",
+      "extra": "Dilengkapi pintu berpanel tinggi dengan ornamen ukiran mahkota dan gagang kuningan mewah. Memberikan kesan agung pada ruangan.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni biru tua dengan ukiran emas mewah",
+      "seo_title": "Lemari Pakaian Klasik Mahoni Biru Emas Sultan Klasik",
+      "seo_slug": "lemari-pakaian-klasik-mahoni-biru-emas",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "175000000",
+      "image_files": [
+        "pintu-752.webp"
       ]
     }
   ]
