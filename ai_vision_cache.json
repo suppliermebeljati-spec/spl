@@ -14562,5 +14562,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 79.6,
     "from_cache": false
+  },
+  "pintu-283.webp::16658::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Minimalis, Finishing Natural Rustic Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Minimalis",
+    "description": "Pintu kayu jati dengan desain ukiran panel elegan, menawarkan perpaduan sempurna antara nuansa klasik dan sentuhan modern minimalis.",
+    "extra": "Memiliki panel ukiran vertikal yang terstruktur, cocok untuk mempercantik pintu utama rumah bergaya elegan.",
+    "seo_alt": "Pintu kayu jati ukir panel natural rustic gaya klasik minimalis",
+    "seo_title": "Pintu Jati Ukir Panel Natural Rustic Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-panel-natural-rustic",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-283.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 90.9,
+    "from_cache": false
+  },
+  "pintu-284.webp::27046::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Motif Gelombang Klasik Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan ukiran motif gelombang dinamis, menampilkan kesan elegan pada ruang utama Anda. Desainnya memadukan kekayaan ukiran tradisional dengan estetika modern.",
+    "extra": "Pintu ganda dengan panel ukir bertekstur gelombang, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir motif gelombang cokelat madu gaya klasik kontemporer",
+    "seo_title": "Pintu Kayu Jati Ukir Gelombang Klasik Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-gelombang-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-284.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.3,
+    "from_cache": false
   }
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:56:22",
-  "count": 655,
+  "generated_at": "2026-12-11T04:01:24",
+  "count": 657,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16375,6 +16375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-282.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Minimalis, Finishing Natural Rustic Mewah",
+      "base_title": "Pintu Ukir Jati Klasik Minimalis, Finishing Natural Rustic Mewah",
+      "sku": "SKF-EDK4GN",
+      "base_sku": "SKF-EDK4GN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Minimalis",
+      "ai_description": "Pintu kayu jati dengan desain ukiran panel elegan, menawarkan perpaduan sempurna antara nuansa klasik dan sentuhan modern minimalis.",
+      "extra": "Memiliki panel ukiran vertikal yang terstruktur, cocok untuk mempercantik pintu utama rumah bergaya elegan.",
+      "seo_alt": "Pintu kayu jati ukir panel natural rustic gaya klasik minimalis",
+      "seo_title": "Pintu Jati Ukir Panel Natural Rustic Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-panel-natural-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-283.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Motif Gelombang Klasik Mewah Jepara",
+      "base_title": "Pintu Ukir Kayu Jati Motif Gelombang Klasik Mewah Jepara",
+      "sku": "SKF-T3TREJ",
+      "base_sku": "SKF-T3TREJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif gelombang dinamis, menampilkan kesan elegan pada ruang utama Anda. Desainnya memadukan kekayaan ukiran tradisional dengan estetika modern.",
+      "extra": "Pintu ganda dengan panel ukir bertekstur gelombang, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir motif gelombang cokelat madu gaya klasik kontemporer",
+      "seo_title": "Pintu Kayu Jati Ukir Gelombang Klasik Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-gelombang-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-284.webp"
       ]
     }
   ]
