@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:17:58",
-  "count": 639,
+  "generated_at": "2026-12-11T03:22:13",
+  "count": 641,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -15975,6 +15975,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-266.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Relief Megah Gaya Eropa Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Motif Relief Megah Gaya Eropa Mewah",
+      "sku": "SKF-PC4RT6",
+      "base_sku": "SKF-PC4RT6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan relief mendalam menampilkan kemewahan ukiran tradisional Jepara. Cocok memperkuat karakter ruang tamu atau ruang utama Anda.",
+      "extra": "Pintu panel ganda dengan ukiran relief penuh pada kedua sisi dan panel tengah yang sangat detail. Finishing cokelat tua memberikan kesan agung.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif relief cokelat tua gaya Eropa",
+      "seo_title": "Pintu Jati Ukir Klasik Relief Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-relief-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-267.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Abu Muda",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Abu Muda",
+      "sku": "SKF-SG9SW6",
+      "base_sku": "SKF-SG9SW6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic",
+      "color": "Abu Muda & Cokelat Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan sentuhan ukiran floral elegan. Desain rustic abu muda ini memberikan karakter mewah pada interior rumah Anda.",
+      "extra": "Memiliki panel bergaris horizontal dan ukiran relief bunga yang detail, cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir floral rustic abu muda gaya klasik",
+      "seo_title": "Pintu Jati Ukir Rustic Abu Muda Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-rustic-abu-muda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-268.webp"
       ]
     }
   ]
