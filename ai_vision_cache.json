@@ -15970,5 +15970,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.2,
     "from_cache": false
+  },
+  "pintu-347.webp::16142::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Muda Natural",
+    "style": "Minimalis Modern",
+    "description": "Pintu kayu jati dengan desain garis vertikal modern, menampilkan kesan hangat dan elegan pada setiap ruangan Anda.",
+    "extra": "Desain panel vertikal yang menonjolkan serat alami kayu jati, cocok untuk interior bergaya Skandinavia atau Japandi.",
+    "seo_alt": "Pintu kayu jati minimalis modern dengan motif garis vertikal warna cokelat muda",
+    "seo_title": "Pintu Kayu Jati Minimalis Garis Vertikal",
+    "seo_slug": "pintu-kayu-jati-minimalis-garis-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJM",
+    "source_image": "pintu-347.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 104.9,
+    "from_cache": false
+  },
+  "pintu-348.webp::34016::gemma4:e4b::v3.3": {
+    "title": "Gebyok Ukir Klasik Kayu Jati Motif Panel Mewah Jepara",
+    "category": "Gebyok",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan panel berukir mendalam dengan nuansa cokelat klasik yang elegan.",
+    "extra": "Desain pintu ganda dengan panel berukir relief yang kaya detail, sangat cocok sebagai aksen utama ruang tamu mewah.",
+    "seo_alt": "Gebyok ukir Kayu Jati klasik dengan panel motif relief cokelat tua",
+    "seo_title": "Gebyok Ukir Kayu Jati Klasik Motif Panel Mewah",
+    "seo_slug": "gebyok-ukir-kayu-jati-klasik-panel",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KCJ",
+    "source_image": "pintu-348.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.5,
+    "from_cache": false
   }
 }

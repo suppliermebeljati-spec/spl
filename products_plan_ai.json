@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:21:57",
-  "count": 719,
+  "generated_at": "2026-12-11T06:27:23",
+  "count": 721,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17975,6 +17975,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-346.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+      "base_title": "Pintu Kayu Jati Minimalis Modern Motif Garis Vertikal Elegan",
+      "sku": "SKF-6K769B",
+      "base_sku": "SKF-6K769B",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Muda Natural",
+      "style": "Minimalis Modern",
+      "ai_description": "Pintu kayu jati dengan desain garis vertikal modern, menampilkan kesan hangat dan elegan pada setiap ruangan Anda.",
+      "extra": "Desain panel vertikal yang menonjolkan serat alami kayu jati, cocok untuk interior bergaya Skandinavia atau Japandi.",
+      "seo_alt": "Pintu kayu jati minimalis modern dengan motif garis vertikal warna cokelat muda",
+      "seo_title": "Pintu Kayu Jati Minimalis Garis Vertikal",
+      "seo_slug": "pintu-kayu-jati-minimalis-garis-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-347.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Ukir Klasik Kayu Jati Motif Panel Mewah Jepara",
+      "base_title": "Gebyok Ukir Klasik Kayu Jati Motif Panel Mewah Jepara",
+      "sku": "SKF-43RTVZ",
+      "base_sku": "SKF-43RTVZ",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan panel berukir mendalam dengan nuansa cokelat klasik yang elegan.",
+      "extra": "Desain pintu ganda dengan panel berukir relief yang kaya detail, sangat cocok sebagai aksen utama ruang tamu mewah.",
+      "seo_alt": "Gebyok ukir Kayu Jati klasik dengan panel motif relief cokelat tua",
+      "seo_title": "Gebyok Ukir Kayu Jati Klasik Motif Panel Mewah",
+      "seo_slug": "gebyok-ukir-kayu-jati-klasik-panel",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-348.webp"
       ]
     }
   ]
