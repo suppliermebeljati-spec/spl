@@ -16234,5 +16234,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.1,
     "from_cache": false
+  },
+  "pintu-359.webp::22604::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan alami pada hunian Anda.",
+    "extra": "Memiliki panel ukir vertikal yang menonjolkan serat alami kayu jati, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu gaya klasik",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Daun Natural",
+    "seo_slug": "pintu-jati-ukir-motif-daun-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-359.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.3,
+    "from_cache": false
+  },
+  "pintu-360.webp::21218::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Geometris Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran geometris mendalam, menawarkan kemewahan alami dan ketahanan abadi untuk hunian Anda.",
+    "extra": "Desain panel terbagi rapi dengan motif kotak-kotak berulang, memberikan kesan kokoh dan berkelas pada pintu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel geometris cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Geometris Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-geometris",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-360.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.0,
+    "from_cache": false
   }
 }

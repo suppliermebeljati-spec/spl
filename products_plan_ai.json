@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:48:57",
-  "count": 731,
+  "generated_at": "2026-12-11T06:53:55",
+  "count": 733,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18275,6 +18275,56 @@
       "price": "37500000",
       "image_files": [
         "pintu-358.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+      "base_title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+      "sku": "SKF-RSNHFP",
+      "base_sku": "SKF-RSNHFP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail, menampilkan kesan kemewahan alami pada hunian Anda.",
+      "extra": "Memiliki panel ukir vertikal yang menonjolkan serat alami kayu jati, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir motif daun natural finishing cokelat madu gaya klasik",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Daun Natural",
+      "seo_slug": "pintu-jati-ukir-motif-daun-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-359.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Geometris Mewah Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Motif Geometris Mewah Elegan",
+      "sku": "SKF-YUFKL6",
+      "base_sku": "SKF-YUFKL6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris mendalam, menawarkan kemewahan alami dan ketahanan abadi untuk hunian Anda.",
+      "extra": "Desain panel terbagi rapi dengan motif kotak-kotak berulang, memberikan kesan kokoh dan berkelas pada pintu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel geometris cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Geometris Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-geometris",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-360.webp"
       ]
     }
   ]
