@@ -23494,5 +23494,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 85.1,
     "from_cache": false
+  },
+  "pintu-689.webp::26070::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran mahkota dan aksen bingkai emas, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni klasik navy dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-ukir-mahkota-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-689.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.7,
+    "from_cache": false
+  },
+  "pintu-690.webp::24710::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Sultan, Finishing Biru Dongker Ukir Mahkota",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Dongker & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru dongker elegan, menampilkan ukiran mahkota mewah untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Desain panel berlapis dengan aksen ukiran timbul di bagian atas dan handle kuningan antik. Cocok untuk ruang tamu utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik biru dongker dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Biru Dongker Kayu Mahoni Ukir Mahkota",
+    "seo_slug": "pintu-klasik-biru-dongker-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-690.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.9,
+    "from_cache": false
   }
 }
