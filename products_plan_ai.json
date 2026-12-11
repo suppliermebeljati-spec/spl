@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:18:20",
-  "count": 967,
+  "generated_at": "2026-12-11T16:23:19",
+  "count": 969,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -24175,6 +24175,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-594.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Biru Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Biru Tua",
+      "sku": "SKF-Y888NF",
+      "base_sku": "SKF-Y888NF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco biru tua elegan. Desain ukiran mewah ini memperkaya kemewahan interior Anda.",
+      "extra": "Pintu memiliki panel berbingkai dengan aksen ukiran emas di bagian atas dan tengah, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu ganda kayu mahoni ukir klasik warna biru tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Biru Tua Ukir Mewah",
+      "seo_slug": "pintu-klasik-kayu-mahoni-biru-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-595.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Mewah Finishing Duco Hitam Ukir Mahkota",
+      "base_title": "Lemari Pakaian Klasik Mewah Finishing Duco Hitam Ukir Mahkota",
+      "sku": "SKF-H34PZ9",
+      "base_sku": "SKF-H34PZ9",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi ukiran detail di bagian atas dan tengah, serta aksen kuningan pada gagang pintu.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing duco hitam dengan ukiran mahkota emas",
+      "seo_title": "Lemari Pakaian Klasik Hitam Ukir Mahkota Kayu Mahoni",
+      "seo_slug": "lemari-pakaian-klasik-duco-hitam-ukir-mahkota",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-596.webp"
       ]
     }
   ]
