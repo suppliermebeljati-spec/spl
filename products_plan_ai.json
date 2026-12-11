@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:37:36",
-  "count": 751,
+  "generated_at": "2026-12-11T07:42:10",
+  "count": 753,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18775,6 +18775,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-378.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Natural Mewah",
+      "sku": "SKF-JE4QMK",
+      "base_sku": "SKF-JE4QMK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Beige Muda",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati ukir elegan dengan sentuhan finishing rustic natural. Desainnya memadukan kemewahan ukiran tradisional dengan nuansa modern.",
+      "extra": "Panel ukiran floral yang padat dan simetris, memberikan kesan megah pada pintu interior ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir floral finishing rustic natural gaya klasik kontemporer",
+      "seo_title": "Pintu Jati Ukir Rustic Natural Klasik",
+      "seo_slug": "pintu-jati-ukir-rustic-natural-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-379.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Pohon Kehidupan Mewah Jepara",
+      "base_title": "Pintu Ukir Jati Klasik Motif Pohon Kehidupan Mewah Jepara",
+      "sku": "SKF-U6KGJM",
+      "base_sku": "SKF-U6KGJM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif pohon kehidupan yang mendalam, menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Desain lengkung atas (arch), ukiran relief detail motif pohon, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir motif pohon kehidupan finishing natural rustic gaya klasik Jepara",
+      "seo_title": "Pintu Jati Ukir Pohon Kehidupan Klasik",
+      "seo_slug": "pintu-jati-ukir-pohon-kehidupan-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-380.webp"
       ]
     }
   ]
