@@ -15002,5 +15002,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.5,
     "from_cache": false
+  },
+  "pintu-303.webp::27964::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Jepara Motif Panel Melengkung Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain panel ukir melengkung, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Memiliki dua panel utama dengan ukiran relief detail dan bagian atas berbentuk lengkungan khas arsitektur klasik.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara dengan panel melengkung finishing cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Melengkung Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-melengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-303.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.9,
+    "from_cache": false
+  },
+  "pintu-304.webp::24998::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Rustic Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Rustic Natural",
+    "color": "Cokelat Tua",
+    "style": "Klasik Tradisional",
+    "description": "Pintu kayu jati dengan ukiran motif gebyok yang kaya detail, menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Dilengkapi panel ukiran bundar di bagian tengah, finishing kayu jati memberikan kesan kokoh dan berkarakter.",
+    "seo_alt": "Pintu kayu jati ukir gebyok rustic cokelat tua dengan panel dekoratif",
+    "seo_title": "Pintu Kayu Jati Ukir Gebyok Rustic Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-gebyok-rustic",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-304.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.8,
+    "from_cache": false
   }
 }
