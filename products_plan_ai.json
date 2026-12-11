@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T14:47:31",
-  "count": 931,
+  "generated_at": "2026-12-11T14:52:51",
+  "count": 933,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -23275,6 +23275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-558.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Mahkota Biru Navy Kayu Mahoni",
+      "base_title": "Gebyok Klasik Mewah Ukir Mahkota Biru Navy Kayu Mahoni",
+      "sku": "SKF-NFMJ23",
+      "base_sku": "SKF-NFMJ23",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Navy & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco biru navy elegan. Detail ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruang tamu Anda.",
+      "extra": "Memiliki panel ukiran detail di bagian atas dan tengah, dikombinasikan dengan aksen bingkai emas yang menonjolkan kesan royal.",
+      "seo_alt": "Gebyok ukir klasik biru navy dengan aksen emas dari Kayu Mahoni",
+      "seo_title": "Gebyok Klasik Biru Navy Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "gebyok-klasik-biru-navy-kayu-mahoni",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-559.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni, Desain Eropa Elegan Sultan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni, Desain Eropa Elegan Sultan",
+      "sku": "SKF-VC8YBN",
+      "base_sku": "SKF-VC8YBN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru tua mewah, menampilkan ukiran detail dan sentuhan emas elegan untuk ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel berukir mewah, aksen kuningan, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu Mahoni biru tua ukir klasik dengan aksen emas dan desain Eropa mewah",
+      "seo_title": "Pintu Mahoni Klasik Biru Tua Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-biru-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-560.webp"
       ]
     }
   ]
