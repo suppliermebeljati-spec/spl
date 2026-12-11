@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T08:18:06",
-  "count": 769,
+  "generated_at": "2026-12-11T08:21:57",
+  "count": 771,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -19225,6 +19225,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-396.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Jepara Ukir Panel Biru Muda Elegan",
+      "base_title": "Pintu Klasik Mewah Jepara Ukir Panel Biru Muda Elegan",
+      "sku": "SKF-P3887G",
+      "base_sku": "SKF-P3887G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Cat Duco Solid",
+      "color": "Biru Muda & Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah dari Kayu Mahoni dengan finishing cat duco biru muda. Desain ukiran elegan menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Terdiri dari dua daun pintu dengan panel vertikal berukir halus, memberikan kesan megah untuk ruang utama atau ruang tamu.",
+      "seo_alt": "Pintu kayu mahoni klasik biru muda dengan ukiran panel mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Ukir Panel",
+      "seo_slug": "pintu-klasik-mahoni-biru-muda-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-397.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "sku": "SKF-K6AHDX",
+      "base_sku": "SKF-K6AHDX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Cat Duco Solid",
+      "color": "Dove Grey dengan aksen natural",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing Dove Grey. Desain ukiran elegan menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Pintu memiliki panel ukiran detail di setiap daun pintu, memberikan kesan megah dan kokoh. Cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing Dove Grey mewah",
+      "seo_title": "Pintu Mahoni Klasik Dove Grey Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-dove-grey",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-398.webp"
       ]
     }
   ]
