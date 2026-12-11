@@ -21690,5 +21690,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 75.3,
     "from_cache": false
+  },
+  "pintu-607.webp::19060::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Duco Hitam Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran mahkota menampilkan kesan kemegahan pada interior Anda.",
+    "extra": "Dilengkapi panel berbingkai dan ornamen ukiran klasik di bagian atas, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni klasik hitam dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mahkota Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-hitam-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-607.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 117.2,
+    "from_cache": false
+  },
+  "pintu-608.webp::24522::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Kayu Mahoni Finishing Duco Hitam",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran mahkota menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian tengah dan bingkai tebal, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik hitam ukir mahkota dengan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mahkota Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-hitam-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-608.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.6,
+    "from_cache": false
   }
 }
