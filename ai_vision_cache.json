@@ -13682,5 +13682,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.4,
     "from_cache": false
+  },
+  "pintu-243.webp::27928::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah Motif Panel Jendela Kayu Solid",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran panel jendela elegan, menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Desain pintu ganda dengan panel kaca transparan di bagian tengah, menampilkan detail ukiran jati yang kaya.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel jendela kaca cokelat madu",
+    "seo_title": "Pintu Jati Klasik Ukir Panel Jendela",
+    "seo_slug": "pintu-jati-klasik-ukir-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-243.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.9,
+    "from_cache": false
+  },
+  "pintu-244.webp::17450::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Flora Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu jati ukir dengan motif flora timbul yang elegan, menampilkan kesan kemewahan alami pada interior rumah Anda.",
+    "extra": "Ukiran detail daun dan bunga yang padat, memberikan karakter tradisional Jepara yang kental. Cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir motif flora natural finishing cokelat madu gaya klasik",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Flora",
+    "seo_slug": "pintu-jati-ukir-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-244.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 48.7,
+    "from_cache": false
   }
 }
