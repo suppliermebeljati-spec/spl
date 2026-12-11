@@ -19446,5 +19446,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.3,
     "from_cache": false
+  },
+  "pintu-505.webp::31084::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Navy Blue, Detail Panel Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco navy blue. Desain panel ukir memberikan kesan megah dan elegan untuk ruang utama.",
+    "extra": "Dilengkapi dengan detail ukiran panel klasik dan bingkai tebal, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu ganda kayu mahoni navy blue ukiran klasik mewah",
+    "seo_title": "Pintu Kayu Mahoni Navy Blue Klasik Mewah",
+    "seo_slug": "pintu-kayu-mahoni-navy-blue-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-505.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 113.9,
+    "from_cache": false
+  },
+  "pintu-506.webp::29804::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Biru Tua Gaya Eropa Antik",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco biru tua. Desainnya memancarkan kemewahan klasik Eropa untuk ruang utama Anda.",
+    "extra": "Dilengkapi ukiran detail mewah dan aksen bingkai emas, sangat cocok untuk ruang tamu utama atau kantor eksekutif.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mewah dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mewah",
+    "seo_slug": "pintu-klasik-mahoni-biru-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-506.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.4,
+    "from_cache": false
   }
 }
