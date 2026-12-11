@@ -12890,5 +12890,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.9,
     "from_cache": false
+  },
+  "pintu-207.webp::22078::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif gebyok yang elegan, menampilkan kesan kemewahan klasik pada setiap ruangan.",
+    "extra": "Dilengkapi panel ukir vertikal dan horizontal, finishing cokelat alami yang menonjolkan serat kayu jati.",
+    "seo_alt": "Pintu kayu jati ukir motif gebyok warna cokelat madu gaya klasik",
+    "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-207.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 74.1,
+    "from_cache": false
+  },
+  "pintu-208.webp::28964::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Flora Tebal Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah menampilkan detail flora yang kaya, ideal memperkuat karakter elegan ruang utama Anda.",
+    "extra": "Pintu panel ganda dengan ukiran relief tiga dimensi yang sangat detail, memberikan kesan kemewahan tradisional Jepara.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif flora cokelat tua untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Flora Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-208.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.9,
+    "from_cache": false
   }
 }
