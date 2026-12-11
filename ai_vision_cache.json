@@ -22042,5 +22042,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 100.5,
     "from_cache": false
+  },
+  "pintu-623.webp::32058::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy Gelap Gaya Eropa",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Gelap & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Ukiran emas detail menampilkan kesan kemegahan klasik pada ruang Anda.",
+    "extra": "Desain panel berlapis dengan ornamen ukiran timbul berwarna emas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna navy dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-623.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.2,
+    "from_cache": false
+  },
+  "pintu-624.webp::26410::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco biru tua elegan, diperkaya ukiran emas mewah. Cocok mempercantik ruang utama bergaya megah.",
+    "extra": "Dilengkapi panel ukiran mahkota di bagian tengah dan bingkai emas kontras, memberikan kesan sangat mewah.",
+    "seo_alt": "Pintu kayu mahoni biru tua dengan ukiran emas bergaya klasik mewah",
+    "seo_title": "Pintu Mahoni Biru Tua Ukir Emas Klasik",
+    "seo_slug": "pintu-klasik-mahoni-biru-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-624.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.9,
+    "from_cache": false
   }
 }
