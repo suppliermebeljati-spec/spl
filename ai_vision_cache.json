@@ -15662,5 +15662,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 82.7,
     "from_cache": false
+  },
+  "pintu-333.webp::28312::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Pohon Kehidupan Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu jati ukir megah dengan motif pohon kehidupan yang detail. menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+    "extra": "Ukiran relief penuh pada panel pintu, memberikan kesan artistik dan kokoh. Cocok untuk ruang tamu utama atau area fokal.",
+    "seo_alt": "Pintu kayu jati ukir motif pohon kehidupan warna cokelat madu gaya klasik Jepara",
+    "seo_title": "Pintu Jati Ukir Pohon Kehidupan Klasik Mewah",
+    "seo_slug": "pintu-jati-ukir-pohon-kehidupan-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-333.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.8,
+    "from_cache": false
+  },
+  "pintu-334.webp::21526::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang elegan. menampilkan kesan kemewahan alami pada setiap ruangan rumah Anda.",
+    "extra": "Ukiran relief daun yang detail menutupi sebagian panel pintu, memberikan karakter arsitektural yang kuat.",
+    "seo_alt": "Pintu kayu jati ukir motif daun warna cokelat madu gaya klasik",
+    "seo_title": "Pintu Jati Ukir Daun Klasik Natural",
+    "seo_slug": "pintu-jati-ukir-daun-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-334.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.6,
+    "from_cache": false
   }
 }

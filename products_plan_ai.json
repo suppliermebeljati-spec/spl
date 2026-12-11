@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:49:05",
-  "count": 705,
+  "generated_at": "2026-12-11T05:53:23",
+  "count": 707,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17625,6 +17625,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-332.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Pohon Kehidupan Mewah Jepara",
+      "base_title": "Pintu Ukir Jati Klasik Motif Pohon Kehidupan Mewah Jepara",
+      "sku": "SKF-FR23KH",
+      "base_sku": "SKF-FR23KH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu jati ukir megah dengan motif pohon kehidupan yang detail. menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+      "extra": "Ukiran relief penuh pada panel pintu, memberikan kesan artistik dan kokoh. Cocok untuk ruang tamu utama atau area fokal.",
+      "seo_alt": "Pintu kayu jati ukir motif pohon kehidupan warna cokelat madu gaya klasik Jepara",
+      "seo_title": "Pintu Jati Ukir Pohon Kehidupan Klasik Mewah",
+      "seo_slug": "pintu-jati-ukir-pohon-kehidupan-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-333.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+      "base_title": "Pintu Jati Ukir Klasik Motif Daun, Finishing Natural Mewah",
+      "sku": "SKF-TWA5LW",
+      "base_sku": "SKF-TWA5LW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang elegan. menampilkan kesan kemewahan alami pada setiap ruangan rumah Anda.",
+      "extra": "Ukiran relief daun yang detail menutupi sebagian panel pintu, memberikan karakter arsitektural yang kuat.",
+      "seo_alt": "Pintu kayu jati ukir motif daun warna cokelat madu gaya klasik",
+      "seo_title": "Pintu Jati Ukir Daun Klasik Natural",
+      "seo_slug": "pintu-jati-ukir-daun-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-334.webp"
       ]
     }
   ]
