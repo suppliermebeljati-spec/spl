@@ -21866,5 +21866,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 55.0,
     "from_cache": false
+  },
+  "pintu-615.webp::24706::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Navy Blue Kayu Mahoni Jepara Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran detail dan aksen kuningan emas pada bagian tengah pintu, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir navy blue klasik dengan aksen emas, pintu mewah bergaya Eropa",
+    "seo_title": "Pintu Klasik Navy Blue Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-navy-blue-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-615.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 93.1,
+    "from_cache": false
+  },
+  "pintu-616.webp::32176::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco & Gold Leaf",
+    "color": "Biru Tua, Emas, Hitam",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah dari Kayu Mahoni dengan aksen ukiran detail dan lapisan emas. menampilkan kesan kemegahan klasik pada setiap ruangan.",
+    "extra": "Desain panel berlapis dengan ornamen ukiran timbul di bagian tengah dan bingkai emas tebal. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna biru tua dengan aksen emas mewah",
+    "seo_title": "Pintu Mahoni Klasik Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-616.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.3,
+    "from_cache": false
   }
 }
