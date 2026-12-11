@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:57:46",
-  "count": 577,
+  "generated_at": "2026-12-11T01:02:06",
+  "count": 579,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14425,6 +14425,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-204.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Klasik Ukir Natural Motif Gebyok Mewah",
+      "base_title": "Pintu Kayu Jati Klasik Ukir Natural Motif Gebyok Mewah",
+      "sku": "SKF-HWNC55",
+      "base_sku": "SKF-HWNC55",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan finishing natural, menampilkan ukiran gebyok yang elegan. Cocok memperkuat karakter ruang tamu mewah Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran relief di bagian atas, memberikan kesan kokoh dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir gebyok natural cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Gebyok Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-gebyok-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-205.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-JHQTHD",
+      "base_sku": "SKF-JHQTHD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. menampilkan kesan kemewahan alami pada setiap ruangan utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran detail, finishing cokelat tua yang menonjolkan serat kayu jati alami.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara model ganda warna cokelat tua",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Jepara",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-jepara",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-206.webp"
       ]
     }
   ]
