@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T08:42:16",
-  "count": 779,
+  "generated_at": "2026-12-11T08:48:07",
+  "count": 781,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -19475,6 +19475,56 @@
       "price": "175000000",
       "image_files": [
         "pintu-406.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Silver Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Silver Modern Elegan",
+      "sku": "SKF-LYHKYL",
+      "base_sku": "SKF-LYHKYL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Silver",
+      "color": "Silver dan Abu-abu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco silver elegan. Desain ukiran detail menampilkan kesan kemewahan pada interior rumah Anda.",
+      "extra": "Memiliki lengkungan atas khas pintu klasik, panel ukiran melingkar, dan tampilan modern yang mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing silver dengan lengkungan atas",
+      "seo_title": "Pintu Klasik Silver Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-silver-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-407.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Hitam Emas, Detail Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Hitam Emas, Detail Mahkota Elegan",
+      "sku": "SKF-RR574T",
+      "base_sku": "SKF-RR574T",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Hitam dengan Aksen Emas",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam elegan. Ukiran emas detail menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Memiliki panel ukiran bundar dengan motif sinar matahari dan ornamen mahkota di bagian atas pintu.",
+      "seo_alt": "Pintu kayu mahoni klasik hitam emas ukiran mewah dengan motif sinar matahari",
+      "seo_title": "Pintu Klasik Mahoni Hitam Emas Ukir Mewah",
+      "seo_slug": "pintu-klasik-mahoni-hitam-emas-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-408.webp"
       ]
     }
   ]
