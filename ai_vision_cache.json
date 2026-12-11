@@ -16058,5 +16058,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.7,
     "from_cache": false
+  },
+  "pintu-351.webp::22608::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Motif Panel Kayu Solid Cokelat Madu",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan panel ukir detail, menampilkan kehangatan alami dan kemewahan ukiran Jepara otentik.",
+    "extra": "Memiliki panel kayu bertekstur dan ukiran geometris yang memberikan kesan megah pada ruang utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel cokelat madu untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Natural Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-panel-coklat-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-351.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.9,
+    "from_cache": false
+  },
+  "pintu-352.webp::29564::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Ukir Klasik Jendela Melengkung Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain melengkung elegan, menampilkan ukiran motif gebyok yang mewah dan kokoh untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukir detail di bagian atas dan bawah, serta bentuk lengkung khas pintu tradisional Jepara.",
+    "seo_alt": "Pintu kayu jati ukir klasik melengkung warna cokelat madu dengan motif gebyok",
+    "seo_title": "Pintu Jati Ukir Klasik Melengkung Gebyok",
+    "seo_slug": "pintu-jati-ukir-klasik-melengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-352.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.3,
+    "from_cache": false
   }
 }
