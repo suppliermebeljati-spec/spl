@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:44:33",
-  "count": 703,
+  "generated_at": "2026-12-11T05:49:05",
+  "count": 705,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17575,6 +17575,56 @@
       "price": "37500000",
       "image_files": [
         "pintu-330.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-MRA9NU",
+      "base_sku": "SKF-MRA9NU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kental. Menghadirkan kemewahan tradisional untuk ruang utama Anda.",
+      "extra": "Memiliki panel tengah berukir floral yang detail, cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara motif gebyok warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Mewah",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-331.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Daun Tropis Klasik Mewah Jepara",
+      "base_title": "Pintu Kayu Jati Ukir Daun Tropis Klasik Mewah Jepara",
+      "sku": "SKF-5TDLTM",
+      "base_sku": "SKF-5TDLTM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tropis",
+      "ai_description": "Pintu kayu jati solid dengan ukiran daun tropis yang kaya detail. menampilkan kesan hangat dan kemewahan alami pada setiap ruangan.",
+      "extra": "Ukiran relief daun yang padat pada panel samping, memberikan karakter arsitektural yang kuat. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir daun tropis natural finishing cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Daun Tropis Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-daun-tropis-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-332.webp"
       ]
     }
   ]
