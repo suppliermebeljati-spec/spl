@@ -22922,5 +22922,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 54.3,
     "from_cache": false
+  },
+  "pintu-663.webp::24408::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan aksen ukiran mewah dan finishing emas. Cocok mempercantik ruang utama bernuansa elegan.",
+    "extra": "Pintu memiliki panel vertikal dengan detail ukiran timbul dan bingkai berwarna biru tua yang kontras dengan aksen emas.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing gold leaf warna biru tua",
+    "seo_title": "Pintu Klasik Mahoni Gold Leaf Biru Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf-biru-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-663.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 118.6,
+    "from_cache": false
+  },
+  "pintu-664.webp::27564::gemma4:e4b::v3.3": {
+    "title": "Gebyok Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+    "category": "Gebyok",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain ukiran elegan berpadu aksen emas menampilkan kesan kemegahan pada ruang tamu Anda.",
+    "extra": "Memiliki panel pintu berbingkai ukiran detail, dilengkapi aksen kuningan pada bagian atas dan tengah, sangat cocok untuk ruang keluarga formal.",
+    "seo_alt": "Gebyok Kayu Mahoni finishing duco biru tua dengan ukiran emas gaya klasik mewah",
+    "seo_title": "Gebyok Klasik Mahoni Biru Tua Ukir Emas Sultan Klasik",
+    "seo_slug": "gebyok-klasik-mahoni-biru-tua-ukir-emas",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "92500000",
+    "sku_prefix": "GBL",
+    "source_image": "pintu-664.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 96.7,
+    "from_cache": false
   }
 }
