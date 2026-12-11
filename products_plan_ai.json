@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T11:01:10",
-  "count": 837,
+  "generated_at": "2026-12-11T11:06:27",
+  "count": 839,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -20925,6 +20925,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-464.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Elegan",
+      "sku": "SKF-2SLUVQ",
+      "base_sku": "SKF-2SLUVQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran detail, bingkai tebal, dan aksen ornamen emas pada bagian atas pintu.",
+      "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas mewah",
+      "seo_title": "Pintu Klasik Biru Tua Ukir Mahkota Kayu Mahoni",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-465.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Tua Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Tua Mewah",
+      "sku": "SKF-7LLYT9",
+      "base_sku": "SKF-7LLYT9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Brown Polished",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati, menampilkan detail ukiran klasik yang elegan. Cocok memperkuat nuansa mewah ruang utama Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran relief yang detail dan bingkai atas bergaya mahkota.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan desain mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-466.webp"
       ]
     }
   ]

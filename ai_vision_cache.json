@@ -18566,5 +18566,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 54.0,
     "from_cache": false
+  },
+  "pintu-465.webp::29192::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Biru Tua Kayu Mahoni Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail, bingkai tebal, dan aksen ornamen emas pada bagian atas pintu.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas mewah",
+    "seo_title": "Pintu Klasik Biru Tua Ukir Mahkota Kayu Mahoni",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-465.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.2,
+    "from_cache": false
+  },
+  "pintu-466.webp::23834::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Tua Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Dark Brown Polished",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Jati, menampilkan detail ukiran klasik yang elegan. Cocok memperkuat nuansa mewah ruang utama Anda.",
+    "extra": "Memiliki panel pintu ganda dengan ukiran relief yang detail dan bingkai atas bergaya mahkota.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan desain mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-466.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.5,
+    "from_cache": false
   }
 }
