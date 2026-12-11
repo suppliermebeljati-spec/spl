@@ -17774,5 +17774,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.2,
     "from_cache": false
+  },
+  "pintu-429.webp::24250::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Solid",
+    "color": "Abu-abu Dove, Krem, dan Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco abu-abu elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Pintu memiliki panel ukiran berbingkai simetris dengan aksen warna krem dan putih, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing abu-abu dove dengan panel dekoratif mewah",
+    "seo_title": "Pintu Klasik Kayu Mahoni Abu-abu Dove Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-mahoni-abu-abu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-429.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.2,
+    "from_cache": false
+  },
+  "pintu-430.webp::29766::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Mewah Klasik Mahoni Finishing Gold Elegance Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Pink Champagne & Gold",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desain ukiran elegan ini memperkaya kemewahan interior rumah Anda.",
+    "extra": "Pintu ganda dengan lengkungan atas, detail ukiran floral timbul, dan aksen bingkai emas yang sangat detail. Cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu ganda kayu mahoni ukir mewah warna pink champagne dengan aksen gold leaf klasik",
+    "seo_title": "Pintu Mahoni Klasik Ukir Gold Mewah",
+    "seo_slug": "pintu-ukir-mahoni-klasik-gold-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-430.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 57.8,
+    "from_cache": false
   }
 }

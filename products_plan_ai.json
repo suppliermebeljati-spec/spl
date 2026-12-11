@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T09:35:34",
-  "count": 801,
+  "generated_at": "2026-12-11T09:40:04",
+  "count": 803,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -20025,6 +20025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-428.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "sku": "SKF-WFB7JB",
+      "base_sku": "SKF-WFB7JB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Cat Duco Solid",
+      "color": "Abu-abu Dove, Krem, dan Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco abu-abu elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu memiliki panel ukiran berbingkai simetris dengan aksen warna krem dan putih, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing abu-abu dove dengan panel dekoratif mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Abu-abu Dove Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-abu-abu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-429.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Mewah Klasik Mahoni Finishing Gold Elegance Jepara",
+      "base_title": "Pintu Ukir Mewah Klasik Mahoni Finishing Gold Elegance Jepara",
+      "sku": "SKF-5EQR7Z",
+      "base_sku": "SKF-5EQR7Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Pink Champagne & Gold",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desain ukiran elegan ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu ganda dengan lengkungan atas, detail ukiran floral timbul, dan aksen bingkai emas yang sangat detail. Cocok untuk ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu ganda kayu mahoni ukir mewah warna pink champagne dengan aksen gold leaf klasik",
+      "seo_title": "Pintu Mahoni Klasik Ukir Gold Mewah",
+      "seo_slug": "pintu-ukir-mahoni-klasik-gold-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-430.webp"
       ]
     }
   ]
