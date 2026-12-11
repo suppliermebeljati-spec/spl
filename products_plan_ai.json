@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:47:26",
-  "count": 881,
+  "generated_at": "2026-12-11T12:51:16",
+  "count": 883,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -22025,6 +22025,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-508.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Panel Tebal Finishing Hitam Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Panel Tebal Finishing Hitam Elegan",
+      "sku": "SKF-PL6VBU",
+      "base_sku": "SKF-PL6VBU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran timbul menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Memiliki panel ukiran dekoratif di bagian tengah, bingkai tebal, dan kesan megah cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik hitam dengan ukiran panel mewah untuk ruang tamu",
+      "seo_title": "Pintu Klasik Hitam Kayu Mahoni Ukir Panel Mewah",
+      "seo_slug": "pintu-klasik-mewah-ukir-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-509.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukiran Panel Hitam Elegan untuk Ruang Utama",
+      "base_title": "Gebyok Klasik Mewah Ukiran Panel Hitam Elegan untuk Ruang Utama",
+      "sku": "SKF-UXZM8Q",
+      "base_sku": "SKF-UXZM8Q",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah berbahan Kayu Mahoni dengan finishing duco hitam elegan. Desain panel ukiran megah ini memperkuat nuansa klasik pada interior Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran relief detail dan aksen ornamen emas pada bingkai atas.",
+      "seo_alt": "Gebyok klasik Kayu Mahoni finishing hitam dengan ukiran panel mewah aksen emas",
+      "seo_title": "Gebyok Klasik Hitam Kayu Mahoni Ukiran Mewah",
+      "seo_slug": "gebyok-klasik-hitam-kayu-mahoni-ukiran",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-510.webp"
       ]
     }
   ]
