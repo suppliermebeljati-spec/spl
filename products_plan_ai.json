@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:40:19",
-  "count": 727,
+  "generated_at": "2026-12-11T06:44:54",
+  "count": 729,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18175,6 +18175,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-354.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "sku": "SKF-A89NQW",
+      "base_sku": "SKF-A89NQW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail floral alami, menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+      "extra": "Ukiran relief penuh pada seluruh permukaan pintu, memberikan tekstur visual yang kaya, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Floral Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-355.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Mewah",
+      "sku": "SKF-Z9EDJH",
+      "base_sku": "SKF-Z9EDJH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ukir megah dari Kayu Jati dengan finishing cokelat tua, menampilkan detail relief motif daun yang sangat elegan untuk ruang utama.",
+      "extra": "Pintu panel dengan ukiran relief mendalam, menampilkan pola daun simetris di bagian tengah, sangat cocok untuk pintu masuk utama rumah mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan motif daun relief mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Dark Walnut",
+      "seo_slug": "pintu-ukir-jati-klasik-dark-walnut",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-356.webp"
       ]
     }
   ]
