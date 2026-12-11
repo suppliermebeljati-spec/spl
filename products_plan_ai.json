@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:48:44",
-  "count": 677,
+  "generated_at": "2026-12-11T04:52:56",
+  "count": 679,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16925,6 +16925,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-304.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "sku": "SKF-LY93BZ",
+      "base_sku": "SKF-LY93BZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jawa",
+      "ai_description": "Pintu kayu jati ukir megah dengan motif gebyok tradisional. Menghadirkan kemewahan otentik untuk ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran relief yang sangat detail, memberikan kesan kokoh dan berwibawa pada ruangan.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok cokelat tua untuk ruang tamu mewah",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Cokelat Tua",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-305.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Ukir Jati Klasik Motif Flora Mewah untuk Ruang Utama",
+      "base_title": "Gebyok Ukir Jati Klasik Motif Flora Mewah untuk Ruang Utama",
+      "sku": "SKF-3Y9W4C",
+      "base_sku": "SKF-3Y9W4C",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Gebyok kayu jati dengan ukiran flora mendetail, menampilkan kehangatan alami dan kemewahan ukiran tradisional Jepara.",
+      "extra": "Memiliki dua panel pintu dengan ukiran relief yang padat, sangat cocok sebagai aksen penyimpanan di ruang keluarga mewah.",
+      "seo_alt": "Gebyok ukir kayu jati klasik motif flora warna cokelat madu",
+      "seo_title": "Gebyok Ukir Jati Klasik Motif Flora",
+      "seo_slug": "gebyok-ukir-jati-klasik-flora",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-306.webp"
       ]
     }
   ]
