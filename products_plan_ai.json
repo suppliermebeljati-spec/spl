@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:43:58",
-  "count": 571,
+  "generated_at": "2026-12-11T00:48:17",
+  "count": 573,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14275,6 +14275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-198.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Floral Tebal Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Floral Tebal Elegan",
+      "sku": "SKF-TEAPS4",
+      "base_sku": "SKF-TEAPS4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir dengan desain floral klasik yang megah. menampilkan kesan kemewahan tradisional pada setiap ruangan utama Anda.",
+      "extra": "Terdiri dari dua daun pintu dengan panel ukiran relief yang sangat detail, cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dua daun dengan motif floral cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Floral Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-199.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Geometris Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Jati Klasik Motif Geometris Mewah untuk Ruang Utama",
+      "sku": "SKF-BSHS4H",
+      "base_sku": "SKF-BSHS4H",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris mendalam, memberikan kesan megah dan elegan pada setiap ruangan.",
+      "extra": "Desain panel berlapis dengan motif ukiran khas Jepara, sangat cocok untuk pintu utama rumah mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif geometris warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Geometris Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-geometris",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-200.webp"
       ]
     }
   ]
