@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T14:09:20",
-  "count": 915,
+  "generated_at": "2026-12-11T14:14:00",
+  "count": 917,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -22875,6 +22875,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-542.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Finishing Biru Tua Ukir Mahkota Elegan",
+      "base_title": "Pintu Klasik Mewah Finishing Biru Tua Ukir Mahkota Elegan",
+      "sku": "SKF-RMPUGY",
+      "base_sku": "SKF-RMPUGY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen bingkai emas mewah. Cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-543.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Ukir Mahoni Finishing Navy Mewah",
+      "base_title": "Lemari Pakaian Klasik Ukir Mahoni Finishing Navy Mewah",
+      "sku": "SKF-833DBH",
+      "base_sku": "SKF-833DBH",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen kuningan pada gagang pintu. Cocok untuk kamar tidur utama bergaya megah.",
+      "seo_alt": "Lemari pakaian kayu mahoni navy blue ukir emas gaya klasik Eropa",
+      "seo_title": "Lemari Mahoni Navy Klasik Ukir Emas Sultan Klasik",
+      "seo_slug": "lemari-pakaian-mahoni-navy-klasik-ukir",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-544.webp"
       ]
     }
   ]

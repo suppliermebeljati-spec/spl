@@ -20282,5 +20282,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.5,
     "from_cache": false
+  },
+  "pintu-543.webp::25214::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Biru Tua Ukir Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen bingkai emas mewah. Cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Mahkota",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-543.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.5,
+    "from_cache": false
+  },
+  "pintu-544.webp::26224::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Ukir Mahoni Finishing Navy Mewah",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Lemari pakaian mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen kuningan pada gagang pintu. Cocok untuk kamar tidur utama bergaya megah.",
+    "seo_alt": "Lemari pakaian kayu mahoni navy blue ukir emas gaya klasik Eropa",
+    "seo_title": "Lemari Mahoni Navy Klasik Ukir Emas Sultan Klasik",
+    "seo_slug": "lemari-pakaian-mahoni-navy-klasik-ukir",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "92500000",
+    "sku_prefix": "LKM",
+    "source_image": "pintu-544.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 75.3,
+    "from_cache": false
   }
 }
