@@ -12318,5 +12318,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 78.3,
     "from_cache": false
+  },
+  "pintu-181.webp::24820::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Flora Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran flora mendetail, menawarkan sentuhan kemewahan alami untuk ruang utama Anda.",
+    "extra": "Ukiran relief penuh pada panel tengah, memberikan tekstur visual yang kaya, cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir motif flora natural finishing cokelat muda",
+    "seo_title": "Pintu Jati Ukir Flora Klasik Natural",
+    "seo_slug": "pintu-jati-ukir-flora-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJF",
+    "source_image": "pintu-181.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.8,
+    "from_cache": false
+  },
+  "pintu-182.webp::46158::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jawa",
+    "description": "Pintu kayu jati ukir megah dengan desain klasik Jawa. menampilkan kesan kemewahan tradisional pada ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian atas dan motif panel kayu solid di bagian tengah, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat tua dengan motif gebyok mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Gebyok Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-182.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.1,
+    "from_cache": false
   }
 }
