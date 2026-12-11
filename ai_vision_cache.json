@@ -17686,5 +17686,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.9,
     "from_cache": false
+  },
+  "pintu-425.webp::20018::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Mint, Finishing Duco Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Mint & Putih",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda elegan dari Kayu Mahoni dengan finishing duco hijau mint. Desain ukiran halus menampilkan kesan kemewahan pada interior rumah Anda.",
+    "extra": "Pintu memiliki panel vertikal dengan detail ukiran relief di bagian tengah setiap daun pintu. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ganda kayu mahoni finishing duco hijau mint dengan ukiran klasik",
+    "seo_title": "Pintu Klasik Hijau Mint Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-hijau-mint-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-425.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.0,
+    "from_cache": false
+  },
+  "pintu-426.webp::26604::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Silver, Detail Panel Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Silver",
+    "color": "Silver keabu-abuan",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco silver elegan. Desain panel ukir menampilkan kesan kemegahan klasik pada hunian Anda.",
+    "extra": "Memiliki lengkungan atas (arch), panel tengah berukir detail, dan bingkai tebal khas furniture mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing silver dengan lengkungan atas",
+    "seo_title": "Pintu Klasik Silver Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-silver-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-426.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 67.4,
+    "from_cache": false
   }
 }

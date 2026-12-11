@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T09:25:41",
-  "count": 797,
+  "generated_at": "2026-12-11T09:30:33",
+  "count": 799,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -19925,6 +19925,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-424.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Mint, Finishing Duco Mewah Jepara",
+      "base_title": "Pintu Ukir Klasik Hijau Mint, Finishing Duco Mewah Jepara",
+      "sku": "SKF-9JVFAM",
+      "base_sku": "SKF-9JVFAM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Mint & Putih",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu ganda elegan dari Kayu Mahoni dengan finishing duco hijau mint. Desain ukiran halus menampilkan kesan kemewahan pada interior rumah Anda.",
+      "extra": "Pintu memiliki panel vertikal dengan detail ukiran relief di bagian tengah setiap daun pintu. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ganda kayu mahoni finishing duco hijau mint dengan ukiran klasik",
+      "seo_title": "Pintu Klasik Hijau Mint Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-hijau-mint-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-425.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Silver, Detail Panel Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Silver, Detail Panel Elegan",
+      "sku": "SKF-988VU7",
+      "base_sku": "SKF-988VU7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Silver",
+      "color": "Silver keabu-abuan",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco silver elegan. Desain panel ukir menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Memiliki lengkungan atas (arch), panel tengah berukir detail, dan bingkai tebal khas furniture mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing silver dengan lengkungan atas",
+      "seo_title": "Pintu Klasik Silver Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-silver-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-426.webp"
       ]
     }
   ]
