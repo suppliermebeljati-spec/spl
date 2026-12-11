@@ -14606,5 +14606,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.3,
     "from_cache": false
+  },
+  "pintu-285.webp::29876::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Flora Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kesan kemewahan tradisional pada setiap ruangan Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief yang kaya, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat tua untuk ruang tamu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Flora Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-285.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 69.8,
+    "from_cache": false
+  },
+  "pintu-286.webp::21314::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Motif Melati, Finishing Natural Rustic Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Abu-abu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu jati ukir dengan panel melingkar motif melati, menawarkan perpaduan elegan antara nuansa klasik dan sentuhan modern.",
+    "extra": "Memiliki panel vertikal di bagian bawah dan ukiran relief melati yang detail di bagian atas, sangat cocok untuk ruang utama.",
+    "seo_alt": "Pintu kayu jati ukir motif melati finishing natural rustic untuk rumah mewah",
+    "seo_title": "Pintu Jati Ukir Melati Natural Rustic Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-melati-natural-rustic",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-286.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.1,
+    "from_cache": false
   }
 }

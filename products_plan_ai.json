@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:01:24",
-  "count": 657,
+  "generated_at": "2026-12-11T04:05:13",
+  "count": 659,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16425,6 +16425,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-284.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Flora Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Motif Flora Mewah untuk Ruang Utama",
+      "sku": "SKF-Z7HYW3",
+      "base_sku": "SKF-Z7HYW3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kesan kemewahan tradisional pada setiap ruangan Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief yang kaya, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora warna cokelat tua untuk ruang tamu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-285.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Melati, Finishing Natural Rustic Mewah",
+      "base_title": "Pintu Ukir Jati Klasik Motif Melati, Finishing Natural Rustic Mewah",
+      "sku": "SKF-QZPXU3",
+      "base_sku": "SKF-QZPXU3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Abu-abu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu jati ukir dengan panel melingkar motif melati, menawarkan perpaduan elegan antara nuansa klasik dan sentuhan modern.",
+      "extra": "Memiliki panel vertikal di bagian bawah dan ukiran relief melati yang detail di bagian atas, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir motif melati finishing natural rustic untuk rumah mewah",
+      "seo_title": "Pintu Jati Ukir Melati Natural Rustic Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-melati-natural-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-286.webp"
       ]
     }
   ]
