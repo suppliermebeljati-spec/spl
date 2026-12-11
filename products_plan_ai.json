@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:27:23",
-  "count": 721,
+  "generated_at": "2026-12-11T06:31:27",
+  "count": 723,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18025,6 +18025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-348.webp"
+      ]
+    },
+    {
+      "title": "Pintu Jati Ukir Klasik Jepara Motif Panel Kayu Madu Mewah",
+      "base_title": "Pintu Jati Ukir Klasik Jepara Motif Panel Kayu Madu Mewah",
+      "sku": "SKF-86DZX5",
+      "base_sku": "SKF-86DZX5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan kehangatan alami dan detail ukiran Jepara yang elegan.",
+      "extra": "Desain panel vertikal dengan bagian atas berukir detail flora, sangat cocok untuk ruang utama atau ruang tamu bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara warna cokelat madu dengan panel vertikal",
+      "seo_title": "Pintu Jati Ukir Klasik Panel Kayu Madu Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-kayu-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-349.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Madu Elegan",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Rustic Madu Elegan",
+      "sku": "SKF-AK9M3F",
+      "base_sku": "SKF-AK9M3F",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Natural",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati ukir mewah dengan finishing rustic madu, menampilkan kesan elegan pada ruang tamu atau kamar tidur Anda.",
+      "extra": "Memiliki panel ukiran detail pada bagian atas dan desain pintu utama yang kokoh, cocok untuk interior bernuansa hangat.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing rustic madu untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Rustic Madu Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-rustic-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-350.webp"
       ]
     }
   ]
