@@ -17994,5 +17994,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.0,
     "from_cache": false
+  },
+  "pintu-439.webp::26286::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Merah Maroon Mewah, Detail Panel Berlapis Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Merah Maroon",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco merah maroon elegan. Desain panel ukir menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Memiliki dua panel utama dengan ukiran dekoratif mewah dan bingkai solid yang kokoh. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu mahoni ukir merah maroon klasik dengan panel dekoratif mewah",
+    "seo_title": "Pintu Klasik Merah Maroon Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-merah-maroon-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-439.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 120.4,
+    "from_cache": false
+  },
+  "pintu-440.webp::16216::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Duco Abu Muda Ukiran Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu Muda, Putih, Perak",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco abu muda menampilkan kesan kemewahan elegan pada setiap ruangan Anda. Desain ukiran vertikalnya sangat berkelas.",
+    "extra": "Pintu tinggi dengan panel vertikal bergaris, dilengkapi bingkai ukiran halus dan hardware berwarna perak.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco abu muda dengan ukiran vertikal mewah",
+    "seo_title": "Pintu Klasik Duco Abu Muda Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-duco-abu-muda-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-440.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.1,
+    "from_cache": false
   }
 }
