@@ -25122,5 +25122,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1b.webp::95906::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Putih, Sentuhan Elegan Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen ukiran natural",
+    "style": "Klasik Eropa",
+    "description": "Pintu elegan berbahan Kayu Mahoni dengan finishing duco putih, menampilkan ukiran mewah yang menawan untuk ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan ukiran floral timbul di bagian tengah, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu mahoni putih ukir klasik dengan panel vertikal dan ornamen floral mewah",
+    "seo_title": "Pintu Klasik Putih Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-putih-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1b.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1c.webp::93612::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Putih, Detail Relief Elegan Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco putih bersih. Desain ukiran relief elegan menampilkan kesan kemegahan klasik pada hunian Anda.",
+    "extra": "Dilengkapi panel vertikal ramping dan ukiran relief floral di bagian tengah atas, sangat cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni putih ukir klasik dengan relief emas untuk interior mewah",
+    "seo_title": "Pintu Klasik Putih Kayu Mahoni Ukir Elegan",
+    "seo_slug": "pintu-ukir-klasik-putih-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1c.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.4,
+    "from_cache": false
   }
 }
