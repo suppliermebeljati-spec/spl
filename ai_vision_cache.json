@@ -13418,5 +13418,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.1,
     "from_cache": false
+  },
+  "pintu-231.webp::21110::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Tebal Motif Relief Mewah Nusantara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran relief mendalam, menampilkan kesan kemewahan tradisional pada setiap ruangan.",
+    "extra": "Desain lengkung atas dengan panel tengah solid, menampilkan detail ukiran khas Jepara yang kaya tekstur.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua motif relief",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Relief Mewah",
+    "seo_slug": "pintu-jati-ukir-klasik-relief",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-231.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 105.1,
+    "from_cache": false
+  },
+  "pintu-232.webp::28806::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Relief Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran relief mendalam, menampilkan kemewahan ukiran tradisional Jepara yang kokoh dan elegan.",
+    "extra": "Memiliki dua panel pintu dengan ukiran motif flora dan fauna yang sangat detail, cocok untuk ruang utama bernuansa megah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif relief cokelat tua untuk ruang tamu mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Relief",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-relief",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-232.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.6,
+    "from_cache": false
   }
 }
