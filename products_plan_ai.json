@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T13:01:13",
-  "count": 887,
+  "generated_at": "2026-12-11T13:06:34",
+  "count": 889,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -22175,6 +22175,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-514.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+      "sku": "SKF-3YAY3S",
+      "base_sku": "SKF-3YAY3S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy pekat, menampilkan sentuhan ukiran emas elegan untuk ruang utama.",
+      "extra": "Desain panel berlapis dengan aksen ukiran ornamen di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing navy blue dengan ukiran emas mewah",
+      "seo_title": "Pintu Mahoni Navy Klasik Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-navy-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-515.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Gelap Gaya Eropa",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Gelap Gaya Eropa",
+      "sku": "SKF-URYZFU",
+      "base_sku": "SKF-URYZFU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu gelap, aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco gelap. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran timbul dan aksen bingkai mewah berwarna emas, sangat cocok untuk ruang tamu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco abu-abu gelap dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Duco Gelap Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-516.webp"
       ]
     }
   ]
