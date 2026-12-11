@@ -22614,5 +22614,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 86.4,
     "from_cache": false
+  },
+  "pintu-649.webp::23966::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Finishing Biru Tua Ukiran Elegan Sultan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+    "extra": "Desain panel ganda dengan bingkai tebal dan aksen ukiran ornamen emas di bagian tengah atas. Cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni klasik warna biru tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukiran Emas",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukiran-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-649.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.7,
+    "from_cache": false
+  },
+  "pintu-650.webp::25610::gemma4:e4b::v3.3": {
+    "title": "Gebyok Klasik Mewah Ukir Mahoni Finishing Navy Elegan",
+    "category": "Gebyok",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang tamu Anda.",
+    "extra": "Dilengkapi panel ukiran detail berwarna emas, cocok sebagai focal point di ruang keluarga mewah.",
+    "seo_alt": "Gebyok Kayu Mahoni finishing navy blue dengan ukiran emas klasik",
+    "seo_title": "Gebyok Klasik Mahoni Navy Ukir Emas Sultan Klasik",
+    "seo_slug": "gebyok-klasik-mahoni-navy-ukir-emas",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "125000000",
+    "sku_prefix": "GKB",
+    "source_image": "pintu-650.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.4,
+    "from_cache": false
   }
 }
