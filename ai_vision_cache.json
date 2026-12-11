@@ -21998,5 +21998,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 59.9,
     "from_cache": false
+  },
+  "pintu-621.webp::29346::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hitam Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam pekat dengan aksen emas",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco hitam elegan. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran detail dan aksen kuningan di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik hitam duco dengan aksen kuningan mewah",
+    "seo_title": "Pintu Mahoni Klasik Hitam Duco Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hitam-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-621.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 125.9,
+    "from_cache": false
+  },
+  "pintu-622.webp::25688::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid & Gold Leaf",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan sentuhan ukiran mahkota dan aksen emas. Desainnya memancarkan kemewahan elegan untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel dekoratif berlapis cat duco biru tua dengan ornamen ukir emas yang detail. Cocok untuk ruang tamu atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Biru Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-klasik-mahoni-biru-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-622.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 100.5,
+    "from_cache": false
   }
 }
