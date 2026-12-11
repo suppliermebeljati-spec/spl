@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:12:05",
-  "count": 867,
+  "generated_at": "2026-12-11T12:16:17",
+  "count": 869,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -21675,6 +21675,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-494.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Navy Blue Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Navy Blue Elegan",
+      "sku": "SKF-VBSZG7",
+      "base_sku": "SKF-VBSZG7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue yang elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi bingkai ukiran mewah berwarna emas, desain panel vertikal memberikan kesan megah, cocok untuk pintu utama ruang tamu.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik navy blue dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Navy Blue Kayu Mahoni Ukir Emas",
+      "seo_slug": "pintu-klasik-navy-blue-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-495.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Biru Tua Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Biru Tua Emas",
+      "sku": "SKF-LT2G7G",
+      "base_sku": "SKF-LT2G7G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua elegan. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran detail di bagian tengah dan aksen bingkai emas yang menonjol. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna biru tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Emas",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-496.webp"
       ]
     }
   ]
