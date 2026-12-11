@@ -12494,5 +12494,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 82.0,
     "from_cache": false
+  },
+  "pintu-189.webp::39868::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief yang sangat detail, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik Jepara motif flora cokelat tua",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Flora Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-flora",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-189.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.3,
+    "from_cache": false
+  },
+  "pintu-190.webp::24876::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Merah Gelap Model Melengkung Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Merah Tua",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain lengkung elegan dan ukiran detail. menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+    "extra": "Memiliki panel tengah polos dan bingkai ukir melingkar di bagian atas, cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna cokelat merah tua dengan lengkungan atas",
+    "seo_title": "Pintu Jati Ukir Klasik Merah Gelap Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-merah-gelap",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-190.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.2,
+    "from_cache": false
   }
 }

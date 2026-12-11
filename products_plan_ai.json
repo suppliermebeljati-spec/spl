@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:21:31",
-  "count": 561,
+  "generated_at": "2026-12-11T00:25:06",
+  "count": 563,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14025,6 +14025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-188.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Mewah",
+      "sku": "SKF-M9TK5V",
+      "base_sku": "SKF-M9TK5V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran flora mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief yang sangat detail, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara motif flora cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Flora Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-flora",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-189.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Merah Gelap Model Melengkung Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Merah Gelap Model Melengkung Mewah",
+      "sku": "SKF-92SJG2",
+      "base_sku": "SKF-92SJG2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Merah Tua",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain lengkung elegan dan ukiran detail. menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+      "extra": "Memiliki panel tengah polos dan bingkai ukir melingkar di bagian atas, cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat merah tua dengan lengkungan atas",
+      "seo_title": "Pintu Jati Ukir Klasik Merah Gelap Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-merah-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-190.webp"
       ]
     }
   ]
