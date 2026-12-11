@@ -15266,5 +15266,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.6,
     "from_cache": false
+  },
+  "pintu-315.webp::16306::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Minimalis Modern Motif Serat Alami Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Muda Natural",
+    "style": "Minimalis Kontemporer",
+    "description": "Pintu kayu jati dengan desain modern serat alami yang menawan. menampilkan kesan hangat dan elegan pada setiap ruangan hunian Anda.",
+    "extra": "Memiliki panel vertikal dengan aksen ukiran motif ombak halus di bagian tengah, sangat cocok untuk ruang keluarga atau kamar utama.",
+    "seo_alt": "Pintu kayu jati minimalis modern dengan motif ukiran ombak serat alami warna cokelat muda",
+    "seo_title": "Pintu Kayu Jati Minimalis Motif Ombak Natural",
+    "seo_slug": "pintu-kayu-jati-minimalis-motif-ombak",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-315.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.7,
+    "from_cache": false
+  },
+  "pintu-316.webp::20214::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Muda Natural",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati ukir dengan desain panel elegan, menawarkan sentuhan kemewahan alami untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran relief yang detail pada kedua sisi pintu, memberikan kesan megah dan kokoh.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural, model panel mewah untuk ruang tamu",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Natural Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-316.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.6,
+    "from_cache": false
   }
 }
