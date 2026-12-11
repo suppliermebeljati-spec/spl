@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:35:02",
-  "count": 725,
+  "generated_at": "2026-12-11T06:40:19",
+  "count": 727,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -18125,6 +18125,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-352.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Rustic Klasik Motif Panel Vertikal Tebal",
+      "base_title": "Pintu Kayu Jati Rustic Klasik Motif Panel Vertikal Tebal",
+      "sku": "SKF-EUBMDQ",
+      "base_sku": "SKF-EUBMDQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Rustic Klasik",
+      "ai_description": "Pintu jati solid dengan finishing natural rustic, menampilkan panel vertikal elegan. Cocok memperkuat karakter ruang tamu atau kantor Anda.",
+      "extra": "Desain panel vertikal dengan tekstur serat kayu jati yang menonjol, memberikan kesan kokoh dan berkarakter.",
+      "seo_alt": "Pintu kayu jati rustic klasik dengan panel vertikal cokelat tua",
+      "seo_title": "Pintu Kayu Jati Rustic Panel Vertikal",
+      "seo_slug": "pintu-kayu-jati-rustic-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-353.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Kepala Singa Mewah Jepara",
+      "base_title": "Pintu Ukir Klasik Jati Motif Kepala Singa Mewah Jepara",
+      "sku": "SKF-A7KSWY",
+      "base_sku": "SKF-A7KSWY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Rustic Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Megah",
+      "ai_description": "Pintu kayu jati ukir megah menampilkan relief kepala singa yang dramatis. Desain ini menampilkan kesan kemewahan klasik pada ruang utama Anda.",
+      "extra": "Ukiran relief kepala singa yang sangat detail, bingkai pintu tebal, cocok untuk ruang tamu utama atau lobi mewah.",
+      "seo_alt": "Pintu kayu jati ukir kepala singa motif klasik warna cokelat tua",
+      "seo_title": "Pintu Jati Ukir Kepala Singa Klasik Mewah",
+      "seo_slug": "pintu-ukir-jati-kepala-singa-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-354.webp"
       ]
     }
   ]
