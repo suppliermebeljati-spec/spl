@@ -24682,5 +24682,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.1,
     "from_cache": false
+  },
+  "pintu-743.webp::25396::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Mewah Finishing Navy Blue Ukiran Elegan",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue",
+    "style": "Klasik Eropa",
+    "description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco navy blue. Desain ukiran klasik menampilkan kesan elegan pada ruang tidur Anda.",
+    "extra": "Memiliki pintu panel dengan detail ukiran mewah dan gagang kuningan antik, sangat cocok untuk kamar tidur utama bergaya megah.",
+    "seo_alt": "Lemari pakaian kayu mahoni navy blue dengan ukiran klasik dan gagang kuningan",
+    "seo_title": "Lemari Pakaian Klasik Navy Blue Kayu Mahoni Sultan Klasik",
+    "seo_slug": "lemari-pakaian-klasik-navy-blue-kayu-mahoni",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-743.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.7,
+    "from_cache": false
+  },
+  "pintu-744.webp::20092::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Navy Blue Kayu Mahoni Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue, Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue, memancarkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran emas di bagian tengah dan bingkai solid, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni navy blue dengan ukiran emas gaya klasik mewah",
+    "seo_title": "Pintu Klasik Navy Blue Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-blue-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-744.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 50.8,
+    "from_cache": false
   }
 }
