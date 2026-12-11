@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:54:35",
-  "count": 1075,
+  "generated_at": "2026-12-11T20:59:53",
+  "count": 1077,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -26875,6 +26875,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-702.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Panel Tebal Finishing Navy Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Panel Tebal Finishing Navy Elegan",
+      "sku": "SKF-SADBFE",
+      "base_sku": "SKF-SADBFE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco navy pekat. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi panel berukir detail dan aksen kuningan emas pada bagian tengah pintu, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran panel mewah dan aksen emas",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Panel Mewah",
+      "seo_slug": "pintu-klasik-navy-mahoni-ukir-panel",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-703.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+      "sku": "SKF-RK2HF6",
+      "base_sku": "SKF-RK2HF6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Pintu panel ganda dengan aksen ukiran relief emas di bagian tengah, sangat cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-klasik-navy-mahoni-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-704.webp"
       ]
     }
   ]

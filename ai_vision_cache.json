@@ -23802,5 +23802,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.8,
     "from_cache": false
+  },
+  "pintu-703.webp::28522::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Panel Tebal Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco navy pekat. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel berukir detail dan aksen kuningan emas pada bagian tengah pintu, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran panel mewah dan aksen emas",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Panel Mewah",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-703.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 121.9,
+    "from_cache": false
+  },
+  "pintu-704.webp::26716::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Pintu panel ganda dengan aksen ukiran relief emas di bagian tengah, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-704.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.4,
+    "from_cache": false
   }
 }
