@@ -20150,5 +20150,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.0,
     "from_cache": false
+  },
+  "pintu-537.webp::24482::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel berbingkai dan ornamen ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Biru Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-biru-mahoni-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-537.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.8,
+    "from_cache": false
+  },
+  "pintu-538.webp::24454::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain ukiran elegan menampilkan kesan kemegahan pada interior Anda.",
+    "extra": "Dilengkapi panel ukiran detail dan aksen kuningan emas pada bingkai pintu.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing biru tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Emas",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-538.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.6,
+    "from_cache": false
   }
 }
