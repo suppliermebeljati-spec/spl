@@ -16630,5 +16630,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.1,
     "from_cache": false
+  },
+  "pintu-377.webp::14764::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Minimalis Modern Motif Alur Kayu Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Muda Natural",
+    "style": "Minimalis Modern",
+    "description": "Pintu kayu jati dengan desain alur vertikal yang menawan, menampilkan kesan modern alami pada setiap ruangan Anda.",
+    "extra": "Desain panel kayu dengan ukiran alur organik yang memberikan tekstur visual kuat, cocok untuk ruang tamu atau kamar tidur kontemporer.",
+    "seo_alt": "Pintu kayu jati minimalis modern dengan motif alur vertikal warna cokelat natural",
+    "seo_title": "Pintu Jati Minimalis Motif Alur Natural Sultan Klasik",
+    "seo_slug": "pintu-jati-minimalis-motif-alur-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJN",
+    "source_image": "pintu-377.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 72.1,
+    "from_cache": false
+  },
+  "pintu-378.webp::31036::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Kayu Jati Klasik Motif Flora Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran flora mendetail, menampilkan kesan kemewahan alami pada ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief penuh, sangat cocok untuk ruang tamu atau ruang keluarga bernuansa tradisional.",
+    "seo_alt": "Pintu kayu jati ukir motif flora natural finishing cokelat madu gaya klasik",
+    "seo_title": "Pintu Kayu Jati Ukir Flora Klasik Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-flora-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-378.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.5,
+    "from_cache": false
   }
 }
