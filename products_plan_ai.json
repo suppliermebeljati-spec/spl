@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:38:13",
-  "count": 951,
+  "generated_at": "2026-12-11T15:42:17",
+  "count": 953,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -23775,6 +23775,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-578.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Biru Tua Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Biru Tua Kayu Mahoni Jepara",
+      "sku": "SKF-LDPPUN",
+      "base_sku": "SKF-LDPPUN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan ukiran megah dan finishing duco biru tua. Desain mewah ini memperkuat karakter elegan ruang utama Anda.",
+      "extra": "Dilengkapi ornamen ukiran detail berwarna emas dan bingkai tebal, sangat cocok untuk pintu utama rumah bergaya megah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing biru tua dengan aksen emas",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-biru-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-579.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Gelap Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Gelap Elegan Jepara",
+      "sku": "SKF-497ULG",
+      "base_sku": "SKF-497ULG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Gelap & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan ukiran mewah dan finishing duco gelap, memberikan kesan megah dan elegan pada ruang utama Anda.",
+      "extra": "Desain panel berlapis dengan aksen ukiran timbul dan ornamen kuningan pada bagian tengah pintu.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco abu gelap dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Duco Gelap Ukiran Mewah",
+      "seo_slug": "pintu-klasik-mahoni-duco-gelap-ukiran",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-580.webp"
       ]
     }
   ]
