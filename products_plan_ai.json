@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:32:46",
-  "count": 645,
+  "generated_at": "2026-12-11T03:38:08",
+  "count": 647,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -16125,6 +16125,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-272.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Klasik Motif Daun Emas Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Klasik Motif Daun Emas Mewah",
+      "sku": "SKF-PFQDCN",
+      "base_sku": "SKF-PFQDCN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail. Menghadirkan sentuhan kemewahan tradisional untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel kaca di bagian tengah atas dan desain panel vertikal yang kokoh. Cocok untuk ruang tamu utama atau ruang keluarga bernuansa klasik.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat madu dengan panel kaca",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Daun",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-motif-daun",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-273.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Ukir Klasik Jepara Kayu Jati Motif Relief Megah",
+      "base_title": "Gebyok Ukir Klasik Jepara Kayu Jati Motif Relief Megah",
+      "sku": "SKF-GVY7PA",
+      "base_sku": "SKF-GVY7PA",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Jati",
+      "finishing": "Natural Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan detail relief klasik yang kaya. Cocok memperkuat nuansa elegan ruang tamu Anda.",
+      "extra": "Memiliki panel ukiran utama dengan motif flora dan fauna yang sangat detail, memberikan kesan mewah dan berwibawa pada ruangan.",
+      "seo_alt": "Gebyok ukir Kayu Jati klasik dengan finishing cokelat tua motif relief megah",
+      "seo_title": "Gebyok Ukir Kayu Jati Klasik Sultan Jepara",
+      "seo_slug": "gebyok-ukir-kayu-jati-klasik-jepara",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-274.webp"
       ]
     }
   ]

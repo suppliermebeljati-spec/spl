@@ -14342,5 +14342,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.3,
     "from_cache": false
+  },
+  "pintu-273.webp::26248::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Ukir Klasik Motif Daun Emas Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail. Menghadirkan sentuhan kemewahan tradisional untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel kaca di bagian tengah atas dan desain panel vertikal yang kokoh. Cocok untuk ruang tamu utama atau ruang keluarga bernuansa klasik.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif daun cokelat madu dengan panel kaca",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Motif Daun",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-273.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 114.9,
+    "from_cache": false
+  },
+  "pintu-274.webp::25822::gemma4:e4b::v3.3": {
+    "title": "Gebyok Ukir Klasik Jepara Kayu Jati Motif Relief Megah",
+    "category": "Gebyok",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Gebyok ukir megah dari Kayu Jati pilihan, menampilkan detail relief klasik yang kaya. Cocok memperkuat nuansa elegan ruang tamu Anda.",
+    "extra": "Memiliki panel ukiran utama dengan motif flora dan fauna yang sangat detail, memberikan kesan mewah dan berwibawa pada ruangan.",
+    "seo_alt": "Gebyok ukir Kayu Jati klasik dengan finishing cokelat tua motif relief megah",
+    "seo_title": "Gebyok Ukir Kayu Jati Klasik Sultan Jepara",
+    "seo_slug": "gebyok-ukir-kayu-jati-klasik-jepara",
+    "labels": [
+      "Gebyok"
+    ],
+    "price": "77500000",
+    "sku_prefix": "GJB",
+    "source_image": "pintu-274.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.1,
+    "from_cache": false
   }
 }
