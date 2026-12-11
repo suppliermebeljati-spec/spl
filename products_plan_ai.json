@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:04:04",
-  "count": 961,
+  "generated_at": "2026-12-11T16:08:46",
+  "count": 963,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -24025,6 +24025,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-588.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua",
+      "base_title": "Lemari Pakaian Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua",
+      "sku": "SKF-RK3GPL",
+      "base_sku": "SKF-RK3GPL",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco biru tua elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruangan Anda.",
+      "extra": "Dilengkapi aksen ukiran timbul berwarna emas dan gagang kuningan mewah, sangat cocok untuk kamar tidur utama bergaya royal.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing duco biru tua dengan ukiran emas mewah",
+      "seo_title": "Lemari Mahoni Biru Tua Klasik Ukir Mewah",
+      "seo_slug": "lemari-pakaian-klasik-mahoni-biru-tua",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-589.webp"
+      ]
+    },
+    {
+      "title": "Gebyok Klasik Mewah Ukir Mahkota, Pintu Kayu Mahoni Elegan",
+      "base_title": "Gebyok Klasik Mewah Ukir Mahkota, Pintu Kayu Mahoni Elegan",
+      "sku": "SKF-DWK8A4",
+      "base_sku": "SKF-DWK8A4",
+      "count": 1,
+      "category": "Gebyok",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Gebyok mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan klasik.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran detail di bagian tengah atas, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Gebyok kayu mahoni biru tua dengan ukiran mahkota emas gaya klasik",
+      "seo_title": "Gebyok Klasik Mahoni Biru Tua Ukir Mahkota Mewah",
+      "seo_slug": "gebyok-klasik-mahoni-biru-mahkota",
+      "labels": [
+        "Gebyok"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-590.webp"
       ]
     }
   ]
