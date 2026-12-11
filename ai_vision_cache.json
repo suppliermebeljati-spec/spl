@@ -12582,5 +12582,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.9,
     "from_cache": false
+  },
+  "pintu-193.webp::30196::gemma4:e4b::v3.3": {
+    "title": "Pintu Kayu Jati Solid Minimalis Rustic Ukir Natural Klasik",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Rustic Klasik",
+    "description": "Pintu kayu jati solid dengan serat alami yang menonjol, menawarkan sentuhan hangat dan elegan untuk interior rumah Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran daun di bagian atas, sangat cocok untuk ruang tamu bergaya natural.",
+    "seo_alt": "Pintu kayu jati solid minimalis dengan serat kayu cokelat madu dan ukiran daun natural",
+    "seo_title": "Pintu Kayu Jati Rustic Minimalis Serat Alami",
+    "seo_slug": "pintu-kayu-jati-rustic-minimalis-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "37500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-193.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 108.5,
+    "from_cache": false
+  },
+  "pintu-194.webp::27296::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Klasik Ukir Tebal Motif Daun Emas Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif daun yang kaya detail. Memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+    "extra": "Desain pintu ganda dengan panel ukiran relief yang mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda warna cokelat tua dengan detail motif daun",
+    "seo_title": "Pintu Jati Klasik Ukir Motif Daun",
+    "seo_slug": "pintu-jati-klasik-ukir-motif-daun",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-194.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.8,
+    "from_cache": false
   }
 }
