@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:25:06",
-  "count": 563,
+  "generated_at": "2026-12-11T00:29:40",
+  "count": 565,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -14075,6 +14075,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-190.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Bunga Gebyok Mewah",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Bunga Gebyok Mewah",
+      "sku": "SKF-UQ4G8R",
+      "base_sku": "SKF-UQ4G8R",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran motif bunga yang kaya detail, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Ukiran relief penuh menutupi seluruh permukaan panel, memberikan kesan megah dan kokoh. Cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir motif bunga klasik warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Bunga",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-motif-bunga",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-191.webp"
+      ]
+    },
+    {
+      "title": "Pintu Kayu Jati Ukir Geometri Klasik, Finishing Natural Mewah",
+      "base_title": "Pintu Kayu Jati Ukir Geometri Klasik, Finishing Natural Mewah",
+      "sku": "SKF-ENYC6L",
+      "base_sku": "SKF-ENYC6L",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan panel ukiran geometri yang elegan. Desainnya memadukan kekokohan kayu jati dengan sentuhan ornamen klasik.",
+      "extra": "Terdiri dari dua daun pintu dengan pola ukiran berlian yang simetris, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir geometri natural, desain klasik modern, pintu ganda",
+      "seo_title": "Pintu Kayu Jati Ukir Geometri Natural Sultan Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-geometri-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-192.webp"
       ]
     }
   ]
