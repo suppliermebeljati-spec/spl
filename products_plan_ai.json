@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:05:39",
-  "count": 685,
+  "generated_at": "2026-12-11T05:09:50",
+  "count": 687,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -17125,6 +17125,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-312.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Floral Mewah untuk Rumah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Floral Mewah untuk Rumah Elegan",
+      "sku": "SKF-S5M6JY",
+      "base_sku": "SKF-S5M6JY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+      "extra": "Dilengkapi panel horizontal di bagian atas dan detail ukiran relief yang kaya di bagian tengah pintu.",
+      "seo_alt": "Pintu kayu jati ukir motif floral klasik warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Floral",
+      "seo_slug": "pintu-jati-ukir-klasik-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-313.webp"
+      ]
+    },
+    {
+      "title": "Lemari Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "base_title": "Lemari Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "sku": "SKF-9ATSYV",
+      "base_sku": "SKF-9ATSYV",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Lemari kayu jati ukir mewah ini menampilkan detail floral yang kaya, sempurna mempercantik ruang keluarga bernuansa tradisional.",
+      "extra": "Lemari dengan dua pintu utama, menampilkan ukiran relief motif floral yang sangat detail pada seluruh permukaan panel.",
+      "seo_alt": "Lemari kayu jati ukir klasik dengan finishing cokelat madu motif floral",
+      "seo_title": "Lemari Ukir Kayu Jati Klasik Motif Floral",
+      "seo_slug": "lemari-ukir-kayu-jati-klasik-floral",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-314.webp"
       ]
     }
   ]

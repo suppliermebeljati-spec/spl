@@ -15222,5 +15222,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 54.9,
     "from_cache": false
+  },
+  "pintu-313.webp::20928::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Floral Mewah untuk Rumah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran floral mendalam, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+    "extra": "Dilengkapi panel horizontal di bagian atas dan detail ukiran relief yang kaya di bagian tengah pintu.",
+    "seo_alt": "Pintu kayu jati ukir motif floral klasik warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral",
+    "seo_slug": "pintu-jati-ukir-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-313.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.0,
+    "from_cache": false
+  },
+  "pintu-314.webp::27172::gemma4:e4b::v3.3": {
+    "title": "Lemari Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+    "category": "Lemari",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Lemari kayu jati ukir mewah ini menampilkan detail floral yang kaya, sempurna mempercantik ruang keluarga bernuansa tradisional.",
+    "extra": "Lemari dengan dua pintu utama, menampilkan ukiran relief motif floral yang sangat detail pada seluruh permukaan panel.",
+    "seo_alt": "Lemari kayu jati ukir klasik dengan finishing cokelat madu motif floral",
+    "seo_title": "Lemari Ukir Kayu Jati Klasik Motif Floral",
+    "seo_slug": "lemari-ukir-kayu-jati-klasik-floral",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KJD",
+    "source_image": "pintu-314.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.6,
+    "from_cache": false
   }
 }
