@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T02:04:56",
-  "count": 607,
+  "generated_at": "2026-12-11T02:09:26",
+  "count": 609,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -15175,6 +15175,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-234.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah, Motif Gebyok Natural Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah, Motif Gebyok Natural Elegan",
+      "sku": "SKF-JE5JTN",
+      "base_sku": "SKF-JE5JTN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran gebyok mewah, menampilkan kesan kemegahan alami pada ruang utama Anda.",
+      "extra": "Desain panel kaca terbagi rapi, ukiran relief pada bagian bawah pintu, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir gebyok natural dengan panel kaca, gaya klasik mewah",
+      "seo_title": "Pintu Jati Ukir Gebyok Klasik Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-gebyok-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-235.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Kayu Jati Klasik Motif Geometris Mewah Jepara",
+      "base_title": "Pintu Ukir Kayu Jati Klasik Motif Geometris Mewah Jepara",
+      "sku": "SKF-LDKS55",
+      "base_sku": "SKF-LDKS55",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris elegan, menawarkan sentuhan kemewahan alami untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan motif ukiran berulang yang memberikan kesan kokoh dan berkelas. Cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir geometris warna cokelat madu gaya klasik",
+      "seo_title": "Pintu Kayu Jati Ukir Geometris Klasik",
+      "seo_slug": "pintu-kayu-jati-ukir-geometris-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-236.webp"
       ]
     }
   ]
