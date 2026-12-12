@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:10:07",
-  "count": 1633,
+  "generated_at": "2026-12-12T20:15:16",
+  "count": 1635,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -40825,6 +40825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-489.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Mewah dengan Aksen Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Mewah dengan Aksen Emas Elegan",
+      "sku": "SKF-D4WDK3",
+      "base_sku": "SKF-D4WDK3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu utama mewah berbahan Kayu Mahoni dengan finishing duco merah maroon elegan. Desain ukiran klasik berpadu aksen emas memberikan kemegahan pada hunian Anda.",
+      "extra": "Memiliki panel kaca vertikal di sisi samping dan bagian atas, serta ornamen ukiran mewah pada panel pintu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik warna merah maroon dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Merah Maroon Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-merah-maroon-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-490.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Mewah, Sentuhan Elegansi Eropa",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Mewah, Sentuhan Elegansi Eropa",
+      "sku": "SKF-9K5YLC",
+      "base_sku": "SKF-9K5YLC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco merah maroon elegan, menampilkan kemewahan ukiran klasik yang sempurna untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel ukir simetris dan aksen hardware kuningan mewah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna merah maroon dengan finishing duco mewah",
+      "seo_title": "Pintu Klasik Merah Maroon Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-merah-maroon-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-491.webp"
       ]
     }
   ]
