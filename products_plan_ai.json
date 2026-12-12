@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:13:59",
-  "count": 1379,
+  "generated_at": "2026-12-12T09:18:35",
+  "count": 1381,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -34475,6 +34475,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-235.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Maroon, Detail Berlapis Geometris Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Maroon, Detail Berlapis Geometris Elegan",
+      "sku": "SKF-FLFLY7",
+      "base_sku": "SKF-FLFLY7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Maroon Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco maroon elegan. Desain geometris ukiran menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua panel vertikal dengan pola berlian (diamond) yang terukir mendalam, memberikan kesan kokoh dan megah. Cocok untuk ruang tamu utama atau foyer.",
+      "seo_alt": "Pintu ganda ukir klasik kayu mahoni finishing maroon dengan pola berlian geometris mewah",
+      "seo_title": "Pintu Klasik Maroon Kayu Mahoni Ukir Geometris Mewah",
+      "seo_slug": "pintu-ukir-klasik-maroon-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-236.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Motif Berlian Mewah Jepara",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Motif Berlian Mewah Jepara",
+      "sku": "SKF-MA5ABM",
+      "base_sku": "SKF-MA5ABM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Solid",
+      "color": "Merah Maroon",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir mewah dengan finishing cat merah maroon elegan. Desain berlian geometris menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran berlian simetris, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna merah maroon dengan motif berlian geometris",
+      "seo_title": "Pintu Jati Ukir Klasik Merah Maroon Motif Berlian",
+      "seo_slug": "pintu-jati-ukir-klasik-merah-maroon",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-237.webp"
       ]
     }
   ]
