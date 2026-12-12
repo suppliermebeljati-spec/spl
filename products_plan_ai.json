@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T15:46:54",
-  "count": 1533,
+  "generated_at": "2026-12-12T15:51:52",
+  "count": 1535,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -38325,6 +38325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-389.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "sku": "SKF-CYRWG7",
+      "base_sku": "SKF-CYRWG7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni elegan dengan finishing duco cokelat tua, menampilkan kemewahan ukiran klasik Jepara untuk ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan bingkai ukiran halus, memberikan kesan megah dan kokoh pada pintu masuk.",
+      "seo_alt": "Pintu kayu mahoni klasik cokelat tua dengan ukiran mewah untuk interior mewah",
+      "seo_title": "Pintu Klasik Mahoni Cokelat Tua Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-390.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+      "sku": "SKF-2SNQEL",
+      "base_sku": "SKF-2SNQEL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Beige, Gold, Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni mewah dengan aksen ukiran detail dan finishing emas. menampilkan kesan kemegahan klasik pada interior rumah Anda.",
+      "extra": "Desain panel ganda dengan bingkai ukir halus dan sentuhan ornamen emas di bagian atas.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik dengan finishing emas mewah untuk ruang utama",
+      "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-391.webp"
       ]
     }
   ]
