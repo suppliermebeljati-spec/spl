@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T04:53:33",
-  "count": 1273,
+  "generated_at": "2026-12-12T04:58:40",
+  "count": 1275,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -31825,6 +31825,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-129.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Biru Navy Finishing Duco Solid",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Biru Navy Finishing Duco Solid",
+      "sku": "SKF-M4DFAS",
+      "base_sku": "SKF-M4DFAS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Navy dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru navy elegan, menampilkan ukiran mewah berpadu aksen emas untuk sentuhan megah.",
+      "extra": "Pintu ganda dengan panel vertikal, dilengkapi dengan ornamen ukiran emas di setiap panel dan gagang kuningan.",
+      "seo_alt": "Pintu ganda kayu Mahoni warna biru navy dengan ukiran emas gaya klasik mewah",
+      "seo_title": "Pintu Klasik Biru Navy Ukir Emas Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-biru-navy-ukir-emas-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-130.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Ukir Mewah Sultan, Finishing Navy Elegan Jati",
+      "base_title": "Pintu Klasik Ukir Mewah Sultan, Finishing Navy Elegan Jati",
+      "sku": "SKF-BGLDD5",
+      "base_sku": "SKF-BGLDD5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing navy elegan, menampilkan sentuhan ukiran emas mewah. Cocok mempertegas kemewahan ruang utama Anda.",
+      "extra": "Desain panel ganda dengan aksen ukiran emas di bagian tengah dan detail bingkai klasik.",
+      "seo_alt": "Pintu kayu jati klasik navy blue dengan ukiran emas mewah bergaya Eropa",
+      "seo_title": "Pintu Jati Klasik Navy Ukir Emas Sultan",
+      "seo_slug": "pintu-jati-klasik-navy-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-131.webp"
       ]
     }
   ]
