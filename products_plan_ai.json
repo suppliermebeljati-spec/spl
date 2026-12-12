@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:39:00",
-  "count": 1577,
+  "generated_at": "2026-12-12T17:43:57",
+  "count": 1579,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -39425,6 +39425,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-433.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-E9BJPV",
+      "base_sku": "SKF-E9BJPV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Glossy",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan sentuhan mahkota, memberikan kemewahan abadi pada ruang utama Anda. Desain elegan ini memancarkan aura bangsawan.",
+      "extra": "Dilengkapi panel vertikal dan ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat madu dan detail mahkota mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Mahkota Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-434.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Panel Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Panel Mewah",
+      "sku": "SKF-9ARBC2",
+      "base_sku": "SKF-9ARBC2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan panel elegan dengan finishing natural yang menonjolkan keindahan serat kayu asli.",
+      "extra": "Desain panel vertikal dengan ukiran halus, sangat cocok untuk pintu utama ruang tamu bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-panel",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-435.webp"
       ]
     }
   ]
