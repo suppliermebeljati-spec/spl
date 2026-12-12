@@ -32822,5 +32822,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-342.webp::95148::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Mewah Motif Mahkota Emas",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Cokelat gelap dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan kemewahan aksen emas. Desain klasik ini memperkuat karakter elegan ruang utama Anda.",
+    "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan detail ukiran panel vertikal yang simetris.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah dengan aksen mahkota emas untuk ruang tamu utama",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Mahkota Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-jati-mahkota-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-342.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-343.webp::108638::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hitam Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hitam mewah, menampilkan ukiran elegan dan sentuhan aksen kuningan emas.",
+    "extra": "Desain pintu ganda dengan panel vertikal, dilengkapi dengan ornamen ukiran mahkota di bagian atas dan handle kuningan.",
+    "seo_alt": "Pintu kayu Mahoni klasik hitam dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hitam",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-343.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.4,
+    "from_cache": false
   }
 }
