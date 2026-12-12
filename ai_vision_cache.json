@@ -28114,5 +28114,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 63.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-128.webp::114840::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Navy Elegan Jati",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Navy Blue dengan Aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir mewah dengan finishing navy pekat, memancarkan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran emas detail dan gagang kuningan elegan, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna navy dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Navy Jati Ukir Mewah Sultan",
+    "seo_slug": "pintu-ukir-klasik-navy-jati",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-128.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 108.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-129.webp::95124::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Kayu Mahoni Finishing Navy",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan sentuhan kemewahan ukiran mahkota dan aksen emas mewah.",
+    "extra": "Desain panel ganda dengan ukiran relief mahkota di bagian atas, sangat cocok untuk ruang utama atau foyer mewah.",
+    "seo_alt": "Pintu kayu Mahoni klasik navy dengan ukiran mahkota emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Navy Ukiran Mahkota Sultan",
+    "seo_slug": "pintu-klasik-mahoni-navy-ukiran-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-129.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.3,
+    "from_cache": false
   }
 }
