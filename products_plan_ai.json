@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T03:40:01",
-  "count": 1243,
+  "generated_at": "2026-12-12T03:44:12",
+  "count": 1245,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -31075,6 +31075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-99.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Biru Muda Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Biru Muda Elegan Jepara",
+      "sku": "SKF-ACDUKD",
+      "base_sku": "SKF-ACDUKD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Muda & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru muda. Desain ukiran elegan menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi aksen ukiran timbul di bagian tengah dan bingkai dekoratif berwarna emas.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing biru muda dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-100.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Biru Muda Finishing Duco Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Biru Muda Finishing Duco Elegan",
+      "sku": "SKF-AG9ULQ",
+      "base_sku": "SKF-AG9ULQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Muda & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru muda. Desain ukiran klasik menampilkan kesan elegan pada interior rumah Anda.",
+      "extra": "Dilengkapi dengan ornamen ukiran bundar di bagian tengah dan aksen hardware berwarna silver.",
+      "seo_alt": "Pintu kayu mahoni klasik warna biru muda dengan ukiran mewah dan finishing duco",
+      "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-biru-muda-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-101.webp"
       ]
     }
   ]
