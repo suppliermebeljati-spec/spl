@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:05:45",
-  "count": 1697,
+  "generated_at": "2026-12-12T23:11:10",
+  "count": 1699,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -42425,6 +42425,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-553.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Sage Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Sage Elegan",
+      "sku": "SKF-QU9W9M",
+      "base_sku": "SKF-QU9W9M",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Abu-abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco hijau sage. Desain klasik elegan ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu panel ganda dengan bingkai ukiran halus dan aksen panel tengah vertikal.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing hijau sage dengan desain mewah",
+      "seo_title": "Pintu Ukir Mahoni Hijau Sage Klasik Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-sage",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-554.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Taupe, Sentuhan Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Taupe, Sentuhan Elegan Jepara",
+      "sku": "SKF-L77MEL",
+      "base_sku": "SKF-L77MEL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Taupe & Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah dari Kayu Mahoni dengan finishing duco taupe, menampilkan ukiran cangkang elegan untuk sentuhan kemewahan klasik.",
+      "extra": "Desain panel vertikal dengan aksen ukiran cangkang scallop di bagian tengah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik warna taupe dengan ukiran cangkang scallop mewah",
+      "seo_title": "Pintu Klasik Taupe Ukir Cangkang Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-taupe-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-555.webp"
       ]
     }
   ]
