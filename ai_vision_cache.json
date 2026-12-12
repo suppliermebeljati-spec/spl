@@ -26090,5 +26090,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-38.webp::98298::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Floral Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir mewah dengan detail floral yang menawan, menampilkan kesan elegan pada setiap ruangan bernuansa klasik.",
+    "extra": "Memiliki bingkai ukiran detail dan panel kaca dengan motif ukiran timbul, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu dengan panel kaca",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Floral Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-38.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-39.webp::92328::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang elegan. Cocok mempercantik ruang tamu atau area utama rumah Anda.",
+    "extra": "Pintu panel dengan bingkai ukiran detail, memberikan kesan kemewahan tradisional pada interior.",
+    "seo_alt": "Pintu ukir klasik Kayu Jati finishing natural dengan desain panel mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Natural Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-39.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.7,
+    "from_cache": false
   }
 }
