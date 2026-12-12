@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:29:44",
-  "count": 1431,
+  "generated_at": "2026-12-12T11:34:31",
+  "count": 1433,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -35775,6 +35775,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-287.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hitam Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hitam Emas",
+      "sku": "SKF-7TMVJL",
+      "base_sku": "SKF-7TMVJL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco hitam elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+      "extra": "Pintu memiliki panel tengah dengan ukiran relief mewah dan aksen bingkai emas yang menonjol. Cocok untuk ruang tamu utama atau kantor eksekutif.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hitam dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Hitam Emas Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-288.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Finishing Natural Motif Gebyok",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Finishing Natural Motif Gebyok",
+      "sku": "SKF-VVZ2XX",
+      "base_sku": "SKF-VVZ2XX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Tua",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir klasik menampilkan kemewahan ukiran detail dan finishing natural yang elegan. Cocok mempercantik ruang tamu atau kamar utama Anda.",
+      "extra": "Memiliki panel ukiran berbingkai dengan ornamen melingkar di bagian atas, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing natural dengan motif gebyok mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Natural Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-jati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-289.webp"
       ]
     }
   ]
