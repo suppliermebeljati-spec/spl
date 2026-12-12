@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:57:01",
-  "count": 1651,
+  "generated_at": "2026-12-12T21:02:30",
+  "count": 1653,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -41275,6 +41275,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-507.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Kayu Mahoni Finishing Duco Biru Tua",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Kayu Mahoni Finishing Duco Biru Tua",
+      "sku": "SKF-CCT262",
+      "base_sku": "SKF-CCT262",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu utama megah dari Kayu Mahoni dengan finishing duco biru tua elegan. Detail ukiran mahkota dan aksen emas memberikan kesan kemewahan abadi.",
+      "extra": "Dilengkapi panel ukiran berbentuk mahkota di bagian atas dan aksen kuningan pada gagang pintu serta ornamen dekoratif.",
+      "seo_alt": "Pintu kayu mahoni klasik biru tua dengan ukiran mahkota dan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mahkota Sultan",
+      "seo_slug": "pintu-klasik-mahoni-biru-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-508.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Gelap Elegan",
+      "sku": "SKF-PQYUMD",
+      "base_sku": "SKF-PQYUMD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir jati mewah ini menawarkan kemegahan klasik dengan finishing cokelat tua yang elegan. Cocok mempertegas karakter ruang tamu atau kamar utama Anda.",
+      "extra": "Desain panel berlapis dengan ukiran geometris halus, memberikan kesan kokoh dan berwibawa pada setiap ruangan.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel berlapis untuk interior mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Cokelat Tua Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-509.webp"
       ]
     }
   ]
