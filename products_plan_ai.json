@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:23:38",
-  "count": 1161,
+  "generated_at": "2026-12-12T00:28:18",
+  "count": 1163,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -29025,6 +29025,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-19.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Madu Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Madu Mewah",
+      "sku": "SKF-VU3CDG",
+      "base_sku": "SKF-VU3CDG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Wood Grain",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang elegan. Cocok mempercantik ruang utama dengan sentuhan kemewahan abadi.",
+      "extra": "Pintu panel dengan ukiran relief di bagian tengah atas, memberikan kesan kokoh dan berkelas. Ideal untuk ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan panel vertikal",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Madu Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-20.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Walnut Elegan untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Walnut Elegan untuk Ruang Utama",
+      "sku": "SKF-6ZC2BY",
+      "base_sku": "SKF-6ZC2BY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan desain klasik mewah, menampilkan serat alami kayu dan finishing walnut yang elegan untuk kemewahan hunian Anda.",
+      "extra": "Dilengkapi dengan ornamen ukiran mahkota di bagian atas dan panel vertikal yang memberikan kesan megah pada pintu.",
+      "seo_alt": "Pintu ukir kayu jati klasik dengan finishing walnut dan ornamen mahkota mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Walnut Sultan Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-walnut",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-21.webp"
       ]
     }
   ]
