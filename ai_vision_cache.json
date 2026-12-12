@@ -33834,5 +33834,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-388.webp::96520::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Vertikal Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu jati ukir dengan desain vertikal modern, menampilkan kemewahan alami kayu jati pilihan. Cocok mempercantik ruang utama Anda.",
+    "extra": "Desain panel vertikal tegas dengan sentuhan ukiran minimalis di bagian atas, memberikan kesan kokoh dan berkelas.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Vertikal Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-388.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-389.webp::103396::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan mahkota, memberikan aura kemewahan dan keagungan pada setiap ruangan.",
+    "extra": "Memiliki panel tengah berbingkai ukiran detail dan gagang pintu klasik, sangat cocok untuk ruang utama atau ruang tamu mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota finishing cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-389.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.3,
+    "from_cache": false
   }
 }
