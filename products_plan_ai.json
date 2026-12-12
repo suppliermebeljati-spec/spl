@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:43:57",
-  "count": 1579,
+  "generated_at": "2026-12-12T17:49:51",
+  "count": 1581,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -39475,6 +39475,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-435.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua, Detail Panel Mewah Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Hijau Tua, Detail Panel Mewah Kayu Mahoni",
+      "sku": "SKF-QRF4JS",
+      "base_sku": "SKF-QRF4JS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco hijau tua elegan, menampilkan ukiran panel mewah bernuansa klasik Eropa.",
+      "extra": "Memiliki desain panel vertikal dengan ornamen ukiran di bagian atas dan handle kuningan antik, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan panel dekoratif dan aksen emas",
+      "seo_title": "Pintu Klasik Hijau Mahoni Ukir Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-436.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara, Finishing Duco Putih Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara, Finishing Duco Putih Elegan",
+      "sku": "SKF-X4VMP7",
+      "base_sku": "SKF-X4VMP7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading dengan aksen cokelat gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco putih bersih. Desainnya memancarkan kemegahan klasik untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel tengah berukir floral vertikal yang detail, menampilkan kesan elegan pada pintu.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco putih dengan panel floral",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Putih Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-437.webp"
       ]
     }
   ]
