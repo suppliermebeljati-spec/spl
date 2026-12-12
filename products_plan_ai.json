@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:34:31",
-  "count": 1433,
+  "generated_at": "2026-12-12T11:38:46",
+  "count": 1435,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -35825,6 +35825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-289.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Ukir Mahkota Kayu Mahoni Finishing Duco",
+      "base_title": "Lemari Pakaian Klasik Ukir Mahkota Kayu Mahoni Finishing Duco",
+      "sku": "SKF-LFFHK3",
+      "base_sku": "SKF-LFFHK3",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah berbahan Kayu Mahoni dengan finishing duco hijau sage elegan. Desain ukiran mahkota menampilkan kesan kemegahan klasik.",
+      "extra": "Dilengkapi panel pintu berukir halus dan aksen kuningan pada gagang pintu. Cocok untuk ruang tidur utama bergaya mewah.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni warna hijau sage dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Lemari Pakaian Mahoni Klasik Hijau Sage Ukir Mahkota",
+      "seo_slug": "lemari-pakaian-klasik-mahoni-hijau-sage",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-290.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "sku": "SKF-G35PRE",
+      "base_sku": "SKF-G35PRE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir klasik dengan desain megah dan finishing natural. menampilkan kesan kemewahan elegan pada setiap ruangan utama Anda.",
+      "extra": "Pintu ganda dengan panel vertikal berbingkai, menampilkan ukiran detail di bagian atas dan tengah.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah finishing natural untuk ruang tamu utama",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Natural Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-291.webp"
       ]
     }
   ]
