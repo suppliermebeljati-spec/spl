@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:40:59",
-  "count": 1169,
+  "generated_at": "2026-12-12T00:46:01",
+  "count": 1171,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -29225,6 +29225,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-27.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "sku": "SKF-RPJ7JY",
+      "base_sku": "SKF-RPJ7JY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain mahkota elegan, menampilkan kesan kemewahan abadi pada hunian Anda.",
+      "extra": "Memiliki dua panel pintu dengan ukiran detail motif mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Mahkota",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-28.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Modern Elegan",
+      "sku": "SKF-Y7KYRJ",
+      "base_sku": "SKF-Y7KYRJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu gelap, aksen emas",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco abu-abu gelap, memadukan kemewahan ukiran klasik dengan sentuhan modern yang elegan.",
+      "extra": "Desain panel vertikal dengan aksen ukiran timbul halus dan gagang pintu berwarna emas.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik finishing abu-abu gelap dengan aksen emas",
+      "seo_title": "Pintu Klasik Abu-abu Mahoni Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-dark-grey-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-29.webp"
       ]
     }
   ]
