@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:56:45",
-  "count": 1443,
+  "generated_at": "2026-12-12T12:02:00",
+  "count": 1445,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -36075,6 +36075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-299.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Hitam Doce, Ukiran Elegan Sultan Klasik",
+      "base_title": "Pintu Klasik Mewah Hitam Doce, Ukiran Elegan Sultan Klasik",
+      "sku": "SKF-6QLJHS",
+      "base_sku": "SKF-6QLJHS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen abu-abu gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam solid. Desainnya memancarkan kemegahan klasik untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel persegi panjang dan bingkai tebal, memberikan kesan kokoh dan elegan. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni hitam duco klasik dengan panel persegi panjang dan bingkai tebal",
+      "seo_title": "Pintu Klasik Hitam Mahoni Duco Mewah Sultan Klasik",
+      "seo_slug": "pintu-klasik-hitam-mahoni-duco-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-300.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Finishing Doff Hitam Ukiran Elegan Sultan",
+      "base_title": "Pintu Klasik Mewah Finishing Doff Hitam Ukiran Elegan Sultan",
+      "sku": "SKF-CBQR8S",
+      "base_sku": "SKF-CBQR8S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Doff Solid",
+      "color": "Hitam pekat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing doff hitam memberikan kesan megah dan elegan pada setiap ruangan. Desain ukiran klasik memancarkan kemewahan abadi.",
+      "extra": "Pintu panel ganda dengan aksen bingkai ukiran halus, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu Mahoni klasik finishing hitam doff dengan ukiran elegan untuk interior mewah",
+      "seo_title": "Pintu Klasik Hitam Mahoni Sultan",
+      "seo_slug": "pintu-klasik-hitam-mahoni-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-301.webp"
       ]
     }
   ]
