@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:25:52",
-  "count": 1501,
+  "generated_at": "2026-12-12T14:31:16",
+  "count": 1503,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -37525,6 +37525,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-357.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Modern Elegan",
+      "sku": "SKF-QKGNJJ",
+      "base_sku": "SKF-QKGNJJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dark Grey & Gold",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco dark grey elegan, memadukan ukiran klasik dan sentuhan modern mewah untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan aksen ukiran emas pada bagian tengah, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik finishing dark grey dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Dark Grey Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-dark-grey-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-358.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Jati Premium",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Jati Premium",
+      "sku": "SKF-8H45Q6",
+      "base_sku": "SKF-8H45Q6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Abu-abu Gelap & Kaca Bening",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan finishing abu-abu gelap, memadukan kemewahan ukiran klasik dan sentuhan modern.",
+      "extra": "Dilengkapi panel kaca transparan di bagian tengah dan detail ukiran minimalis pada kusen.",
+      "seo_alt": "Pintu ganda kayu jati ukir klasik finishing abu-abu gelap dengan panel kaca",
+      "seo_title": "Pintu Jati Klasik Abu-abu Gelap Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-abu-abu-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-359.webp"
       ]
     }
   ]
