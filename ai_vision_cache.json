@@ -25650,5 +25650,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 77.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-18.webp::81778::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Krem & Cokelat Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco krem solid, menampilkan sentuhan elegan gaya klasik Eropa untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan aksen ukiran halus dan bingkai tegas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco krem dengan panel ukiran elegan",
+    "seo_title": "Pintu Klasik Mahoni Duco Krem Sultan Klasik Furniture",
+    "seo_slug": "pintu-klasik-mahoni-duco-krem",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-18.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-19.webp::78820::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Beige Muda & Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni elegan dengan finishing duco solid, menampilkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan aksen ukiran halus dan warna beige muda yang menawan.",
+    "seo_alt": "Pintu kayu mahoni klasik dengan finishing duco beige muda untuk interior mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Beige Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-duco-beige",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-19.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 44.3,
+    "from_cache": false
   }
 }
