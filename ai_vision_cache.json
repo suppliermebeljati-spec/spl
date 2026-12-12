@@ -25606,5 +25606,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-16.webp::80774::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Panel Kayu Mahoni Finishing Duco Solid",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Beige Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco solid elegan. Desainnya menampilkan kesan kemegahan klasik pada setiap ruangan.",
+    "extra": "Pintu memiliki panel persegi panjang dengan aksen ukiran halus dan gagang pintu modern.",
+    "seo_alt": "Pintu panel klasik Kayu Mahoni finishing duco beige muda gaya Eropa mewah",
+    "seo_title": "Pintu Klasik Kayu Mahoni Duco Beige Sultan Klasik",
+    "seo_slug": "pintu-klasik-kayu-mahoni-duco-beige",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-16.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 109.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-17.webp::78754::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu-abu Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco abu-abu muda, menampilkan eleganitas klasik Eropa yang mewah untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan berkelas pada setiap ruangan.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco abu-abu muda dengan panel ukiran mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Abu-abu Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-duco-abu-abu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-17.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.9,
+    "from_cache": false
   }
 }
