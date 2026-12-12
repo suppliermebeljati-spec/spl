@@ -25474,5 +25474,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 78.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-10.webp::88412::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir dengan desain vertikal tegas, menampilkan kesan kemegahan klasik pada setiap ruangan utama Anda.",
+    "extra": "Memiliki panel vertikal bergaris tegas dan detail ukiran halus di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel vertikal elegan",
+    "seo_title": "Pintu Jati Klasik Cokelat Tua Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-jati-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-10.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 112.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-11.webp::88016::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Dark Walnut",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel vertikal tegas, menawarkan sentuhan kemewahan klasik pada setiap ruangan. Desainnya kokoh dan elegan untuk interior berkelas.",
+    "extra": "Pintu panel tinggi dengan aksen ukiran minimalis di bagian atas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua dan panel vertikal elegan",
+    "seo_title": "Pintu Kayu Jati Klasik Panel Vertikal Finishing Dark Walnut",
+    "seo_slug": "pintu-kayu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-11.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.5,
+    "from_cache": false
   }
 }

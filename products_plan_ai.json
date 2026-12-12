@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T23:59:57",
-  "count": 1151,
+  "generated_at": "2026-12-12T00:04:53",
+  "count": 1153,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -28775,6 +28775,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-9.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Tua Elegan",
+      "sku": "SKF-8Z7EV5",
+      "base_sku": "SKF-8Z7EV5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan desain vertikal tegas, menampilkan kesan kemegahan klasik pada setiap ruangan utama Anda.",
+      "extra": "Memiliki panel vertikal bergaris tegas dan detail ukiran halus di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel vertikal elegan",
+      "seo_title": "Pintu Jati Klasik Cokelat Tua Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-10.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Vertikal Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Vertikal Elegan",
+      "sku": "SKF-HHJTNG",
+      "base_sku": "SKF-HHJTNG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan panel vertikal tegas, menawarkan sentuhan kemewahan klasik pada setiap ruangan. Desainnya kokoh dan elegan untuk interior berkelas.",
+      "extra": "Pintu panel tinggi dengan aksen ukiran minimalis di bagian atas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua dan panel vertikal elegan",
+      "seo_title": "Pintu Kayu Jati Klasik Panel Vertikal Finishing Dark Walnut",
+      "seo_slug": "pintu-kayu-jati-klasik-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-11.webp"
       ]
     }
   ]
