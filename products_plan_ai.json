@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:07:48",
-  "count": 1205,
+  "generated_at": "2026-12-12T02:12:29",
+  "count": 1207,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -30125,6 +30125,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-62.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hitam Doff",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hitam Doff",
+      "sku": "SKF-F7EKSJ",
+      "base_sku": "SKF-F7EKSJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Doff Hitam",
+      "color": "Hitam",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing hitam doff elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua panel vertikal dengan kaca grid, dikombinasikan dengan panel solid berukir geometris.",
+      "seo_alt": "Pintu ganda kayu mahoni ukir klasik hitam doff dengan panel kaca grid mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Hitam Doff Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-63.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Gelap Elegan",
+      "sku": "SKF-NMH7BW",
+      "base_sku": "SKF-NMH7BW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu Tua & Hitam",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco gelap, menampilkan sentuhan elegan dan kemegahan arsitektur klasik.",
+      "extra": "Desain panel vertikal dengan kaca transparan di bagian atas, memberikan kesan megah untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu ganda klasik Kayu Mahoni finishing duco abu-abu tua dengan panel kaca",
+      "seo_title": "Pintu Klasik Mahoni Duco Gelap Sultan Furniture",
+      "seo_slug": "pintu-klasik-mahoni-duco-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-64.webp"
       ]
     }
   ]
