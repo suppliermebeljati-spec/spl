@@ -33790,5 +33790,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-386.webp::108574::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Beige & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan aksen ukiran emas, menampilkan kesan kemegahan klasik pada interior rumah Anda.",
+    "extra": "Desain panel ganda dengan bingkai ukiran detail dan sentuhan finishing emas pada bagian atas.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing emas mewah untuk ruang tamu",
+    "seo_title": "Pintu Klasik Mahoni Ukir Gold Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-386.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-387.webp::82344::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir jati dengan desain klasik mewah, menampilkan serat kayu alami dan detail ukiran presisi untuk kemewahan ruang Anda.",
+    "extra": "Pintu panel dengan bingkai ukir tebal, memberikan kesan megah dan kokoh pada pintu masuk utama.",
+    "seo_alt": "Pintu ukir klasik kayu jati finishing natural dengan detail ukiran mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Finishing Natural",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-387.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.6,
+    "from_cache": false
   }
 }
