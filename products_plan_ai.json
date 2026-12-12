@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:33:13",
-  "count": 1313,
+  "generated_at": "2026-12-12T06:38:10",
+  "count": 1315,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -32825,6 +32825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-169.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Navy Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Navy Elegan",
+      "sku": "SKF-T6VBKG",
+      "base_sku": "SKF-T6VBKG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan ukiran detail mewah bernuansa klasik Eropa.",
+      "extra": "Pintu panel dengan aksen ukiran relief di bagian tengah dan lis bingkai yang tegas, sangat cocok untuk ruang utama mewah.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna navy blue dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Navy Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-navy",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-170.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Blue Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Blue Elegan",
+      "sku": "SKF-JHYBC8",
+      "base_sku": "SKF-JHYBC8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada interior Anda.",
+      "extra": "Dilengkapi dengan aksen ukiran mahkota di bagian atas dan panel pintu berbingkai tegas, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran mahkota mewah",
+      "seo_title": "Pintu Klasik Mahoni Navy Blue Ukiran Mahkota Sultan",
+      "seo_slug": "pintu-klasik-mahoni-navy-blue-ukiran-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-171.webp"
       ]
     }
   ]

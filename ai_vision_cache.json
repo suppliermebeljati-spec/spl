@@ -29038,5 +29038,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-170.webp::101594::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan ukiran detail mewah bernuansa klasik Eropa.",
+    "extra": "Pintu panel dengan aksen ukiran relief di bagian tengah dan lis bingkai yang tegas, sangat cocok untuk ruang utama mewah.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna navy blue dengan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Navy Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-navy",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-170.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 109.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-171.webp::91060::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Blue Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy blue. Desain ukiran mahkota menampilkan kesan kemegahan klasik pada interior Anda.",
+    "extra": "Dilengkapi dengan aksen ukiran mahkota di bagian atas dan panel pintu berbingkai tegas, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik navy blue dengan ukiran mahkota mewah",
+    "seo_title": "Pintu Klasik Mahoni Navy Blue Ukiran Mahkota Sultan",
+    "seo_slug": "pintu-klasik-mahoni-navy-blue-ukiran-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-171.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.4,
+    "from_cache": false
   }
 }
