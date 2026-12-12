@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:33:53",
-  "count": 1665,
+  "generated_at": "2026-12-12T21:39:54",
+  "count": 1667,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -41625,6 +41625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-521.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Cokelat Gelap Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Cokelat Gelap Kayu Mahoni",
+      "sku": "SKF-N8KQDD",
+      "base_sku": "SKF-N8KQDD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco cokelat gelap, menampilkan detail ukiran vertikal elegan untuk sentuhan kemewahan ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran kipas di bagian tengah atas, memberikan kesan megah dan kokoh.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna cokelat gelap dengan ukiran vertikal dan panel elegan",
+      "seo_title": "Pintu Klasik Mahoni Cokelat Gelap Ukiran Mewah",
+      "seo_slug": "pintu-klasik-mahoni-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-522.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah, Finishing Duco Abu Taupe Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah, Finishing Duco Abu Taupe Elegan",
+      "sku": "SKF-MRHPX7",
+      "base_sku": "SKF-MRHPX7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Taupe & Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco abu taupe. Desain ukiran scallop menampilkan kesan elegan pada interior premium Anda.",
+      "extra": "Dilengkapi panel vertikal dan ukiran scallop besar di bagian tengah, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco abu taupe dengan ukiran scallop mewah",
+      "seo_title": "Pintu Klasik Duco Abu Taupe Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-duco-abu-taupe-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-523.webp"
       ]
     }
   ]
