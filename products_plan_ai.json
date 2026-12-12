@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T03:16:04",
-  "count": 1233,
+  "generated_at": "2026-12-12T03:21:03",
+  "count": 1235,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -30825,6 +30825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-90.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Warna Biru Muda Ukir Elegan Sultan",
+      "base_title": "Pintu Klasik Mewah Warna Biru Muda Ukir Elegan Sultan",
+      "sku": "SKF-EMLLET",
+      "base_sku": "SKF-EMLLET",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Muda & Perak",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru muda, menampilkan ukiran elegan bernuansa klasik Eropa.",
+      "extra": "Dilengkapi dengan ornamen ukiran bundar di bagian tengah dan gagang pintu bergaya antik.",
+      "seo_alt": "Pintu kayu mahoni klasik warna biru muda dengan ukiran mewah dan finishing duco",
+      "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Sultan",
+      "seo_slug": "pintu-klasik-biru-mahoni-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-91.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Warna Biru Dongker Ukir Elegan Sultan",
+      "base_title": "Pintu Klasik Mewah Warna Biru Dongker Ukir Elegan Sultan",
+      "sku": "SKF-MVHS38",
+      "base_sku": "SKF-MVHS38",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Dongker & Abu-abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru dongker menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna biru dongker dengan ukiran mahkota elegan",
+      "seo_title": "Pintu Klasik Biru Dongker Kayu Mahoni Sultan",
+      "seo_slug": "pintu-klasik-biru-dongker-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-92.webp"
       ]
     }
   ]

@@ -27278,5 +27278,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-91.webp::97046::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Warna Biru Muda Ukir Elegan Sultan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Muda & Perak",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru muda, menampilkan ukiran elegan bernuansa klasik Eropa.",
+    "extra": "Dilengkapi dengan ornamen ukiran bundar di bagian tengah dan gagang pintu bergaya antik.",
+    "seo_alt": "Pintu kayu mahoni klasik warna biru muda dengan ukiran mewah dan finishing duco",
+    "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Sultan",
+    "seo_slug": "pintu-klasik-biru-mahoni-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-91.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 78.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-92.webp::90288::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Warna Biru Dongker Ukir Elegan Sultan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Dongker & Abu-abu",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru dongker menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna biru dongker dengan ukiran mahkota elegan",
+    "seo_title": "Pintu Klasik Biru Dongker Kayu Mahoni Sultan",
+    "seo_slug": "pintu-klasik-biru-dongker-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-92.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 59.5,
+    "from_cache": false
   }
 }
