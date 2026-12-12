@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:43:15",
-  "count": 1195,
+  "generated_at": "2026-12-12T01:48:16",
+  "count": 1197,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -29875,6 +29875,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-53.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Gebyok Mewah Motif Panel Kayu Solid",
+      "base_title": "Pintu Ukir Jati Klasik Gebyok Mewah Motif Panel Kayu Solid",
+      "sku": "SKF-CY3VYV",
+      "base_sku": "SKF-CY3VYV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Gebyok",
+      "ai_description": "Pintu kayu jati ukir megah dengan panel berbingkai tebal, menampilkan kemewahan ukiran tradisional Jepara yang kokoh.",
+      "extra": "Desain pintu ganda dengan panel ukiran geometris dan motif floral yang kaya, sangat cocok untuk ruang utama bernuansa agung.",
+      "seo_alt": "Pintu kayu jati ukir klasik gebyok mewah dengan finishing cokelat tua",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-jati-klasik-gebyok-mewah.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hitam Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hitam Mewah",
+      "sku": "SKF-B2PQLX",
+      "base_sku": "SKF-B2PQLX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hitam dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Jati dengan finishing hitam elegan. Desain ukiran klasik menampilkan kesan kemewahan pada ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua panel vertikal dengan bingkai tebal, menampilkan ukiran panel emas di bagian tengah setiap daun pintu.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing hitam dengan aksen ornamen emas mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Hitam Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-54.webp"
       ]
     }
   ]
