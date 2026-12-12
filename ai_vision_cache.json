@@ -37178,5 +37178,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-540.webp::96624::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Finishing Abu Muda Motif Panel Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Finishing kayu natural abu muda",
+    "color": "Abu-abu muda, cokelat alami",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Jati dengan finishing abu muda elegan. Desain panel klasik ini menampilkan kesan megah pada ruang utama Anda.",
+    "extra": "Memiliki panel ukiran vertikal dan horizontal yang terstruktur, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik finishing abu muda dengan desain panel mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Abu Muda Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-abu-muda",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-540.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-541.webp::98258::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Dusty Rose dengan Detail Mahkota",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Dusty Rose & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco dusty rose, menampilkan ukiran elegan dan sentuhan kemegahan klasik.",
+    "extra": "Dilengkapi ukiran detail mahkota di bagian atas dan aksen bingkai emas, sangat cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni warna dusty rose dengan ukiran mahkota emas",
+    "seo_title": "Pintu Klasik Mahoni Dusty Rose Ukir Mahkota",
+    "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-541.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.0,
+    "from_cache": false
   }
 }
