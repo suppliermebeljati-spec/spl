@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T15:57:54",
-  "count": 1537,
+  "generated_at": "2026-12-12T16:03:22",
+  "count": 1539,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -38425,6 +38425,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-393.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Solid Elegansi Eropa",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Solid Elegansi Eropa",
+      "sku": "SKF-QYH5AT",
+      "base_sku": "SKF-QYH5AT",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Rose & Cream",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco solid warna dusty rose, menampilkan ukiran mewah bernuansa klasik Eropa yang elegan.",
+      "extra": "Desain pintu panel dengan bingkai ukiran detail, sangat cocok untuk menambah kemewahan pada ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna dusty rose finishing duco solid",
+      "seo_title": "Pintu Klasik Mahoni Duco Dusty Rose Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-394.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mahkota Mewah",
+      "base_title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mahkota Mewah",
+      "sku": "SKF-MQG4UN",
+      "base_sku": "SKF-MQG4UN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Abu Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau sage elegan, menampilkan ukiran mahkota detail yang mewah untuk sentuhan kemewahan ruang Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran bundar di bagian tengah, sangat cocok untuk pintu utama ruang tamu mewah.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau sage dengan detail mahkota mewah",
+      "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "pintu-ukir-klasik-hijau-sage-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-395.webp"
       ]
     }
   ]
