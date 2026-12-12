@@ -27674,5 +27674,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-108.webp::94190::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Sultan, Finishing Navy Solid Ukiran Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco navy elegan, menampilkan sentuhan kemewahan klasik Jepara untuk ruang utama Anda.",
+    "extra": "Dilengkapi ukiran bundar di bagian tengah atas dan desain panel vertikal yang kokoh, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni navy blue klasik dengan ukiran bundar mewah untuk interior elegan",
+    "seo_title": "Pintu Klasik Navy Mahoni Sultan Furniture",
+    "seo_slug": "pintu-klasik-navy-mahoni-sultan",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-108.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-109.webp::94242::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco biru tua menampilkan kesan kemewahan klasik pada hunian Anda. Desain ukiran mahkota dan panel elegan ini sangat berkelas.",
+    "extra": "Dilengkapi dengan ornamen ukiran mahkota di bagian atas dan aksen lingkaran dekoratif di tengah panel pintu. Cocok untuk ruang utama atau ruang tamu mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco biru tua dengan ukiran mahkota mewah",
+    "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mahkota Sultan",
+    "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-109.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.4,
+    "from_cache": false
   }
 }
