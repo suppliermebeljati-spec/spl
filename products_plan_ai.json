@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T03:21:03",
-  "count": 1235,
+  "generated_at": "2026-12-12T03:26:11",
+  "count": 1237,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -30875,6 +30875,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-92.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Flora Gebyok Mewah",
+      "sku": "SKF-P2BPK9",
+      "base_sku": "SKF-P2BPK9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Gebyok",
+      "ai_description": "Pintu kayu jati ukir megah dengan motif flora klasik, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Desain dua daun pintu dengan ukiran relief flora yang sangat detail, memberikan kesan kokoh dan elegan untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif flora gebyok warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Flora Gebyok Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-flora-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-jati-ukir-klasik-gebyok-flora.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Biru Dongker Finishing Doff",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Biru Dongker Finishing Doff",
+      "sku": "SKF-SQ3H3L",
+      "base_sku": "SKF-SQ3H3L",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Doff",
+      "color": "Biru Dongker",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan desain klasik Eropa yang megah, menampilkan sentuhan elegan warna biru dongker pekat.",
+      "extra": "Dilengkapi ukiran panel mewah di bagian tengah dan bingkai solid, sangat cocok untuk ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna biru dongker dengan ukiran panel mewah",
+      "seo_title": "Pintu Klasik Biru Dongker Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-biru-dongker-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-93.webp"
       ]
     }
   ]
