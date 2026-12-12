@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:10:55",
-  "count": 1611,
+  "generated_at": "2026-12-12T19:16:18",
+  "count": 1613,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -40275,6 +40275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-467.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+      "sku": "SKF-273RVJ",
+      "base_sku": "SKF-273RVJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Krem & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni ini memancarkan kemewahan klasik dengan aksen emas yang mewah. Cocok mempercantik ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran floral detail di bagian tengah, memberikan kesan anggun dan berkelas.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni dengan finishing emas mewah untuk ruang tamu utama",
+      "seo_title": "Pintu Ukir Klasik Kayu Mahoni Gold Leaf Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-468.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-YPVY9T",
+      "base_sku": "SKF-YPVY9T",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan sentuhan mahkota, memberikan kemewahan abadi pada setiap ruangan hunian Anda.",
+      "extra": "Desain panel vertikal dengan ukiran relief halus di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat madu dan detail mahkota kerajaan",
+      "seo_title": "Pintu Ukir Jati Klasik Mahkota Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-469.webp"
       ]
     }
   ]
