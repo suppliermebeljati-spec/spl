@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T12:27:16",
-  "count": 1455,
+  "generated_at": "2026-12-12T12:32:35",
+  "count": 1457,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -36375,6 +36375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-311.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hitam Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hitam Elegan",
+      "sku": "SKF-TB5BRV",
+      "base_sku": "SKF-TB5BRV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran mewah ini memperkuat nuansa kemewahan klasik di hunian Anda.",
+      "extra": "Pintu terdiri dari dua panel utama dengan panel tengah berukir detail, dilengkapi aksen kuningan pada setiap bagian.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing duco hitam dengan ukiran detail dan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mewah Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-312.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Hitam Modern Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Hitam Modern Elegan",
+      "sku": "SKF-7BBKLY",
+      "base_sku": "SKF-7BBKLY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen emas",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu utama megah dari Kayu Mahoni dengan finishing duco hitam elegan. Desain ukiran mahkota dan aksen emas menampilkan kesan kemewahan Eropa.",
+      "extra": "Dilengkapi dengan ornamen ukir mahkota di bagian atas dan aksen kuningan pada gagang pintu serta panel vertikal.",
+      "seo_alt": "Pintu kayu mahoni hitam klasik dengan ukiran mahkota emas untuk ruang tamu mewah",
+      "seo_title": "Pintu Mahoni Hitam Klasik Ukir Mahkota Sultan",
+      "seo_slug": "pintu-klasik-mahoni-hitam-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-313.webp"
       ]
     }
   ]
