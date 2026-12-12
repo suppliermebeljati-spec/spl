@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:08:26",
-  "count": 1541,
+  "generated_at": "2026-12-12T16:13:46",
+  "count": 1543,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -38525,6 +38525,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-397.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Gelap Elegan",
+      "sku": "SKF-8SX3F7",
+      "base_sku": "SKF-8SX3F7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Doff/Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan desain klasik mewah, menampilkan kesan elegan pada setiap ruang utama hunian Anda.",
+      "extra": "Memiliki panel vertikal bergaris dan detail ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan detail mahkota mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-398.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Mahoni Finishing Duco Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Mahoni Finishing Duco Mewah",
+      "sku": "SKF-F8T9W5",
+      "base_sku": "SKF-F8T9W5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Terakota",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco solid, menampilkan detail ukiran elegan khas Jepara untuk sentuhan megah.",
+      "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan desain panel vertikal yang kokoh, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco cokelat terakota dengan ornamen mahkota",
+      "seo_title": "Pintu Ukir Mahoni Klasik Duco Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-399.webp"
       ]
     }
   ]
