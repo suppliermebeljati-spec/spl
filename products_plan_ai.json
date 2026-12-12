@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:22:16",
-  "count": 1211,
+  "generated_at": "2026-12-12T02:27:30",
+  "count": 1213,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -30275,6 +30275,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-68.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Navy Blue Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Sultan, Finishing Navy Blue Elegan",
+      "sku": "SKF-J42UDL",
+      "base_sku": "SKF-J42UDL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue dengan aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni mewah dengan finishing duco navy blue, menampilkan ukiran emas detail yang sangat elegan untuk ruang utama.",
+      "extra": "Pintu ganda dengan panel vertikal, dilengkapi ornamen ukir emas di bagian tengah atas dan bawah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik navy blue dengan ukiran emas mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Navy Blue Kayu Mahoni Ukir Emas",
+      "seo_slug": "pintu-ukir-klasik-navy-blue-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-69.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Biru Tua dengan Kaca Jendela Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Biru Tua dengan Kaca Jendela Elegan",
+      "sku": "SKF-K4X8FG",
+      "base_sku": "SKF-K4X8FG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua, diperkaya aksen ukiran dan bingkai emas elegan.",
+      "extra": "Dilengkapi panel kaca transparan di bagian tengah dan detail ukiran bingkai emas mewah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik biru tua dengan bingkai emas dan panel kaca jendela",
+      "seo_title": "Pintu Klasik Biru Mahoni Emas Sultan Klasik",
+      "seo_slug": "pintu-klasik-biru-mahoni-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-70.webp"
       ]
     }
   ]
