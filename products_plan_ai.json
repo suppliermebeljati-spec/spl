@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:24:26",
-  "count": 1407,
+  "generated_at": "2026-12-12T10:29:38",
+  "count": 1409,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -35175,6 +35175,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-263.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Sage Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Sage Mewah",
+      "sku": "SKF-23H2RG",
+      "base_sku": "SKF-23H2RG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Sage & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati dengan finishing cat duco hijau sage. Desain klasik Eropa ini menampilkan kesan kemewahan elegan pada ruang utama Anda.",
+      "extra": "Dilengkapi ukiran panel timbul yang detail dan aksen ornamen emas pada bagian tengah pintu.",
+      "seo_alt": "Pintu ukir kayu jati klasik warna hijau sage dengan ornamen emas mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Hijau Sage Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-hijau-sage",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-264.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Cokelat Gelap Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Cokelat Gelap Kayu Mahoni Jepara",
+      "sku": "SKF-PR3QYJ",
+      "base_sku": "SKF-PR3QYJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni mewah dengan finishing duco cokelat gelap, menampilkan ukiran elegan dan kesan megah untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel vertikal, dilengkapi aksen ornamen emas di bagian tengah atas.",
+      "seo_alt": "Pintu kayu mahoni klasik warna cokelat gelap dengan ukiran mewah untuk ruang tamu",
+      "seo_title": "Pintu Klasik Mahoni Cokelat Gelap Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-265.webp"
       ]
     }
   ]
