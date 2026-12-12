@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:09:38",
-  "count": 1155,
+  "generated_at": "2026-12-12T00:14:33",
+  "count": 1157,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -28875,6 +28875,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-13.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Panel Tebal Finishing Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Motif Panel Tebal Finishing Natural Mewah",
+      "sku": "SKF-GJCZME",
+      "base_sku": "SKF-GJCZME",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir dengan desain panel tebal memberikan kesan megah dan elegan pada setiap ruangan. Detail ukiran klasik menonjolkan kemewahan otentik Jepara.",
+      "extra": "Pintu memiliki panel vertikal dengan aksen ukiran melengkung di bagian tengah atas, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik panel cokelat madu dengan desain mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Natural Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-jati-panel-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-14.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah, Finishing Duco Solid Warna Taupe Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah, Finishing Duco Solid Warna Taupe Elegan",
+      "sku": "SKF-DTBZSW",
+      "base_sku": "SKF-DTBZSW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Taupe dan Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco solid warna taupe. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Pintu panel dengan aksen ukiran halus dan bingkai vertikal yang tegas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco taupe dengan panel ukiran elegan",
+      "seo_title": "Pintu Klasik Mahoni Duco Taupe Mewah Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-duco-taupe",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-15.webp"
       ]
     }
   ]
