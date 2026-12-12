@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T22:40:08",
-  "count": 1689,
+  "generated_at": "2026-12-12T22:49:35",
+  "count": 1691,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -42225,6 +42225,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-545.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Ivory, Sentuhan Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Ivory, Sentuhan Elegan Jepara",
+      "sku": "SKF-GD22D7",
+      "base_sku": "SKF-GD22D7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Ivory",
+      "color": "Ivory dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Memiliki panel vertikal tinggi dan ornamen ukiran bundar di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan ornamen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-ivory-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-546.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dove Grey Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dove Grey Modern Elegan",
+      "sku": "SKF-6PW6FA",
+      "base_sku": "SKF-6PW6FA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dove Grey & Silver",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu elegan berbahan Kayu Mahoni dengan finishing duco Dove Grey. Desain ukiran scallop menampilkan kesan kemewahan klasik pada interior modern Anda.",
+      "extra": "Dilengkapi panel ukiran scallop di bagian tengah, memberikan aksen visual yang mewah. Cocok untuk ruang tamu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni finishing duco dove grey dengan ukiran scallop klasik mewah",
+      "seo_title": "Pintu Klasik Dove Grey Kayu Mahoni Ukir Scallop",
+      "seo_slug": "pintu-ukir-klasik-dove-grey-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-547.webp"
       ]
     }
   ]
