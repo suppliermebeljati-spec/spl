@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:49:51",
-  "count": 1581,
+  "generated_at": "2026-12-12T17:55:02",
+  "count": 1583,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -39525,6 +39525,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-437.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mahkota Mewah",
+      "base_title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mahkota Mewah",
+      "sku": "SKF-5NE6L3",
+      "base_sku": "SKF-5NE6L3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah dari Kayu Mahoni dengan finishing duco hijau sage yang elegan. Ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran bundar dengan motif floral detail, sangat cocok untuk pintu utama ruang tamu mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau sage dengan aksen mahkota mewah",
+      "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-hijau-sage-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-438.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Natural Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Natural Motif Gebyok Mewah",
+      "sku": "SKF-5G73QS",
+      "base_sku": "SKF-5G73QS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan finishing natural, menampilkan ukiran gebyok elegan. Cocok mempercantik pintu utama rumah mewah Anda.",
+      "extra": "Desain pintu panel dengan aksen ukiran relief di bagian tengah, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik natural motif gebyok untuk rumah mewah",
+      "seo_title": "Pintu Kayu Jati Ukir Klasik Natural Gebyok",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-439.webp"
       ]
     }
   ]

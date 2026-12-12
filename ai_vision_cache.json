@@ -34934,5 +34934,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 87.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-438.webp::89972::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mahkota Mewah",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah dari Kayu Mahoni dengan finishing duco hijau sage yang elegan. Ukiran mahkota menampilkan kesan kemegahan klasik pada ruangan Anda.",
+    "extra": "Dilengkapi panel ukiran bundar dengan motif floral detail, sangat cocok untuk pintu utama ruang tamu mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau sage dengan aksen mahkota mewah",
+    "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-hijau-sage-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-438.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-439.webp::99776::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Natural Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan finishing natural, menampilkan ukiran gebyok elegan. Cocok mempercantik pintu utama rumah mewah Anda.",
+    "extra": "Desain pintu panel dengan aksen ukiran relief di bagian tengah, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu jati ukir klasik natural motif gebyok untuk rumah mewah",
+    "seo_title": "Pintu Kayu Jati Ukir Klasik Natural Gebyok",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-439.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.6,
+    "from_cache": false
   }
 }
