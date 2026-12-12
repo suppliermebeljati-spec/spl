@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:10:56",
-  "count": 1495,
+  "generated_at": "2026-12-12T14:15:46",
+  "count": 1497,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -37375,6 +37375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-351.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Navy Elegan Sultan Klasik",
+      "sku": "SKF-FMQTJ8",
+      "base_sku": "SKF-FMQTJ8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior rumah Anda.",
+      "extra": "Pintu panel ganda dengan aksen ukiran mahkota di bagian atas dan detail bingkai berwarna silver.",
+      "seo_alt": "Pintu kayu mahoni klasik navy dengan ukiran mahkota dan finishing duco mewah",
+      "seo_title": "Pintu Klasik Navy Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-navy-kayu-mahoni-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-352.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dark Grey Kayu Mahoni",
+      "sku": "SKF-NFPX5Z",
+      "base_sku": "SKF-NFPX5Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dark Grey & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco dark grey, menampilkan sentuhan kemewahan klasik Eropa yang elegan.",
+      "extra": "Desain panel kaca di bagian tengah, dilengkapi dengan ukiran halus dan aksen hardware berwarna silver.",
+      "seo_alt": "Pintu ganda ukir klasik dark grey Kayu Mahoni dengan panel kaca mewah",
+      "seo_title": "Pintu Klasik Dark Grey Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-dark-grey-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-353.webp"
       ]
     }
   ]
