@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:33:27",
-  "count": 1575,
+  "generated_at": "2026-12-12T17:39:00",
+  "count": 1577,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -39375,6 +39375,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-431.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Pink Elegansi",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Pink Elegansi",
+      "sku": "SKF-3V4BAQ",
+      "base_sku": "SKF-3V4BAQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Pink Dusty, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah dari Kayu Mahoni dengan finishing duco pink elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Dilengkapi bingkai ukiran detail dan aksen ornamen emas pada panel pintu.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna pink dusty dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Pink Duco Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-pink-duco",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-432.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory dengan Panel Melengkung",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory dengan Panel Melengkung",
+      "sku": "SKF-DDE9XN",
+      "base_sku": "SKF-DDE9XN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain panel melengkung menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Memiliki ukiran halus di bagian atas dan panel pintu yang terbagi simetris, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco ivory dengan ukiran mahkota dan panel melengkung",
+      "seo_title": "Pintu Klasik Mahoni Duco Ivory Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-duco-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-433.webp"
       ]
     }
   ]
