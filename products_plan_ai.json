@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:06:01",
-  "count": 1493,
+  "generated_at": "2026-12-12T14:10:56",
+  "count": 1495,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -37325,6 +37325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-349.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Hitam Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Hitam Modern Elegan",
+      "sku": "SKF-25BJWZ",
+      "base_sku": "SKF-25BJWZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hitam memberikan kesan megah dan elegan untuk ruang utama Anda. Desain ukiran klasik bertemu sentuhan modern.",
+      "extra": "Pintu panel ganda dengan bingkai tegas, cocok untuk ruang tamu atau ruang kerja utama yang membutuhkan kesan berwibawa.",
+      "seo_alt": "Pintu kayu Mahoni finishing duco hitam dengan desain panel klasik mewah",
+      "seo_title": "Pintu Klasik Hitam Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hitam-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-350.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Navy Gelap Sultan Klasik Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Navy Gelap Sultan Klasik Jepara",
+      "sku": "SKF-DX88TD",
+      "base_sku": "SKF-DX88TD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Gelap & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior rumah Anda.",
+      "extra": "Dilengkapi dengan ornamen ukiran mahkota di bagian atas dan aksen bingkai emas mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna navy gelap dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-navy-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-351.webp"
       ]
     }
   ]
