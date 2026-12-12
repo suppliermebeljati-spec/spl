@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T15:16:44",
-  "count": 1521,
+  "generated_at": "2026-12-12T15:21:52",
+  "count": 1523,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -38025,6 +38025,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-377.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-QY655V",
+      "base_sku": "SKF-QY655V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati menampilkan detail mahkota elegan, sempurna memperkuat nuansa kemewahan ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran mahkota di bagian atas, memberikan kesan agung dan berkelas pada fasad ruangan.",
+      "seo_alt": "Pintu ukir klasik Kayu Jati dengan motif mahkota berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Mahkota",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-378.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+      "sku": "SKF-Y7KE46",
+      "base_sku": "SKF-Y7KE46",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Krem Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco krem solid, menampilkan sentuhan elegan klasik untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran halus di bagian atas, memberikan kesan megah dan berkelas pada setiap ruangan.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco krem dengan ukiran mewah untuk interior elegan",
+      "seo_title": "Pintu Klasik Mahoni Duco Krem Sultan Klasik Furniture",
+      "seo_slug": "pintu-klasik-mahoni-duco-krem",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-379.webp"
       ]
     }
   ]
