@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:54:06",
-  "count": 1395,
+  "generated_at": "2026-12-12T09:59:18",
+  "count": 1397,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -34875,6 +34875,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-251.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Maroon, Detail Ornamen Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Maroon, Detail Ornamen Emas Elegan",
+      "sku": "SKF-F9KATW",
+      "base_sku": "SKF-F9KATW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Maroon dengan aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco maroon elegan. Detail ukiran emas menampilkan kesan kemegahan pada ruangan Anda.",
+      "extra": "Pintu panel vertikal dengan ornamen melingkar di bagian tengah atas, memberikan kesan megah untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu kayu mahoni klasik warna maroon dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Maroon Kayu Mahoni Ukir Emas",
+      "seo_slug": "pintu-klasik-maroon-kayu-mahoni-ukir-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-252.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Maroon, Sentuhan Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Maroon, Sentuhan Elegan Jepara",
+      "sku": "SKF-ECRLBY",
+      "base_sku": "SKF-ECRLBY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Maroon Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco maroon mewah, menampilkan ukiran elegan khas Jepara untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran bundar di bagian tengah, memberikan kesan megah dan berkelas pada setiap ruangan.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna maroon dengan panel dekoratif mewah",
+      "seo_title": "Pintu Klasik Maroon Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-maroon-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-253.webp"
       ]
     }
   ]
