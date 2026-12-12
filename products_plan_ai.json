@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:13:49",
-  "count": 1305,
+  "generated_at": "2026-12-12T06:18:46",
+  "count": 1307,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -32625,6 +32625,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-161.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Biru Navy Ukir Mahkota Kayu Mahoni",
+      "base_title": "Pintu Klasik Mewah Biru Navy Ukir Mahkota Kayu Mahoni",
+      "sku": "SKF-VPLVJH",
+      "base_sku": "SKF-VPLVJH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Navy & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco biru navy elegan, diperkaya ukiran mahkota emas mewah untuk sentuhan kemegahan ruang Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran mahkota di bagian atas dan detail bingkai emas.",
+      "seo_alt": "Pintu kayu mahoni biru navy dengan ukiran mahkota emas gaya klasik mewah",
+      "seo_title": "Pintu Klasik Biru Navy Ukir Mahkota Kayu Mahoni",
+      "seo_slug": "pintu-klasik-biru-navy-ukir-mahkota-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-162.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Biru Dusty Ukir Halus Kayu Mahoni",
+      "base_title": "Pintu Klasik Mewah Biru Dusty Ukir Halus Kayu Mahoni",
+      "sku": "SKF-PDTGRG",
+      "base_sku": "SKF-PDTGRG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Dusty & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru dusty elegan, menampilkan sentuhan ukiran klasik yang mewah untuk ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran bundar di bagian tengah atas, sangat cocok untuk ruang tamu bergaya megah.",
+      "seo_alt": "Pintu kayu Mahoni biru dusty dengan ukiran klasik mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Biru Dusty Kayu Mahoni Sultan",
+      "seo_slug": "pintu-klasik-biru-dusty-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-163.webp"
       ]
     }
   ]
