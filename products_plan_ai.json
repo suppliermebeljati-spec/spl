@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:01:02",
-  "count": 1561,
+  "generated_at": "2026-12-12T17:05:12",
+  "count": 1563,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -39025,6 +39025,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-417.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+      "sku": "SKF-8L6KPG",
+      "base_sku": "SKF-8L6KPG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Beige Muda & Abu-abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu elegan berbahan Kayu Mahoni dengan finishing duco solid. Desain ukiran klasik menampilkan kesan kemewahan pada interior rumah Anda.",
+      "extra": "Pintu panel dengan bingkai ukiran halus dan aksen panel vertikal, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik warna beige duco dengan ukiran mewah untuk interior elegan",
+      "seo_title": "Pintu Klasik Kayu Mahoni Duco Beige Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-beige",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-418.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Abu Muda Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Abu Muda Elegan",
+      "sku": "SKF-9T5YR8",
+      "base_sku": "SKF-9T5YR8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Muda, Putih, Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco abu muda, menampilkan sentuhan elegan dan kemewahan klasik untuk interior premium Anda.",
+      "extra": "Desain panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan kokoh pada setiap ruangan.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco abu muda dengan ukiran mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Abu Muda Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-abu-muda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-419.webp"
       ]
     }
   ]
