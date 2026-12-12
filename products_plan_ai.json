@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:04:17",
-  "count": 1399,
+  "generated_at": "2026-12-12T10:09:53",
+  "count": 1401,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -34975,6 +34975,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-255.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara Motif Mahkota Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara Motif Mahkota Kayu Mahoni",
+      "sku": "SKF-YFLGSR",
+      "base_sku": "SKF-YFLGSR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Maroon Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni mewah dengan finishing duco maroon dan aksen ukiran emas. Cocok memperkuat nuansa megah ruang utama Anda.",
+      "extra": "Memiliki dua panel pintu dengan ukiran motif floral dan mahkota yang sangat detail. Ideal untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna maroon dengan aksen emas bergaya Eropa",
+      "seo_title": "Pintu Ukir Klasik Mahoni Maroon Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-maroon-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-256.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Vertikal Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Vertikal Elegan",
+      "sku": "SKF-LJUN9Q",
+      "base_sku": "SKF-LJUN9Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir dengan desain vertikal menawan, menampilkan kesan kemewahan klasik pada setiap ruang hunian Anda.",
+      "extra": "Memiliki panel vertikal yang tegas dan detail ukiran halus khas Jepara, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing natural",
+      "seo_title": "Pintu Jati Ukir Klasik Vertikal Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-257.webp"
       ]
     }
   ]

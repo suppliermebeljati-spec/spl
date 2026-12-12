@@ -30930,5 +30930,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-256.webp::160066::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara Motif Mahkota Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Maroon Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan finishing duco maroon dan aksen ukiran emas. Cocok memperkuat nuansa megah ruang utama Anda.",
+    "extra": "Memiliki dua panel pintu dengan ukiran motif floral dan mahkota yang sangat detail. Ideal untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna maroon dengan aksen emas bergaya Eropa",
+    "seo_title": "Pintu Ukir Klasik Mahoni Maroon Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-maroon-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-256.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-257.webp::97082::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir dengan desain vertikal menawan, menampilkan kesan kemewahan klasik pada setiap ruang hunian Anda.",
+    "extra": "Memiliki panel vertikal yang tegas dan detail ukiran halus khas Jepara, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing natural",
+    "seo_title": "Pintu Jati Ukir Klasik Vertikal Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-257.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.0,
+    "from_cache": false
   }
 }
