@@ -31546,5 +31546,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-284.webp::109666::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Gebyok Mewah untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu jati ukir megah dengan finishing natural, menampilkan detail motif gebyok yang elegan. Cocok mempercantik pintu utama rumah mewah Anda.",
+    "extra": "Pintu panel kayu jati dengan ukiran relief motif flora klasik, memberikan kesan kokoh dan berkelas pada area masuk.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu untuk pintu utama",
+    "seo_title": "Pintu Ukir Jati Klasik Gebyok Sultan Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-284.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-285.webp::115224::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Floral Ukiran Jepara Asli",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran floral mendalam, menawarkan kemewahan otentik khas Jepara untuk ruang utama Anda.",
+    "extra": "Ukiran relief motif bunga yang sangat detail, finishing natural menonjolkan serat kayu jati alami.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif floral warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Motif Floral Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-jati-motif-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-285.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.3,
+    "from_cache": false
   }
 }
