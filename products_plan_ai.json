@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T15:00:47",
-  "count": 1515,
+  "generated_at": "2026-12-12T15:06:08",
+  "count": 1517,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -37875,6 +37875,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-371.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "sku": "SKF-WZCN6D",
+      "base_sku": "SKF-WZCN6D",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemewahan ukiran detail untuk ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran floral halus di bagian tengah, menampilkan kesan grandeur pada interior mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel dekoratif",
+      "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-372.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "sku": "SKF-YD5MP9",
+      "base_sku": "SKF-YD5MP9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan ukiran elegan, menampilkan kemewahan klasik Eropa. Desain solid ini sangat cocok untuk ruang utama berkelas.",
+      "extra": "Pintu memiliki panel vertikal bergaris dan bingkai ukiran halus, memberikan kesan megah pada fasad ruangan.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna cokelat tua dengan panel vertikal mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-373.webp"
       ]
     }
   ]
