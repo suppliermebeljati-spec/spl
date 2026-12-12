@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:09:19",
-  "count": 1181,
+  "generated_at": "2026-12-12T01:14:17",
+  "count": 1183,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -29525,6 +29525,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-39.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Hitam Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Hitam Emas Elegan",
+      "sku": "SKF-VUEYRS",
+      "base_sku": "SKF-VUEYRS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Hitam dengan Aksen Emas",
+      "color": "Hitam dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni, menampilkan kombinasi finishing hitam pekat dan aksen ukiran emas yang sangat elegan.",
+      "extra": "Pintu memiliki desain panel vertikal dengan bingkai ukiran emas mewah, sangat cocok untuk ruang tamu utama atau foyer megah.",
+      "seo_alt": "Pintu ganda kayu mahoni klasik finishing hitam dengan aksen ukiran emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Hitam Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-40.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Aksen Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Aksen Elegan",
+      "sku": "SKF-WS5PGV",
+      "base_sku": "SKF-WS5PGV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid & Gold Leaf",
+      "color": "Hitam, Emas, dan Cokelat Tua",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco hitam dan aksen emas elegan. Cocok mempercantik ruang utama bergaya megah.",
+      "extra": "Desain panel persegi panjang dengan bingkai ukiran emas, memberikan kesan sangat formal dan berkelas untuk ruang tamu utama.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni hitam dengan aksen emas mewah untuk ruang tamu",
+      "seo_title": "Pintu Mahoni Klasik Hitam Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-41.webp"
       ]
     }
   ]
