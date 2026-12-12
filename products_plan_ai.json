@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:16:15",
-  "count": 1701,
+  "generated_at": "2026-12-12T23:21:00",
+  "count": 1703,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -42525,6 +42525,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-557.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Motif Floral Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Motif Floral Elegan Jepara",
+      "sku": "SKF-2BYHXT",
+      "base_sku": "SKF-2BYHXT",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Bata & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco merah bata mewah. Detail ukiran floral dan aksen emas menciptakan kemewahan abadi.",
+      "extra": "Memiliki panel ukiran vertikal dengan bingkai dekoratif dan aksen ornamen emas di bagian atas.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco merah bata dengan ornamen emas mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Merah Bata Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-merah-bata",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-558.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Finishing Abu Tua Elegan Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Finishing Abu Tua Elegan Mewah",
+      "sku": "SKF-HPTPTP",
+      "base_sku": "SKF-HPTPTP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Finishing Cat Solid",
+      "color": "Abu Tua, Cokelat",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan desain panel modern berpadu ukiran klasik, menampilkan kesan kemewahan elegan pada interior rumah Anda.",
+      "extra": "Desain panel ganda dengan aksen bingkai tebal, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern finishing abu tua dengan panel elegan",
+      "seo_title": "Pintu Jati Klasik Abu Tua Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-abu-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-559.webp"
       ]
     }
   ]
