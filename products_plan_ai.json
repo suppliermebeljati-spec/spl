@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:19:54",
-  "count": 1185,
+  "generated_at": "2026-12-12T01:23:56",
+  "count": 1187,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -29625,6 +29625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-43.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Mewah, Finishing Hitam Elegan Modern",
+      "base_title": "Pintu Ukir Klasik Jepara Mewah, Finishing Hitam Elegan Modern",
+      "sku": "SKF-3A4AGZ",
+      "base_sku": "SKF-3A4AGZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen emas",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hitam memberikan kesan megah dan elegan. Desain ukiran klasik dipadukan sentuhan modern untuk ruang tamu premium.",
+      "extra": "Pintu panel ganda dengan bingkai ukir halus dan aksen panel tengah berwarna hitam pekat. Cocok untuk pintu utama rumah mewah.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik finishing hitam elegan untuk rumah mewah",
+      "seo_title": "Pintu Ukir Klasik Hitam Mahoni Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-44.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Dark Walnut Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Dark Walnut Elegan",
+      "sku": "SKF-HYYY2B",
+      "base_sku": "SKF-HYYY2B",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Dark Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan finishing dark walnut memberikan kesan megah dan berkelas. Desain klasik ini sangat cocok untuk ruang utama bernuansa mewah.",
+      "extra": "Pintu panel ganda dengan detail ukiran klasik yang tegas, memberikan karakter arsitektur yang kuat pada ruangan.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing dark walnut dengan panel vertikal mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Dark Walnut Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-dark-walnut",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-45.webp"
       ]
     }
   ]
