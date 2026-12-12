@@ -29390,5 +29390,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 57.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-186.webp::126788::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Maroon Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Maroon Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco maroon mewah. Desain klasik Eropa ini menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel kaca di bagian tengah dan aksen ukiran bingkai berwarna emas, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco maroon dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Maroon Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-maroon-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-186.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-187.webp::96308::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara Motif Mahkota Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Merah Maroon & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco merah maroon elegan. Detail ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada interior Anda.",
+    "extra": "Memiliki panel kaca di bagian tengah, dikelilingi bingkai ukiran tebal berwarna emas. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni dengan finishing merah maroon dan aksen emas mahkota",
+    "seo_title": "Pintu Ukir Klasik Mahoni Merah Maroon Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-merah-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-187.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.4,
+    "from_cache": false
   }
 }
