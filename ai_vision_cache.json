@@ -32294,5 +32294,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 56.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-318.webp::92336::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hitam Emas",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni elegan dengan finishing duco hitam mewah. Detail ukiran emas menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel vertikal, dilengkapi aksen ornamen kuningan emas di bagian tengah atas.",
+    "seo_alt": "Pintu kayu Mahoni klasik hitam dengan ukiran emas mewah untuk ruang tamu",
+    "seo_title": "Pintu Mahoni Klasik Hitam Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-318.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-319.webp::92544::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hitam Mewah, Desain Eropa Elegan Sultan Klasik",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco hitam pekat. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan panel ukir detail pada setiap daun pintu.",
+    "seo_alt": "Pintu ganda kayu mahoni hitam duco ukiran klasik dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Hitam Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-hitam-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-319.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.5,
+    "from_cache": false
   }
 }
