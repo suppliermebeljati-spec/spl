@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T04:37:00",
-  "count": 1815,
+  "generated_at": "2026-12-13T04:42:48",
+  "count": 1817,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -45375,6 +45375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-671.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "sku": "SKF-UTEDG2",
+      "base_sku": "SKF-UTEDG2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco hijau tua, menampilkan ukiran emas mewah. Cocok mempercantik ruang utama bernuansa megah.",
+      "extra": "Dilengkapi panel ukiran dekoratif berwarna emas pada bagian tengah pintu, memberikan kesan sangat elegan dan berkelas.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Hijau Tua Ukiran Emas",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-672.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Emas Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Emas Mewah",
+      "sku": "SKF-JD56AJ",
+      "base_sku": "SKF-JD56AJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Tua & Emas",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati mewah dengan finishing cat duco hijau tua, diperkaya aksen ukiran emas elegan. Cocok mempercantik ruang utama Anda.",
+      "extra": "Dilengkapi panel vertikal dan ornamen ukiran daun emas di bagian tengah, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu kayu jati klasik warna hijau tua dengan ukiran emas mewah bergaya kerajaan",
+      "seo_title": "Pintu Kayu Jati Klasik Hijau Emas Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-jati-hijau-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-673.webp"
       ]
     }
   ]
