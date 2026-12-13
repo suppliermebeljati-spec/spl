@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T01:56:11",
-  "count": 1757,
+  "generated_at": "2026-12-13T02:02:13",
+  "count": 1759,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -43925,6 +43925,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-613.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Gelap",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Gelap",
+      "sku": "SKF-Z74CKY",
+      "base_sku": "SKF-Z74CKY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco cokelat gelap. Desain ukiran elegan ini memperkuat nuansa kemewahan ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel persegi panjang dan aksen ukiran emas pada bagian atas, sangat cocok untuk ruang tamu utama atau foyer.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing cokelat gelap dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-614.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Dark Grey Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Dark Grey Elegan",
+      "sku": "SKF-7D3HQK",
+      "base_sku": "SKF-7D3HQK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Dark Grey",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu ganda megah dari Kayu Jati dengan finishing dark grey, memadukan kemewahan ukiran klasik dan garis modern.",
+      "extra": "Desain pintu ganda dengan panel vertikal tegas, memberikan kesan kokoh dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu ganda ukir klasik kayu jati finishing dark grey dengan panel vertikal elegan",
+      "seo_title": "Pintu Kayu Jati Klasik Dark Grey Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-dark-grey",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-615.webp"
       ]
     }
   ]
