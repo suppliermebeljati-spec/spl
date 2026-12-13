@@ -39246,5 +39246,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-634.webp::137512::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Cokelat Gelap Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua & Emas",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan aksen emas menampilkan kesan kemewahan pada ruang utama Anda. Desain kokoh dan elegan ini sangat cocok untuk rumah bergaya tradisional.",
+    "extra": "Pintu ganda dengan panel vertikal, dilengkapi ukiran detail di bagian tengah dan lis emas pada setiap panel.",
+    "seo_alt": "Pintu kayu jati ukir klasik mewah warna cokelat gelap dengan aksen emas",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Cokelat Emas",
+    "seo_slug": "pintu-ukir-jati-klasik-mewah-coklat-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-634.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 120.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-635.webp::104666::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara Kayu Mahoni Finishing Emas",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Krem, Emas, Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan ukiran detail dan sentuhan emas mewah, ideal untuk ruang utama elegan Anda.",
+    "extra": "Desain panel vertikal dengan bingkai ukiran mewah dan aksen kuningan pada gagang pintu.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing emas dengan panel mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-635.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.4,
+    "from_cache": false
   }
 }
