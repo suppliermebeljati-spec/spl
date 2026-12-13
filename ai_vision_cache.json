@@ -47738,5 +47738,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 57.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1020.webp::114424::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Ivory, Detail Ukiran Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni mewah dengan finishing duco ivory, menampilkan ukiran mahkota detail dan sentuhan emas elegan untuk kemewahan ruang Anda.",
+    "extra": "Desain panel vertikal dengan ukiran relief di bagian tengah, memberikan kesan megah dan anggun pada pintu interior.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna ivory dengan aksen emas, gaya Eropa mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1020.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1021.webp::108430::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Hijau Tua, Detail Ukiran Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua mewah, diperkaya ukiran emas detail yang memancarkan keagungan klasik.",
+    "extra": "Memiliki panel ganda dengan aksen ukiran mahkota dan ornamen floral berwarna emas, sangat cocok untuk ruang utama atau foyer.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran emas mewah bergaya Eropa",
+    "seo_title": "Pintu Klasik Hijau Tua Ukir Mahkota Kayu Mahoni",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1021.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.3,
+    "from_cache": false
   }
 }
