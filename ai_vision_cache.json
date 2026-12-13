@@ -38542,5 +38542,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 53.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-602.webp::96116::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Merah Maroon Mewah, Detail Panel Berlapis Kayu Jati",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Solid",
+    "color": "Merah Maroon",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati dengan finishing cat merah maroon elegan, menampilkan panel ukir geometris yang mewah untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Pintu ganda dengan desain panel berlapis, memberikan kesan kokoh dan sangat mewah, cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna merah maroon dengan panel geometris mewah",
+    "seo_title": "Pintu Jati Klasik Merah Maroon Panel Ukir Mewah",
+    "seo_slug": "pintu-jati-klasik-merah-maroon-panel-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-602.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-603.webp::97262::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Merah Maroon Motif Berlapis Kayu Jati",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Doff/Semi-Gloss",
+    "color": "Merah Maroon",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir mewah dengan finishing merah maroon elegan, menciptakan kesan megah dan berkelas pada setiap ruangan.",
+    "extra": "Desain panel berlapis dengan motif berlian timbul, dilengkapi dengan ornamen mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna merah maroon dengan motif berlian timbul",
+    "seo_title": "Pintu Kayu Jati Klasik Merah Maroon Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-merah-maroon-jati",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-603.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.8,
+    "from_cache": false
   }
 }
