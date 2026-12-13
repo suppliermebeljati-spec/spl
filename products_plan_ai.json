@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:22:50",
-  "count": 2101,
+  "generated_at": "2026-12-13T18:28:09",
+  "count": 2103,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -52525,6 +52525,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-957.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "sku": "SKF-3TVCDY",
+      "base_sku": "SKF-3TVCDY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati dengan sentuhan ukiran mahkota elegan. Memberikan kesan mewah dan berwibawa pada setiap ruangan.",
+      "extra": "Dilengkapi panel tengah berukir detail dan bingkai kokoh, sangat cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Mahkota",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-958.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-Y7N2FH",
+      "base_sku": "SKF-Y7N2FH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. Detail ukiran gebyok menampilkan kesan kemewahan elegan pada ruang utama Anda.",
+      "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan panel ukiran vertikal yang kaya detail.",
+      "seo_alt": "Pintu ukir kayu jati klasik Jepara warna cokelat madu dengan motif gebyok mewah",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Jepara Gebyok",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-959.webp"
       ]
     }
   ]
