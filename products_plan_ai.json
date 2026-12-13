@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:44:17",
-  "count": 1921,
+  "generated_at": "2026-12-13T09:49:17",
+  "count": 1923,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -48025,6 +48025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-777.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Putih Mewah, Desain Eropa Elegan Sultan",
+      "base_title": "Pintu Ukir Klasik Putih Mewah, Desain Eropa Elegan Sultan",
+      "sku": "SKF-8U664W",
+      "base_sku": "SKF-8U664W",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco putih solid. Desain ukiran elegan ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu memiliki panel vertikal berbingkai, memberikan kesan megah dan simetris. Cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu ganda ukir klasik putih mewah dari Kayu Mahoni dengan finishing duco",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Duco Mewah",
+      "seo_slug": "pintu-ukir-klasik-putih-mahoni-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-778.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Gebyok Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Gebyok Elegan",
+      "sku": "SKF-2FMHKK",
+      "base_sku": "SKF-2FMHKK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain gebyok klasik, menampilkan kesan kemewahan elegan pada setiap ruangan utama Anda.",
+      "extra": "Memiliki panel ukiran detail pada setiap daun pintu, sangat cocok untuk ruang tamu utama atau area resepsi berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat tua mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-779.webp"
       ]
     }
   ]
