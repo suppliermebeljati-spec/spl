@@ -40038,5 +40038,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-670.webp::113496::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Solid",
+    "color": "Hijau Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua elegan, menampilkan ukiran mewah dan aksen emas yang sangat berkelas.",
+    "extra": "Desain panel ganda dengan ukiran floral timbul di bagian atas, dilengkapi dengan hardware kuningan antik.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Hijau Tua Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-670.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-671.webp::101396::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Daun Emas Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Hijau tua dan emas",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan finishing hijau tua elegan. Desain klasik ini menampilkan kesan kemewahan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel vertikal dan ornamen ukiran daun berwarna emas pada setiap daun pintu.",
+    "seo_alt": "Pintu kayu jati ukir klasik hijau tua dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Hijau Emas Sultan",
+    "seo_slug": "pintu-ukir-klasik-jati-hijau-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-671.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.3,
+    "from_cache": false
   }
 }
