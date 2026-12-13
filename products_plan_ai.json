@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T04:05:27",
-  "count": 1803,
+  "generated_at": "2026-12-13T04:10:56",
+  "count": 1805,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -45075,6 +45075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-659.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Elegan",
+      "sku": "SKF-WVPWL8",
+      "base_sku": "SKF-WVPWL8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Detail ukiran mahkota menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Dilengkapi panel vertikal dan aksen ukiran mahkota di bagian atas, sangat cocok untuk ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni klasik warna navy dengan ukiran mahkota emas",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Mahkota Sultan",
+      "seo_slug": "pintu-klasik-navy-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-660.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah, Finishing Solid Abu Taupe Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah, Finishing Solid Abu Taupe Elegan",
+      "sku": "SKF-33D3NC",
+      "base_sku": "SKF-33D3NC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Taupe, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco solid abu taupe, menampilkan sentuhan kemewahan ukiran klasik yang anggun.",
+      "extra": "Dilengkapi panel ukiran oval di bagian tengah atas dan aksen bingkai vertikal yang tegas, cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna abu taupe dengan ukiran oval mewah",
+      "seo_title": "Pintu Klasik Abu Taupe Kayu Mahoni Sultan",
+      "seo_slug": "pintu-ukir-klasik-abu-taupe-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-661.webp"
       ]
     }
   ]
