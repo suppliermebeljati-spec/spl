@@ -39158,5 +39158,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 71.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-630.webp::102508::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Tebal Motif Panel Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Matte",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan panel ukir elegan, menawarkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran timbul halus, memberikan kesan kokoh dan berkelas pada fasad ruangan.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel panel cokelat tua finishing natural",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-coklat",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-630.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 112.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-631.webp::86838::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy Modern Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Silver",
+    "style": "Klasik Modern",
+    "description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco navy elegan. Desain ukiran klasik berpadu sentuhan modern sangat cocok untuk ruang utama.",
+    "extra": "Pintu ganda dengan panel persegi panjang berbingkai, aksen ukiran floral di bagian tengah, dan hardware berwarna silver.",
+    "seo_alt": "Pintu ganda kayu mahoni navy blue ukir klasik modern dengan aksen silver",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-navy-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-631.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.1,
+    "from_cache": false
   }
 }
