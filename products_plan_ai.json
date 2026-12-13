@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:25:28",
-  "count": 2061,
+  "generated_at": "2026-12-13T16:30:55",
+  "count": 2063,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -51525,6 +51525,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-917.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "sku": "SKF-ZTR78S",
+      "base_sku": "SKF-ZTR78S",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco hijau tua menampilkan kesan kemewahan klasik pada hunian Anda. Desain ukiran elegan siap mempercantik ruang utama.",
+      "extra": "Pintu ganda dengan panel persegi berbingkai, aksen ukiran detail di bagian tengah, dan hardware kuningan.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing hijau tua dengan ukiran mewah untuk ruang tamu utama",
+      "seo_title": "Pintu Klasik Mahoni Hijau Tua Ukir Mewah Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-hijau-tua-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-918.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Jati",
+      "base_title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Jati",
+      "sku": "SKF-WKS8DH",
+      "base_sku": "SKF-WKS8DH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Tua, Aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati mewah dengan finishing cat duco hijau tua. Desain panel klasik ini menampilkan kesan elegan pada ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel berbingkai tegas, memberikan kesan megah dan kokoh. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati klasik warna hijau tua dengan panel ukiran mewah dan aksen emas",
+      "seo_title": "Pintu Klasik Hijau Jati Mewah Sultan Furniture",
+      "seo_slug": "pintu-klasik-hijau-jati-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-919.webp"
       ]
     }
   ]
