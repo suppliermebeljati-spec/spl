@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T03:10:44",
-  "count": 1783,
+  "generated_at": "2026-12-13T03:16:23",
+  "count": 1785,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -44575,6 +44575,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-639.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "sku": "SKF-YR4NJY",
+      "base_sku": "SKF-YR4NJY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Abu-abu Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco ivory, menampilkan sentuhan elegan dan kemegahan klasik untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran detail di bagian atas, memberikan kesan megah dan berkelas pada setiap ruangan.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel elegan",
+      "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-640.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Dove Grey Elegan",
+      "sku": "SKF-MCMGCQ",
+      "base_sku": "SKF-MCMGCQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dove Grey dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco abu-abu lembut, menampilkan kemewahan ukiran klasik dan sentuhan elegan untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran dekoratif di bagian atas, memberikan kesan megah dan berkelas pada interior rumah.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna abu-abu dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Dove Grey Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-dove-grey",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-641.webp"
       ]
     }
   ]
