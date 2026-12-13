@@ -38938,5 +38938,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 80.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-620.webp::122408::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Sage, Desain Mewah Kayu Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Solid",
+    "color": "Hijau Sage & Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing cat duco hijau sage. Desain ukiran panel menampilkan kesan elegan pada ruang utama Anda.",
+    "extra": "Pintu memiliki panel persegi panjang berukir timbul, memberikan kesan megah dan kokoh. Cocok untuk ruang tamu utama atau ruang keluarga premium.",
+    "seo_alt": "Pintu ganda ukir klasik warna hijau sage dari Kayu Mahoni dengan finishing duco mewah",
+    "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-hijau-sage-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-620.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 69.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-621.webp::87744::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Klasik Ukir Panel Horizontal Motif Modern Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati kokoh dengan panel horizontal dan aksen ukiran melingkar elegan. menampilkan kesan kemewahan alami pada ruang utama Anda.",
+    "extra": "Desain panel terbagi dua dengan aksen kisi-kisi melingkar pada setiap daun pintu, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati klasik dengan panel horizontal dan ukiran melingkar cokelat tua",
+    "seo_title": "Pintu Jati Klasik Panel Horizontal Ukir Melingkar",
+    "seo_slug": "pintu-jati-klasik-panel-horizontal-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-621.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.4,
+    "from_cache": false
   }
 }
