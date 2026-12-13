@@ -47430,5 +47430,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1006.webp::105278::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Motif Floral Emas",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco & Gold Leaf",
+    "color": "Beige, Emas, Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing duco dan aksen emas mewah. Cocok mempercantik ruang utama bernuansa elegan.",
+    "extra": "Memiliki panel ukiran floral vertikal yang detail, bingkai tebal, dan kesan sangat formal untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco beige dengan aksen ukiran emas mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Emas Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1006.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1007.webp::93516::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Mewah Motif Panel Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Mewah",
+    "description": "Pintu ukir jati premium ini menampilkan panel elegan dengan finishing natural yang menonjolkan serat kayu asli Jepara.",
+    "extra": "Desain panel vertikal dengan ukiran minimalis di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Panel Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1007.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.3,
+    "from_cache": false
   }
 }
