@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T06:17:26",
-  "count": 1851,
+  "generated_at": "2026-12-13T06:32:47",
+  "count": 1853,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -46275,6 +46275,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-707.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "sku": "SKF-6LCYFJ",
+      "base_sku": "SKF-6LCYFJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Muda & Putih",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati ukir dengan panel kaca menampilkan kesan kemewahan klasik pada hunian Anda. Desain elegan ini sangat cocok untuk ruang utama.",
+      "extra": "Pintu ganda dengan bingkai kayu jati solid dan panel kaca transparan, menampilkan ukiran halus pada bagian atas.",
+      "seo_alt": "Pintu ganda ukir kayu jati finishing natural dengan panel kaca untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Panel Kaca Natural",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-708.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Ivory Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Ivory Elegan",
+      "sku": "SKF-L93NFD",
+      "base_sku": "SKF-L93NFD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco ivory, menawarkan sentuhan elegan dan megah untuk ruang utama Anda.",
+      "extra": "Desain panel kaca grid yang terbagi rapi, memberikan kesan lapang sekaligus mempertahankan kemewahan ukiran halus.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing duco ivory dengan panel kaca grid",
+      "seo_title": "Pintu Klasik Mahoni Duco Ivory Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-709.webp"
       ]
     }
   ]
