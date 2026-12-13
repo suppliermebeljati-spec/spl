@@ -40962,5 +40962,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 45.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-712.webp::80732::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Krem",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco ivory. Desain klasik Eropa ini menampilkan kesan elegan pada setiap ruangan.",
+    "extra": "Pintu memiliki panel kaca transparan di bagian tengah, dikombinasikan dengan bingkai kayu solid berwarna ivory.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing duco ivory dengan panel kaca",
+    "seo_title": "Pintu Klasik Mahoni Ivory Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-712.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-713.webp::75316::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Krem",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemegahan ukiran klasik yang anggun untuk ruang utama Anda.",
+    "extra": "Desain panel kaca besar dengan bingkai solid, memberikan kesan lapang dan elegan pada area masuk utama.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing duco ivory dengan panel kaca besar",
+    "seo_title": "Pintu Klasik Mahoni Duco Ivory Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-713.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.3,
+    "from_cache": false
   }
 }
