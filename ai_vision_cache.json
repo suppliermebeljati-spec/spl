@@ -45890,5 +45890,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-936.webp::102160::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Sage Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco",
+    "color": "Hijau Sage & Cokelat",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati ukir dengan sentuhan warna hijau sage elegan. Desain klasik mewah ini memperkaya nuansa interior rumah Anda.",
+    "extra": "Dilengkapi panel ukiran geometris di bagian tengah, memberikan kesan megah dan berkelas pada setiap ruangan.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna hijau sage dengan panel dekoratif mewah",
+    "seo_title": "Pintu Ukir Kayu Jati Hijau Sage Klasik Sultan",
+    "seo_slug": "pintu-ukir-kayu-jati-hijau-sage-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-936.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 71.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-937.webp::124994::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid dengan Aksen Emas",
+    "color": "Hijau Tua, Emas, dan Hitam",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu kayu Mahoni dengan ukiran mewah dan finishing duco hijau tua. Desainnya memancarkan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Pintu memiliki panel ukiran detail berwarna emas, menampilkan kesan kemewahan Eropa yang kental. Cocok untuk ruang tamu atau kamar utama.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Ukir Hijau Emas Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hijau-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "SUL",
+    "source_image": "pintu-ukir-klasik-937.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.3,
+    "from_cache": false
   }
 }
