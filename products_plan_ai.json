@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T06:59:59",
-  "count": 1863,
+  "generated_at": "2026-12-13T07:06:10",
+  "count": 1865,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -46575,6 +46575,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-719.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Biru Tua Motif Floral Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Biru Tua Motif Floral Elegan",
+      "sku": "SKF-QVTRCE",
+      "base_sku": "SKF-QVTRCE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru tua mewah, menampilkan ukiran floral detail emas yang sangat elegan untuk ruang utama.",
+      "extra": "Pintu memiliki panel tengah berukir motif floral simetris dan aksen bingkai emas yang menonjolkan kemewahan desain klasik.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna biru tua dengan aksen emas motif floral mewah",
+      "seo_title": "Pintu Klasik Biru Tua Ukir Mahoni Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-biru-mahoni-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-720.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Finishing Natural Rustic Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Finishing Natural Rustic Elegan",
+      "sku": "SKF-EZSAZD",
+      "base_sku": "SKF-EZSAZD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Muda Natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan desain panel elegan, menampilkan sentuhan ukiran klasik yang menyatu sempurna dengan nuansa modern minimalis.",
+      "extra": "Desain pintu ganda dengan panel berbingkai tegas, memberikan kesan megah namun tetap hangat untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern finishing natural rustic",
+      "seo_title": "Pintu Jati Klasik Modern Finishing Natural",
+      "seo_slug": "pintu-jati-klasik-modern-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-721.webp"
       ]
     }
   ]
