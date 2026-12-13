@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:17:33",
-  "count": 1869,
+  "generated_at": "2026-12-13T07:22:35",
+  "count": 1871,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -46725,6 +46725,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-725.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Gelap Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Gelap Mewah",
+      "sku": "SKF-4EZYBX",
+      "base_sku": "SKF-4EZYBX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda ukir megah dari Kayu Jati, menampilkan detail ukiran klasik dengan aksen kaca patri elegan untuk kesan mewah.",
+      "extra": "Pintu terdiri dari dua panel dengan panel kaca berukir di bagian tengah, sangat cocok untuk ruang tamu utama atau lobi hotel.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati warna cokelat tua dengan panel kaca berukir mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-726.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jati, Finishing Cokelat Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Jati, Finishing Cokelat Gelap Elegan",
+      "sku": "SKF-HRY6JU",
+      "base_sku": "SKF-HRY6JU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Doff/Semi-Gloss",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda ukir mewah dari Kayu Jati, menampilkan detail panel kaca dan ukiran klasik yang megah untuk ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua daun pintu dengan panel kaca berukir dan aksen kuningan pada gagang pintu.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati warna cokelat gelap dengan panel kaca mewah",
+      "seo_title": "Pintu Ukir Klasik Jati Cokelat Gelap Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-jati-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-727.webp"
       ]
     }
   ]
