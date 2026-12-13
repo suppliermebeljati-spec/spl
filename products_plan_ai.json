@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:01:42",
-  "count": 2053,
+  "generated_at": "2026-12-13T16:07:07",
+  "count": 2055,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -51325,6 +51325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-909.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara Kayu Mahoni Finishing Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara Kayu Mahoni Finishing Emas",
+      "sku": "SKF-BCR7G9",
+      "base_sku": "SKF-BCR7G9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco & Gold Leaf",
+      "color": "Hijau Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Cocok mempercantik ruang utama dengan aura elegan.",
+      "extra": "Dilengkapi panel kaca di bagian tengah dan ukiran bingkai vertikal yang detail.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Hijau Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-910.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mewah Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Hijau Sage, Detail Ukiran Mewah Kayu Mahoni",
+      "sku": "SKF-UNULZZ",
+      "base_sku": "SKF-UNULZZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Sage & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau sage elegan. Ukiran emas mewah menampilkan kesan kemegahan klasik pada ruangan Anda.",
+      "extra": "Pintu ganda dengan panel vertikal, aksen ukiran relief berwarna emas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau sage dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Hijau Sage Ukir Mahoni Sultan",
+      "seo_slug": "pintu-ukir-klasik-hijau-sage-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-911.webp"
       ]
     }
   ]
