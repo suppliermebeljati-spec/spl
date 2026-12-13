@@ -48090,5 +48090,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 63.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1036.webp::125852::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara, Finishing Gold, Detail Mahkota Megah",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Krem dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni mewah dengan ukiran detail dan sentuhan gold leaf. Cocok mempercantik ruang utama dengan aura elegan.",
+    "extra": "Pintu ganda dengan panel ukiran simetris, bingkai tebal, dan aksen ornamen mahkota di bagian atas.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik mewah dengan finishing emas dan desain Eropa",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "175000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1036.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1037.webp::99046::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Modern Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan desain panel modern dan ukiran elegan. menampilkan kesan kemewahan klasik pada setiap ruangan.",
+    "extra": "Memiliki dua panel utama dengan motif melingkar geometris yang memberikan kesan megah dan kokoh.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua dan desain panel modern",
+    "seo_title": "Pintu Jati Klasik Panel Modern Sultan Furniture",
+    "seo_slug": "pintu-jati-ukir-klasik-panel-modern",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1037.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 48.5,
+    "from_cache": false
   }
 }
