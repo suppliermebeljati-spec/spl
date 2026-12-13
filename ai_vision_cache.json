@@ -39510,5 +39510,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 67.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-646.webp::77400::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemewahan ukiran klasik untuk ruang utama Anda.",
+    "extra": "Desain panel kaca berbingkai, ukiran halus pada bagian bawah, sangat cocok untuk ruang tamu utama bergaya mewah.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing ivory dengan panel kaca mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-646.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 112.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-647.webp::86162::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Hitam, Desain Elegan Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco hitam pekat, menampilkan sentuhan elegan untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel kaca transparan dan ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu formal.",
+    "seo_alt": "Pintu ganda kayu mahoni hitam dengan ukiran mahkota dan panel kaca gaya klasik",
+    "seo_title": "Pintu Klasik Hitam Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-mewah-hitam-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-647.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.0,
+    "from_cache": false
   }
 }
