@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:38:36",
-  "count": 2189,
+  "generated_at": "2026-12-13T22:45:01",
+  "count": 2191,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -54725,6 +54725,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1045.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+      "sku": "SKF-7XFDS8",
+      "base_sku": "SKF-7XFDS8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco abu muda, menampilkan sentuhan elegan untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan berkelas pada interior.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco abu muda dengan panel ukiran mewah",
+      "seo_title": "Pintu Klasik Mahoni Duco Abu Muda Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-duco-abu-muda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1046.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Mahoni Ukir Mewah Finishing Gold Champagne",
+      "base_title": "Lemari Pakaian Klasik Mahoni Ukir Mewah Finishing Gold Champagne",
+      "sku": "SKF-8W22XB",
+      "base_sku": "SKF-8W22XB",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Champagne dengan aksen Gold Leaf",
+      "color": "Ivory Champagne dan Emas",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni, menampilkan ukiran elegan dan finishing duco champagne yang anggun. Cocok mempercantik ruang tidur utama Anda.",
+      "extra": "Lemari tinggi dengan panel pintu berukir detail, dilengkapi dengan aksen kuningan mewah pada bagian atas dan tengah.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing champagne dengan ukiran mewah dan aksen emas",
+      "seo_title": "Lemari Pakaian Klasik Mahoni Ukir Gold Champagne Sultan Klasik",
+      "seo_slug": "lemari-pakaian-klasik-mahoni-champagne-ukir",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "142500000",
+      "image_files": [
+        "pintu-ukir-klasik-1047.webp"
       ]
     }
   ]

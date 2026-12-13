@@ -48310,5 +48310,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1046.webp::94436::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco abu muda, menampilkan sentuhan elegan untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan berkelas pada interior.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco abu muda dengan panel ukiran mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Abu Muda Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-duco-abu-muda",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1046.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 107.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1047.webp::118708::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Mahoni Ukir Mewah Finishing Gold Champagne",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Champagne dengan aksen Gold Leaf",
+    "color": "Ivory Champagne dan Emas",
+    "style": "Klasik Eropa Mewah",
+    "description": "Lemari pakaian mewah dari Kayu Mahoni, menampilkan ukiran elegan dan finishing duco champagne yang anggun. Cocok mempercantik ruang tidur utama Anda.",
+    "extra": "Lemari tinggi dengan panel pintu berukir detail, dilengkapi dengan aksen kuningan mewah pada bagian atas dan tengah.",
+    "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing champagne dengan ukiran mewah dan aksen emas",
+    "seo_title": "Lemari Pakaian Klasik Mahoni Ukir Gold Champagne Sultan Klasik",
+    "seo_slug": "lemari-pakaian-klasik-mahoni-champagne-ukir",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "142500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1047.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 92.6,
+    "from_cache": false
   }
 }
