@@ -43382,5 +43382,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 84.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-822.webp::94694::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Sage Mewah, Finishing Duco Solid Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau sage elegan, menampilkan sentuhan ukiran klasik mewah untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel tengah berukir floral timbul dan aksen bingkai emas, sangat cocok untuk ruang tamu formal.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau sage dengan ukiran floral emas mewah",
+    "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-klasik-hijau-sage-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-822.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-823.webp::97130::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Sage",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco hijau sage. Desain klasik Eropa ini menampilkan kesan kemewahan elegan pada interior Anda.",
+    "extra": "Dilengkapi ukiran relief detail dan aksen bingkai emas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau sage dengan aksen emas",
+    "seo_title": "Pintu Ukir Klasik Kayu Mahoni Hijau Sage Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hijau-sage",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-823.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.8,
+    "from_cache": false
   }
 }
