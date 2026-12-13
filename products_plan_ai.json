@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T00:35:06",
-  "count": 1729,
+  "generated_at": "2026-12-13T00:41:08",
+  "count": 1731,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -43180,8 +43180,8 @@
     {
       "title": "Pintu Ukir Klasik Mewah Maroon, Detail Ukiran Emas Elegan",
       "base_title": "Pintu Ukir Klasik Mewah Maroon, Detail Ukiran Emas Elegan",
-      "sku": "SKF-S7UUPC",
-      "base_sku": "SKF-S7UUPC",
+      "sku": "SKF-64RKHE",
+      "base_sku": "SKF-64RKHE",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Mahoni",
@@ -43205,8 +43205,8 @@
     {
       "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Maroon Elegan",
       "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Maroon Elegan",
-      "sku": "SKF-CU597C",
-      "base_sku": "SKF-CU597C",
+      "sku": "SKF-YE6NMC",
+      "base_sku": "SKF-YE6NMC",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Mahoni",
@@ -43225,6 +43225,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-585.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Antique Gold",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Antique Gold",
+      "sku": "SKF-FKNGVL",
+      "base_sku": "SKF-FKNGVL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Antique Gold",
+      "color": "Cokelat Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni mewah dengan ukiran detail elegan, menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran floral simetris, memberikan kesan megah dan kokoh, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing antique gold, desain mewah untuk ruang tamu",
+      "seo_title": "Pintu Ukir Klasik Kayu Mahoni Antique Gold Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-antique-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-586.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Berlapis Finishing Cokelat",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Panel Berlapis Finishing Cokelat",
+      "sku": "SKF-FQ5NY6",
+      "base_sku": "SKF-FQ5NY6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan panel melingkar elegan, menawarkan kemewahan abadi untuk ruang utama Anda. Desain kokoh dan detail ukiran halus.",
+      "extra": "Pintu ganda dengan panel tengah berbentuk lingkaran, finishing cokelat tua yang menonjolkan serat alami kayu jati.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel melingkar finishing cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Panel Lingkaran Cokelat",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-lingkaran",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-587.webp"
       ]
     }
   ]
