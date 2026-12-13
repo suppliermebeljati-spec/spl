@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:11:36",
-  "count": 1867,
+  "generated_at": "2026-12-13T07:17:33",
+  "count": 1869,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -46675,6 +46675,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-723.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Finishing Cokelat Gelap Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Finishing Cokelat Gelap Elegan",
+      "sku": "SKF-PTQUEQ",
+      "base_sku": "SKF-PTQUEQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain panel vertikal dan aksen ukiran elegan. menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Pintu ganda dengan panel bergaris horizontal dan detail ukiran mahkota di bagian atas. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati klasik modern cokelat gelap dengan panel vertikal dan ukiran mahkota",
+      "seo_title": "Pintu Jati Klasik Cokelat Gelap Panel Vertikal",
+      "seo_slug": "pintu-jati-klasik-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-724.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Cokelat Tua Motif Panel Modern Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Cokelat Tua Motif Panel Modern Mewah",
+      "sku": "SKF-YYH95L",
+      "base_sku": "SKF-YYH95L",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati kokoh dengan panel vertikal dan aksen melingkar elegan. Desainnya memadukan kemewahan klasik dengan sentuhan modern minimalis.",
+      "extra": "Pintu ganda dengan finishing cokelat tua solid, menampilkan panel bertekstur dan detail ukiran minimalis pada bagian tengah.",
+      "seo_alt": "Pintu kayu jati klasik cokelat tua dengan panel melingkar modern",
+      "seo_title": "Pintu Jati Klasik Cokelat Tua Panel Melingkar",
+      "seo_slug": "pintu-jati-klasik-coklat-tua-panel",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-725.webp"
       ]
     }
   ]
