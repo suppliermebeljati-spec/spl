@@ -45802,5 +45802,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-932.webp::122478::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Leaf Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Beige Champagne & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan aksen ukiran emas, menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ornamen melingkar berukir, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing gold leaf warna champagne",
+    "seo_title": "Pintu Klasik Mahoni Gold Leaf Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-932.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-933.webp::107766::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Ungu Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ungu Tua, Emas, Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu mahoni ukir mewah dengan finishing duco ungu tua, memancarkan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran detail berwarna emas dan bingkai solid, sangat cocok untuk ruang tamu utama atau kantor mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna ungu tua dengan aksen emas finishing duco",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ungu Duco Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ungu-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-933.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.3,
+    "from_cache": false
   }
 }
