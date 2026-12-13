@@ -45758,5 +45758,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 89.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-930.webp::108870::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir mewah dengan motif floral klasik, menampilkan kesan elegan pada setiap ruangan hunian Anda.",
+    "extra": "Pintu panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ukir klasik kayu jati warna cokelat madu dengan motif floral mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Floral Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-floral",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJK",
+    "source_image": "pintu-ukir-klasik-930.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-931.webp::103574::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Dusty Pink dengan Aksen Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Dusty Pink dengan aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco dusty pink. Desain ukiran elegan dan sentuhan emas menciptakan kemewahan abadi.",
+    "extra": "Dilengkapi panel ukiran timbul dan bingkai dekoratif berwarna emas, sangat cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna dusty pink dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Mahoni Dusty Pink Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-dusty-pink-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-931.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.8,
+    "from_cache": false
   }
 }

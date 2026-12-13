@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:01:13",
-  "count": 2073,
+  "generated_at": "2026-12-13T17:07:08",
+  "count": 2075,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -51825,6 +51825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-929.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Floral Mewah",
+      "sku": "SKF-RZEGNE",
+      "base_sku": "SKF-RZEGNE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir mewah dengan motif floral klasik, menampilkan kesan elegan pada setiap ruangan hunian Anda.",
+      "extra": "Pintu panel ganda dengan ukiran relief mendalam, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ukir klasik kayu jati warna cokelat madu dengan motif floral mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Floral Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-floral",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-930.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Dusty Pink dengan Aksen Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Dusty Pink dengan Aksen Emas Elegan",
+      "sku": "SKF-A8NDSU",
+      "base_sku": "SKF-A8NDSU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Pink dengan aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco dusty pink. Desain ukiran elegan dan sentuhan emas menciptakan kemewahan abadi.",
+      "extra": "Dilengkapi panel ukiran timbul dan bingkai dekoratif berwarna emas, sangat cocok untuk ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna dusty pink dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Dusty Pink Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-dusty-pink-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-931.webp"
       ]
     }
   ]
