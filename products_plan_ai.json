@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T02:58:26",
-  "count": 1779,
+  "generated_at": "2026-12-13T03:04:31",
+  "count": 1781,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -44475,6 +44475,56 @@
       "price": "125000000",
       "image_files": [
         "pintu-ukir-klasik-635.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Mewah, Detail Berlapis Kayu Jati",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Mewah, Detail Berlapis Kayu Jati",
+      "sku": "SKF-ZFAE33",
+      "base_sku": "SKF-ZFAE33",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Solid",
+      "color": "Merah Maroon",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing cat merah maroon elegan, menampilkan ukiran panel berlapis yang mewah untuk ruang utama Anda.",
+      "extra": "Desain panel berlapis berbentuk berlian pada setiap daun pintu, dilengkapi dengan hardware kuningan antik.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna merah maroon dengan panel berlapis mewah",
+      "seo_title": "Pintu Jati Klasik Merah Maroon Ukir Mewah",
+      "seo_slug": "pintu-jati-klasik-merah-maroon-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-636.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Silver Elegance",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Silver Elegance",
+      "sku": "SKF-WLCMWX",
+      "base_sku": "SKF-WLCMWX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Silver",
+      "color": "Abu-abu Muda & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco silver elegan. Desain ukiran klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi dengan panel vertikal dan aksen ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau lobi hotel.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing silver dengan aksen mahkota",
+      "seo_title": "Pintu Klasik Mahoni Silver Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-silver",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-637.webp"
       ]
     }
   ]
