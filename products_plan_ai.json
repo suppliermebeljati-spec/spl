@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:51:51",
-  "count": 2131,
+  "generated_at": "2026-12-13T19:57:17",
+  "count": 2133,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -53275,6 +53275,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-987.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+      "sku": "SKF-46BNGN",
+      "base_sku": "SKF-46BNGN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid & Gold Leaf",
+      "color": "Hitam, Emas, dan Cokelat Tua",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan aksen emas mewah. Desain klasik Eropa ini menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Bingkai pintu berpanel vertikal dengan ornamen ukiran mahkota dan motif floral emas di bagian tengah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik hitam dengan aksen emas mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Mahoni Ukir Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-988.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Mewah, Finishing Cokelat Madu Elegan",
+      "base_title": "Pintu Ukir Klasik Jepara Mewah, Finishing Cokelat Madu Elegan",
+      "sku": "SKF-BYXXG3",
+      "base_sku": "SKF-BYXXG3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Doff",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir jati mewah ini menampilkan detail ukiran klasik yang kaya, menampilkan kesan kemegahan elegan pada interior rumah Anda.",
+      "extra": "Desain panel ganda dengan ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan detail mahkota mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Cokelat Madu Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-989.webp"
       ]
     }
   ]
