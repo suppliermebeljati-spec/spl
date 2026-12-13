@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:57:56",
-  "count": 1717,
+  "generated_at": "2026-12-13T00:03:29",
+  "count": 1719,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -42925,6 +42925,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-573.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "sku": "SKF-PMFQMA",
+      "base_sku": "SKF-PMFQMA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco ivory, menampilkan detail ukiran elegan untuk sentuhan kemegahan ruang Anda.",
+      "extra": "Pintu panel dengan bingkai tebal, ukiran floral halus pada panel tengah, cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel dekoratif mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Mahoni Finishing Ivory Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-574.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Floral Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Floral Elegan",
+      "sku": "SKF-F6AL55",
+      "base_sku": "SKF-F6AL55",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural dan Duco",
+      "color": "Cokelat Madu dan Putih Gading",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ukir jati premium dengan sentuhan panel putih elegan. Desain klasik mewah ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Memiliki ukiran floral timbul yang detail pada panel tengah, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ukir kayu jati klasik dengan panel putih gading dan ukiran floral mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Floral Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-floral-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-575.webp"
       ]
     }
   ]

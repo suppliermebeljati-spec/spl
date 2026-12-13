@@ -37926,5 +37926,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 80.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-574.webp::90086::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco ivory, menampilkan detail ukiran elegan untuk sentuhan kemegahan ruang Anda.",
+    "extra": "Pintu panel dengan bingkai tebal, ukiran floral halus pada panel tengah, cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel dekoratif mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Mahoni Finishing Ivory Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-574.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 114.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-575.webp::83876::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Floral Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dan Duco",
+    "color": "Cokelat Madu dan Putih Gading",
+    "style": "Klasik Mewah",
+    "description": "Pintu ukir jati premium dengan sentuhan panel putih elegan. Desain klasik mewah ini memperkaya kemewahan interior rumah Anda.",
+    "extra": "Memiliki ukiran floral timbul yang detail pada panel tengah, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ukir kayu jati klasik dengan panel putih gading dan ukiran floral mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Floral Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-floral-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-575.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.8,
+    "from_cache": false
   }
 }
