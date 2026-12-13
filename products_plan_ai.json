@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:28:09",
-  "count": 2103,
+  "generated_at": "2026-12-13T18:34:36",
+  "count": 2105,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -52575,6 +52575,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-959.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Gebyok",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Gebyok",
+      "sku": "SKF-FW2Y96",
+      "base_sku": "SKF-FW2Y96",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir dengan desain klasik mewah, menampilkan serat alami kayu jati yang elegan dan kokoh untuk kemewahan hunian Anda.",
+      "extra": "Memiliki panel ukiran detail di bagian tengah, memberikan kesan megah dan berwibawa pada setiap ruangan.",
+      "seo_alt": "Pintu ukir kayu jati klasik warna cokelat madu dengan motif ukiran tradisional Jepara",
+      "seo_title": "Pintu Ukir Jati Klasik Mewah Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-960.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Mahkota Ukiran Tebal",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Mahkota Ukiran Tebal",
+      "sku": "SKF-42AZ7H",
+      "base_sku": "SKF-42AZ7H",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu jati ukir megah dengan desain mahkota elegan, menampilkan kekayaan serat kayu alami dan detail ukiran mendalam.",
+      "extra": "Ukiran panel vertikal dengan ornamen mahkota di bagian atas, sangat cocok untuk pintu utama ruang tamu mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat tua",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Mahkota Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-961.webp"
       ]
     }
   ]
