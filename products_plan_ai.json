@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T03:37:59",
-  "count": 1793,
+  "generated_at": "2026-12-13T03:42:27",
+  "count": 1795,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -44825,6 +44825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-649.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Champagne Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Champagne Emas",
+      "sku": "SKF-XHFXM7",
+      "base_sku": "SKF-XHFXM7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Champagne dengan Aksen Emas",
+      "color": "Abu-abu Muda, Champagne, dan Emas",
+      "style": "Klasik Eropa Mewah",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni, menampilkan finishing duco champagne elegan berpadu aksen emas. Cocok mempercantik ruang tamu utama Anda.",
+      "extra": "Desain panel vertikal dengan ornamen ukiran melingkar di bagian atas setiap daun pintu, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing champagne dengan aksen kuningan emas",
+      "seo_title": "Pintu Klasik Mahoni Champagne Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-champagne-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-650.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Dove Grey Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Dove Grey Kayu Mahoni",
+      "sku": "SKF-CKRT7X",
+      "base_sku": "SKF-CKRT7X",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dove Grey dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco abu-abu lembut. Desain ukiran elegan menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Pintu memiliki panel vertikal dengan aksen ukiran timbul dan bingkai emas tipis. Cocok untuk ruang tamu utama atau area formal.",
+      "seo_alt": "Pintu ganda klasik mewah Kayu Mahoni finishing Dove Grey dengan ukiran emas",
+      "seo_title": "Pintu Klasik Mahoni Dove Grey Ukir Mewah",
+      "seo_slug": "pintu-klasik-mahoni-dove-grey-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-651.webp"
       ]
     }
   ]
