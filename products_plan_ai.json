@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T10:06:27",
-  "count": 1929,
+  "generated_at": "2026-12-13T10:12:09",
+  "count": 1931,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -48225,6 +48225,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-785.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Panel Solid Warna Navy Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Panel Solid Warna Navy Elegan",
+      "sku": "SKF-4JZ2FN",
+      "base_sku": "SKF-4JZ2FN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco navy pekat. Desain ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada ruangan.",
+      "extra": "Dilengkapi panel vertikal dan ornamen ukir bundar di bagian tengah atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik warna navy dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Mahkota Sultan",
+      "seo_slug": "pintu-klasik-navy-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-786.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Kayu Mahoni Finishing Dove Grey Ukiran Elegan",
+      "base_title": "Pintu Klasik Mewah Kayu Mahoni Finishing Dove Grey Ukiran Elegan",
+      "sku": "SKF-2N42N5",
+      "base_sku": "SKF-2N42N5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu Dove, Hitam, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco abu-abu elegan. Desain klasik Eropa ini menampilkan kesan megah pada ruang utama Anda.",
+      "extra": "Pintu memiliki panel vertikal dengan aksen ukiran halus dan gagang kuningan mewah. Cocok untuk ruang tamu atau ruang utama bergaya formal.",
+      "seo_alt": "Pintu ganda klasik Kayu Mahoni finishing abu-abu dengan ukiran elegan dan gagang kuningan",
+      "seo_title": "Pintu Klasik Kayu Mahoni Abu-abu Mewah Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-abu-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-787.webp"
       ]
     }
   ]
