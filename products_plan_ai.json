@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T14:30:58",
-  "count": 2021,
+  "generated_at": "2026-12-13T14:36:29",
+  "count": 2023,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -50525,6 +50525,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-877.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Sage, Desain Mewah Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Hijau Sage, Desain Mewah Kayu Mahoni Jepara",
+      "sku": "SKF-9MFS56",
+      "base_sku": "SKF-9MFS56",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Sage & Abu Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing Duco hijau sage. Desain klasik elegan ini memperkaya nuansa interior rumah Anda.",
+      "extra": "Pintu memiliki panel persegi panjang dengan ukiran halus dan bingkai tegas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ganda kayu mahoni finishing hijau sage gaya klasik mewah",
+      "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-sage-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-878.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Sage Kayu Mahoni Finishing Duco Mewah",
+      "base_title": "Pintu Ukir Klasik Hijau Sage Kayu Mahoni Finishing Duco Mewah",
+      "sku": "SKF-BP5SDJ",
+      "base_sku": "SKF-BP5SDJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco hijau sage elegan. Desain ukiran klasik menampilkan kesan kemegahan pada hunian Anda.",
+      "extra": "Pintu memiliki panel persegi panjang berbingkai, memberikan kesan kokoh dan anggun. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ganda ukir klasik warna hijau sage Kayu Mahoni finishing duco mewah",
+      "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Sultan",
+      "seo_slug": "pintu-ukir-klasik-hijau-sage-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-879.webp"
       ]
     }
   ]
