@@ -40170,5 +40170,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-676.webp::94276::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah dengan Kaca Jendela Besar",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mahoni mewah berfinishing duco hijau tua, menampilkan ukiran elegan dan aksen emas pada panel kaca.",
+    "extra": "Dilengkapi panel kaca berbingkai emas dan gagang kuningan, sangat cocok untuk pintu utama ruang tamu mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik warna hijau tua dengan ukiran emas dan panel kaca",
+    "seo_title": "Pintu Klasik Hijau Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-676.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-677.webp::99976::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Emas, Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain megah ini menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+    "extra": "Dilengkapi panel kaca besar dan ornamen ukiran emas di bagian atas, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing hijau tua dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Hijau Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hijau-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-677.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 50.4,
+    "from_cache": false
   }
 }
