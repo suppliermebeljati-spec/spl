@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T08:28:16",
-  "count": 1895,
+  "generated_at": "2026-12-13T08:33:33",
+  "count": 1897,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -47375,6 +47375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-751.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Hitam Modern dengan Jendela Kaca",
+      "base_title": "Pintu Ukir Klasik Mewah Hitam Modern dengan Jendela Kaca",
+      "sku": "SKF-E3G9TM",
+      "base_sku": "SKF-E3G9TM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam dengan aksen emas",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu utama elegan dari Kayu Mahoni dengan finishing duco hitam pekat. Desainnya memadukan kemewahan ukiran klasik dan sentuhan modern.",
+      "extra": "Memiliki panel kaca vertikal yang memberikan pencahayaan alami, cocok untuk ruang tamu utama atau lobi mewah.",
+      "seo_alt": "Pintu kayu mahoni hitam klasik dengan ukiran mahkota dan panel kaca",
+      "seo_title": "Pintu Klasik Hitam Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "pintu-ukir-klasik-hitam-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-752.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "sku": "SKF-6YVGEZ",
+      "base_sku": "SKF-6YVGEZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco champagne, menampilkan kemegahan ukiran klasik untuk ruang utama Anda.",
+      "extra": "Desain panel kaca grid yang elegan, memberikan kesan lapang sekaligus mempertahankan nuansa kemewahan tradisional.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing champagne dengan panel kaca grid",
+      "seo_title": "Pintu Klasik Kayu Mahoni Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-753.webp"
       ]
     }
   ]
