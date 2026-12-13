@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:46:01",
-  "count": 2129,
+  "generated_at": "2026-12-13T19:51:51",
+  "count": 2131,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -53225,6 +53225,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-985.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegan",
+      "sku": "SKF-67ZYN4",
+      "base_sku": "SKF-67ZYN4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Beige, Gold, Cream",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan sentuhan finishing emas elegan. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran timbul di bagian tengah, memberikan kesan megah dan berkelas tinggi.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni dengan finishing gold leaf elegan",
+      "seo_title": "Pintu Ukir Mahoni Klasik Gold Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-ukir-klasik-986.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Abu Muda Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Abu Muda Mewah",
+      "sku": "SKF-3CSTPD",
+      "base_sku": "SKF-3CSTPD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Abu Muda, Silver",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati elegan dengan finishing duco abu muda, memadukan kemewahan ukiran klasik dan sentuhan modern minimalis.",
+      "extra": "Desain panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing abu muda dengan panel modern",
+      "seo_title": "Pintu Jati Klasik Abu Muda Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-abu-muda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-987.webp"
       ]
     }
   ]
