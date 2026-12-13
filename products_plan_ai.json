@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T01:40:46",
-  "count": 1751,
+  "generated_at": "2026-12-13T01:46:39",
+  "count": 1753,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -43775,6 +43775,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-607.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Putih, Desain Panel Kaca Jati Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Putih, Desain Panel Kaca Jati Elegan",
+      "sku": "SKF-Z4TXFL",
+      "base_sku": "SKF-Z4TXFL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco putih, menampilkan panel kaca berukir elegan untuk sentuhan kemewahan ruang utama.",
+      "extra": "Desain pintu ganda dengan bingkai tebal, panel kaca bertekstur, dan aksen ukiran halus pada bagian atas.",
+      "seo_alt": "Pintu ganda klasik putih Kayu Mahoni dengan panel kaca ukir untuk ruang tamu mewah",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Panel Kaca Sultan",
+      "seo_slug": "pintu-klasik-putih-kayu-mahoni-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-608.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Gebyok Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Gebyok Elegan",
+      "sku": "SKF-7HGS2A",
+      "base_sku": "SKF-7HGS2A",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik elegan, menampilkan detail ukiran gebyok yang mewah untuk kemewahan hunian Anda.",
+      "extra": "Pintu ganda dengan panel kaca berbingkai ukiran, memberikan kesan anggun dan megah pada area masuk utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan panel kaca dan finishing cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-609.webp"
       ]
     }
   ]
