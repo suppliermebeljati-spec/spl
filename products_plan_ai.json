@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T01:26:26",
-  "count": 1747,
+  "generated_at": "2026-12-13T01:32:52",
+  "count": 1749,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -43675,6 +43675,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-603.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Putih, Desain Panel Berlapis Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Putih, Desain Panel Berlapis Kayu Mahoni",
+      "sku": "SKF-BGNBF5",
+      "base_sku": "SKF-BGNBF5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih dengan aksen abu-abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda elegan dari Kayu Mahoni dengan finishing duco putih bersih. Desain panel kaca berukir menampilkan kesan kemewahan klasik.",
+      "extra": "Memiliki panel kaca berbingkai kisi-kisi dan ukiran relief pada bagian bawah, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda klasik putih Kayu Mahoni dengan panel kaca kisi-kisi dan ukiran mewah",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-putih-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-604.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Biru Dongker Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Biru Dongker Elegan",
+      "sku": "SKF-7TU5J2",
+      "base_sku": "SKF-7TU5J2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Dongker & Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco biru dongker. Desain ukiran elegan ini memperkuat nuansa kemegahan ruang utama Anda.",
+      "extra": "Pintu memiliki panel persegi panjang dengan aksen ukiran timbul di bagian atas setiap daun pintu. Cocok untuk ruang tamu utama atau ruang keluarga premium.",
+      "seo_alt": "Pintu ganda klasik Kayu Mahoni finishing biru dongker dengan ukiran mewah",
+      "seo_title": "Pintu Klasik Mahoni Biru Dongker Ukir Mewah",
+      "seo_slug": "pintu-klasik-mahoni-biru-dongker-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-605.webp"
       ]
     }
   ]
