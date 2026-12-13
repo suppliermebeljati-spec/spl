@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T00:58:18",
-  "count": 1737,
+  "generated_at": "2026-12-13T01:03:48",
+  "count": 1739,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -43425,6 +43425,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-593.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Putih, Sentuhan Elegan Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Putih, Sentuhan Elegan Mahoni Jepara",
+      "sku": "SKF-Y3C9QN",
+      "base_sku": "SKF-Y3C9QN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco putih mewah, menampilkan ukiran elegan dan sentuhan emas yang sempurna untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran floral halus, dilengkapi gagang kuningan antik, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik putih dengan ukiran emas mewah untuk ruang tamu",
+      "seo_title": "Pintu Klasik Putih Mahoni Ukir Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-putih-mahoni-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-594.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Ivory dengan Detil Mahkota Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Ivory dengan Detil Mahkota Emas",
+      "sku": "SKF-7RSH4V",
+      "base_sku": "SKF-7RSH4V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan, diperkaya ukiran klasik dan aksen emas mewah.",
+      "extra": "Memiliki desain panel vertikal ganda, dilengkapi dengan ornamen mahkota di bagian atas dan handle kuningan.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing ivory dengan ukiran mahkota emas",
+      "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mahkota Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-ivory-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-595.webp"
       ]
     }
   ]
