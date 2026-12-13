@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:23:47",
-  "count": 2081,
+  "generated_at": "2026-12-13T17:29:37",
+  "count": 2083,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -52025,6 +52025,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-937.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Gold, Elegan untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Gold, Elegan untuk Ruang Utama",
+      "sku": "SKF-SK69J8",
+      "base_sku": "SKF-SK69J8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Krem Champagne & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan sentuhan ukiran elegan dan finishing gold leaf. Cocok mempercantik pintu utama rumah Anda.",
+      "extra": "Desain panel ganda dengan ukiran floral halus, dilengkapi dengan aksen kuningan mewah. Memberikan kesan megah pada area masuk.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing gold leaf elegan",
+      "seo_title": "Pintu Klasik Mahoni Gold Leaf Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-938.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Ungu Tua Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Ungu Tua Motif Mahkota Elegan",
+      "sku": "SKF-AD6FBU",
+      "base_sku": "SKF-AD6FBU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ungu Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco ungu tua mewah, menampilkan ukiran mahkota dan aksen emas yang sangat elegan.",
+      "extra": "Dilengkapi panel tengah berukir detail, bingkai tebal, dan memberikan kesan megah untuk ruang utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna ungu tua dengan ukiran mahkota dan aksen emas mewah",
+      "seo_title": "Pintu Klasik Ungu Mahoni Ukir Mahkota Sultan",
+      "seo_slug": "pintu-ukir-klasik-ungu-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-939.webp"
       ]
     }
   ]
