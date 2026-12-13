@@ -43910,5 +43910,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 96.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-846.webp::117580::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua, Elegan Mewah Gaya Eropa",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hijau tua. Desain ukiran elegan menampilkan kesan kemegahan pada interior rumah Anda.",
+    "extra": "Pintu panel ganda dengan aksen ukiran vertikal detail dan bingkai berwarna emas.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Hijau Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-hijau-mahoni-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-846.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-847.webp::95074::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua elegan. Desain panel ukir mewah ini menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi dengan ornamen ukiran timbul berwarna emas pada setiap panel pintu, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-847.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.1,
+    "from_cache": false
   }
 }
