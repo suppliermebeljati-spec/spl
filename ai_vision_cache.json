@@ -39730,5 +39730,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 82.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-656.webp::125132::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Sage Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco hijau sage. Desain klasik Eropa ini menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi ukiran panel simetris dan aksen ornamen emas pada setiap bagian pintu, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing hijau sage dengan ornamen emas",
+    "seo_title": "Pintu Ukir Klasik Kayu Mahoni Hijau Sage Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hijau-sage",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-656.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-657.webp::106064::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Sage Mewah, Detail Ukiran Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau sage yang mewah. Detail ukiran mahkota dan aksen emas menampilkan kesan elegan pada ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel vertikal, dilengkapi ukiran mahkota di bagian atas dan aksen kuningan pada gagang pintu.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau sage dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Ukir Mahkota",
+    "seo_slug": "pintu-ukir-klasik-hijau-sage-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-657.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.9,
+    "from_cache": false
   }
 }
