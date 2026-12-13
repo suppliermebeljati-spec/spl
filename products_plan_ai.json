@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:37:03",
-  "count": 2065,
+  "generated_at": "2026-12-13T16:43:04",
+  "count": 2067,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -51625,6 +51625,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-921.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Elegan",
+      "sku": "SKF-3PS29P",
+      "base_sku": "SKF-3PS29P",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir dengan desain klasik mewah, menampilkan serat alami kayu yang menawan. Cocok mempercantik ruang utama bernuansa elegan.",
+      "extra": "Pintu panel dengan detail ukiran relief pada bagian tengah, memberikan kesan megah dan kokoh.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing natural rustic untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Natural Rustic Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-natural-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-922.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua, Detail Panel Mewah Kayu Jati Jepara",
+      "base_title": "Pintu Ukir Klasik Hijau Tua, Detail Panel Mewah Kayu Jati Jepara",
+      "sku": "SKF-JJPYPH",
+      "base_sku": "SKF-JJPYPH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Tua, Aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing cat duco hijau tua elegan, menampilkan ukiran panel mewah dan sentuhan aksen emas klasik.",
+      "extra": "Memiliki panel ukiran tengah berbentuk mahkota dengan aksen kuningan, sangat cocok untuk pintu utama ruang tamu mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna hijau tua dengan panel mahkota emas",
+      "seo_title": "Pintu Kayu Jati Klasik Hijau Tua Ukir Mahkota",
+      "seo_slug": "pintu-ukir-klasik-hijau-jati",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-923.webp"
       ]
     }
   ]
