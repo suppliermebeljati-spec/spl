@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T13:05:30",
-  "count": 1991,
+  "generated_at": "2026-12-13T13:10:32",
+  "count": 1993,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -49775,6 +49775,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-847.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+      "sku": "SKF-8VMN6N",
+      "base_sku": "SKF-8VMN6N",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi ornamen ukir emas pada bagian tengah dan bingkai panel vertikal yang tegas. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu mahoni klasik warna hijau tua dengan ukiran emas mewah",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-848.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Hijau Tua, Detail Panel Vertikal Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Hijau Tua, Detail Panel Vertikal Elegan",
+      "sku": "SKF-4Q4Q38",
+      "base_sku": "SKF-4Q4Q38",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain panel vertikal dan ukiran emas menampilkan kesan kemegahan klasik.",
+      "extra": "Dilengkapi dengan aksen ukiran emas pada setiap panel dan gagang pintu kuningan mewah. Sangat cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas dan panel vertikal",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-849.webp"
       ]
     }
   ]
