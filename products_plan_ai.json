@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:21:19",
-  "count": 2203,
+  "generated_at": "2026-12-13T23:27:44",
+  "count": 2205,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -55075,6 +55075,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1059.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-763TS8",
+      "base_sku": "SKF-763TS8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan detail motif gebyok yang kaya. Desain klasik ini menampilkan kesan kemewahan elegan pada setiap ruangan.",
+      "extra": "Memiliki panel ukiran relief yang sangat detail, bingkai solid, dan memberikan kesan kokoh serta berwibawa untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu untuk rumah mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1060.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Hitam Elegansi Eropa",
+      "base_title": "Pintu Ukir Klasik Mewah Sultan, Finishing Hitam Elegansi Eropa",
+      "sku": "SKF-9HR672",
+      "base_sku": "SKF-9HR672",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid Hitam",
+      "color": "Hitam dengan aksen perak/abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni berdesain klasik Eropa mewah, menampilkan finishing duco hitam elegan. Cocok mempertegas kemewahan ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukir geometris dan ornamen mahkota di bagian atas, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu ganda ukir klasik kayu Mahoni finishing hitam elegan gaya Eropa",
+      "seo_title": "Pintu Klasik Mahoni Hitam Ukir Mewah Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1061.webp"
       ]
     }
   ]
