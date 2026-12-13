@@ -43734,5 +43734,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 78.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-838.webp::108266::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah, Sentuhan Elegansi Eropa",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua, menampilkan kemewahan ukiran klasik dan aksen emas elegan untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran detail dan hardware kuningan mewah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Hijau Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-838.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-839.webp::112864::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Hijau Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua menampilkan kesan kemewahan klasik pada hunian Anda. Desain ukiran elegan siap mempercantik ruang utama.",
+    "extra": "Pintu ganda dengan panel vertikal, aksen ukiran timbul, dan detail ornamen emas pada setiap panel.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran mewah dan aksen emas",
+    "seo_title": "Pintu Mahoni Klasik Hijau Tua Ukir Mewah",
+    "seo_slug": "pintu-mahoni-klasik-hijau-tua-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-839.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.3,
+    "from_cache": false
   }
 }
