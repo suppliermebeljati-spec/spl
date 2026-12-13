@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T02:19:08",
-  "count": 1765,
+  "generated_at": "2026-12-13T02:24:43",
+  "count": 1767,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -44125,6 +44125,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-621.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Biru Navy Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Biru Navy Elegan",
+      "sku": "SKF-FUHJAE",
+      "base_sku": "SKF-FUHJAE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Biru Navy & Abu-abu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Jati dengan finishing cat duco biru navy. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi dengan panel persegi panjang berbingkai dan gagang kuningan klasik. Cocok untuk ruang tamu utama atau ruang keluarga premium.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing biru navy dengan aksen kuningan",
+      "seo_title": "Pintu Klasik Kayu Jati Biru Navy Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-biru-navy",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-622.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Putih Mewah, Detail Panel Kaca Jernih Elegan",
+      "base_title": "Pintu Ukir Klasik Putih Mewah, Detail Panel Kaca Jernih Elegan",
+      "sku": "SKF-SDP5YP",
+      "base_sku": "SKF-SDP5YP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco putih, menampilkan panel kaca berukir elegan untuk sentuhan kemewahan ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel kaca berbingkai, memberikan kesan lapang dan anggun. Cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda klasik putih Kayu Mahoni dengan panel kaca berukir elegan",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Panel Kaca Mewah",
+      "seo_slug": "pintu-klasik-putih-kayu-mahoni-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-623.webp"
       ]
     }
   ]

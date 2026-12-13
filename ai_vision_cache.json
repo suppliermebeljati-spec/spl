@@ -38982,5 +38982,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-622.webp::91976::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Biru Navy Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco",
+    "color": "Biru Navy & Abu-abu",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Jati dengan finishing cat duco biru navy. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+    "extra": "Dilengkapi dengan panel persegi panjang berbingkai dan gagang kuningan klasik. Cocok untuk ruang tamu utama atau ruang keluarga premium.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing biru navy dengan aksen kuningan",
+    "seo_title": "Pintu Klasik Kayu Jati Biru Navy Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-biru-navy",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-622.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-623.webp::123572::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Putih Mewah, Detail Panel Kaca Jernih Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco putih, menampilkan panel kaca berukir elegan untuk sentuhan kemewahan ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel kaca berbingkai, memberikan kesan lapang dan anggun. Cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu ganda klasik putih Kayu Mahoni dengan panel kaca berukir elegan",
+    "seo_title": "Pintu Klasik Putih Kayu Mahoni Panel Kaca Mewah",
+    "seo_slug": "pintu-klasik-putih-kayu-mahoni-panel-kaca",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-623.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 70.1,
+    "from_cache": false
   }
 }
