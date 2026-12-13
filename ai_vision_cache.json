@@ -44438,5 +44438,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 72.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-870.webp::98560::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah, Finishing Duco Solid Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco hijau tua elegan, menampilkan kemewahan ukiran klasik Jepara yang kokoh.",
+    "extra": "Desain panel ganda dengan bingkai ukiran mahkota di bagian atas, sangat cocok untuk ruang utama atau foyer mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik warna hijau tua dengan ukiran mahkota dan finishing duco mewah",
+    "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-hijau-mahoni-ukir",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-870.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-871.webp::103284::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Sage Green Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco",
+    "color": "Sage Green dan Natural",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir dengan finishing sage green elegan, menampilkan kemewahan ukiran klasik Jepara yang kokoh dan berkelas.",
+    "extra": "Desain panel ganda dengan ukiran geometris halus, sangat cocok untuk ruang tamu utama atau area formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna sage green dengan panel dekoratif mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Sage Green Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-sage-green",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-871.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.4,
+    "from_cache": false
   }
 }
