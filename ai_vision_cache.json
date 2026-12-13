@@ -41798,5 +41798,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-750.webp::104002::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru tua mewah, diperkaya aksen ukiran emas elegan untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan ornamen ukiran mahkota dan aksen kuningan pada bagian tengah pintu.",
+    "seo_alt": "Pintu kayu Mahoni klasik biru tua dengan ukiran mahkota emas untuk ruang tamu mewah",
+    "seo_title": "Pintu Klasik Biru Tua Mahoni Ukir Mahkota Sultan",
+    "seo_slug": "pintu-klasik-mahoni-biru-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-750.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 112.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-751.webp::84466::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Hitam, Desain Panel Modern Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco hitam solid. Desain panel elegan ini memperkuat nuansa megah ruang utama Anda.",
+    "extra": "Pintu terdiri dari dua daun panel dengan kaca berbingkai, menampilkan kesan cahaya alami pada interior mewah.",
+    "seo_alt": "Pintu ganda kayu mahoni hitam finishing duco dengan panel kaca ukiran klasik",
+    "seo_title": "Pintu Klasik Hitam Kayu Mahoni Panel Kaca Sultan",
+    "seo_slug": "pintu-ukir-klasik-hitam-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-751.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.7,
+    "from_cache": false
   }
 }
