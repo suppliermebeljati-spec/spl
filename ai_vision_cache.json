@@ -44922,5 +44922,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 74.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-892.webp::102242::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua, Desain Mewah Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco hijau tua mewah, menampilkan ukiran elegan dan aksen emas yang megah.",
+    "extra": "Desain panel ganda dengan bingkai ukiran detail dan aksen kuningan pada bagian tengah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Hijau Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-892.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 108.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-893.webp::104706::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Emas",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau tua elegan, diperkaya ukiran detail dan aksen emas mewah untuk kesan megah.",
+    "extra": "Pintu ganda dengan panel persegi panjang, dilengkapi ornamen ukir di bagian atas dan handle kuningan.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan ukiran emas mewah untuk ruang tamu utama",
+    "seo_title": "Pintu Klasik Hijau Tua Mahoni Ukir Emas",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-893.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.1,
+    "from_cache": false
   }
 }
