@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:35:35",
-  "count": 2043,
+  "generated_at": "2026-12-13T15:41:04",
+  "count": 2045,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -51075,6 +51075,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-899.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Hijau Tua Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Hijau Tua Kayu Mahoni",
+      "sku": "SKF-KNQWYC",
+      "base_sku": "SKF-KNQWYC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco hijau tua elegan, menampilkan ukiran mewah dan sentuhan aksen emas yang megah.",
+      "extra": "Dilengkapi panel ukiran detail di bagian tengah dan gagang pintu kuningan klasik, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-900.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Sage Green Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Sage Green Elegan",
+      "sku": "SKF-WJC52R",
+      "base_sku": "SKF-WJC52R",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Sage Green, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco sage green mewah, menampilkan sentuhan ukiran elegan dan aksen emas klasik.",
+      "extra": "Desain panel ganda dengan ukiran relief di bagian tengah, dilengkapi dengan ornamen mahkota di atas pintu.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna sage green dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Sage Green Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-sage-green-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-901.webp"
       ]
     }
   ]
