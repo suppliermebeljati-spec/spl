@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:58:06",
-  "count": 2347,
+  "generated_at": "2026-12-14T07:05:03",
+  "count": 2349,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -58675,6 +58675,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1203.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Jendela Ganda Motif Panel Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Jendela Ganda Motif Panel Mewah",
+      "sku": "SKF-HQNZVP",
+      "base_sku": "SKF-HQNZVP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Glossy",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan panel kaca dan ukiran halus, menampilkan kesan kemewahan alami pada hunian Anda.",
+      "extra": "Desain pintu ganda dengan panel kaca transparan dan bingkai kayu solid, sangat cocok untuk ruang tamu utama atau area formal.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati dengan panel kaca dan finishing cokelat madu",
+      "seo_title": "Pintu Jati Klasik Panel Kaca Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-panel-ganda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1204.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Cokelat Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Cokelat Tua",
+      "sku": "SKF-CM8UZ5",
+      "base_sku": "SKF-CM8UZ5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco cokelat tua. Desain megah ini menampilkan kesan elegan pada ruang utama Anda.",
+      "extra": "Dilengkapi ukiran panel detail di bagian tengah dan aksen mahkota di atas pintu. Cocok untuk ruang tamu atau ruang utama bergaya klasik.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco cokelat tua dengan aksen mahkota",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-coklat",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1205.webp"
       ]
     }
   ]
