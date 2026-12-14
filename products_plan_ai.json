@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:04:55",
-  "count": 2493,
+  "generated_at": "2026-12-14T15:12:33",
+  "count": 2495,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -62325,6 +62325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1349.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "sku": "SKF-GUPDZZ",
+      "base_sku": "SKF-GUPDZZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid & Gold Leaf",
+      "color": "Krem Gading & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah, menciptakan kemewahan elegan pada setiap ruangan.",
+      "extra": "Desain panel ganda dengan ornamen ukiran bundar di bagian tengah, sangat cocok untuk ruang tamu utama atau lobi hotel.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik dengan aksen emas, desain panel mewah untuk interior elegan",
+      "seo_title": "Pintu Ukir Klasik Mahoni Emas Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1350.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Olive Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Olive Mewah",
+      "sku": "SKF-P9UZCR",
+      "base_sku": "SKF-P9UZCR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Olive & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda ukir megah dari Kayu Jati, menampilkan sentuhan klasik Eropa dengan finishing cat duco hijau olive elegan.",
+      "extra": "Desain panel ganda dengan ukiran relief halus dan aksen bingkai emas pada setiap bagian pintu.",
+      "seo_alt": "Pintu ganda ukir Kayu Jati warna hijau olive dengan aksen emas gaya klasik",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Hijau Olive Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-hijau-olive",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1351.webp"
       ]
     }
   ]
