@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:37:03",
-  "count": 2359,
+  "generated_at": "2026-12-14T07:43:19",
+  "count": 2361,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -58975,6 +58975,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1215.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati, Desain Panel Putih Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati, Desain Panel Putih Elegan",
+      "sku": "SKF-MCNA9Q",
+      "base_sku": "SKF-MCNA9Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing duco putih elegan, menampilkan panel kaca dan ukiran klasik yang mewah untuk sentuhan megah ruangan Anda.",
+      "extra": "Pintu memiliki panel kaca di bagian atas dan bingkai kayu jati yang kokoh, sangat cocok untuk ruang tamu utama atau ruang kerja premium.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca finishing putih gading gaya Eropa",
+      "seo_title": "Pintu Klasik Kayu Jati Putih Panel Kaca Sultan",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1216.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Mewah Motif Panel Berlapis",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Mewah Motif Panel Berlapis",
+      "sku": "SKF-NRWSBX",
+      "base_sku": "SKF-NRWSBX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Jati dengan panel kaca dan ukiran detail, menciptakan kemewahan elegan untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan bingkai ukir tebal, panel kaca transparan, dan finishing cokelat madu yang menonjolkan serat alami kayu.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati dengan panel kaca dan finishing cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Panel Kaca Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1217.webp"
       ]
     }
   ]
