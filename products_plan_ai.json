@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T04:20:15",
-  "count": 2299,
+  "generated_at": "2026-12-14T04:26:34",
+  "count": 2301,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -57475,6 +57475,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1155.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Leaf Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Leaf Elegan",
+      "sku": "SKF-EBRG2T",
+      "base_sku": "SKF-EBRG2T",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Krem dengan aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni ini memancarkan kemewahan klasik dengan sentuhan finishing emas yang mewah.",
+      "extra": "Memiliki panel pintu utama berwarna krem dengan ukiran relief halus dan bingkai emas yang sangat detail. Cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf dengan ukiran elegan",
+      "seo_title": "Pintu Ukir Mahoni Klasik Gold Leaf Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1156.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Finishing Natural Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Finishing Natural Mewah Elegan",
+      "sku": "SKF-ZVJZMF",
+      "base_sku": "SKF-ZVJZMF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik Modern",
+      "ai_description": "Pintu kayu jati dengan desain ukiran klasik dan panel kaca modern, menampilkan kesan kemewahan alami pada hunian Anda.",
+      "extra": "Memiliki panel kaca transparan di bagian atas dan bawah, dengan bingkai kayu jati solid yang kokoh.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern dengan panel kaca cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Modern Panel Kaca",
+      "seo_slug": "pintu-jati-ukir-klasik-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1157.webp"
       ]
     }
   ]
