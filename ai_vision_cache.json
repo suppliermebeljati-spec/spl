@@ -54954,5 +54954,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 81.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1348.webp::98078::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Putih Mewah, Detail Ukiran Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco putih mewah, menampilkan ukiran mahkota elegan yang sempurna untuk ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel vertikal, dilengkapi detail ukiran mahkota di bagian atas dan aksen kuningan halus.",
+    "seo_alt": "Pintu kayu Mahoni klasik putih dengan ukiran mahkota emas untuk ruang tamu mewah",
+    "seo_title": "Pintu Klasik Putih Mahoni Ukir Mahkota Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-putih-mahoni-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "SUL",
+    "source_image": "pintu-ukir-klasik-1348.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1349.webp::125912::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Desain panel ganda dengan ukiran melingkar di bagian tengah, memberikan kesan anggun dan berkelas tinggi.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan desain panel mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1349.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.3,
+    "from_cache": false
   }
 }
