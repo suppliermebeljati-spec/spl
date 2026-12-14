@@ -57858,5 +57858,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1480.webp::88304::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang mewah. Cocok mempercantik pintu utama rumah impian Anda.",
+    "extra": "Desain panel vertikal dengan ukiran detail di bagian atas, memberikan kesan anggun dan kokoh pada pintu.",
+    "seo_alt": "Pintu ukir klasik Kayu Jati finishing natural dengan desain panel mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Natural Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1480.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1481.webp::95638::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Wood",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati kokoh dengan desain panel vertikal modern, menampilkan kesan kemewahan klasik pada setiap ruangan utama Anda.",
+    "extra": "Memiliki dua panel utama dengan aksen ukiran minimalis dan finishing cokelat gelap yang kaya.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat gelap",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Sultan Klasik",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1481.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 46.8,
+    "from_cache": false
   }
 }
