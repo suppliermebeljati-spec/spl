@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T01:45:13",
-  "count": 2249,
+  "generated_at": "2026-12-14T01:51:41",
+  "count": 2251,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -56225,6 +56225,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1105.webp"
+      ]
+    },
+    {
+      "title": "Lemari Ukir Klasik Mewah Finishing Dusty Pink Kayu Mahoni",
+      "base_title": "Lemari Ukir Klasik Mewah Finishing Dusty Pink Kayu Mahoni",
+      "sku": "SKF-KK55QK",
+      "base_sku": "SKF-KK55QK",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Pink, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari ukir mewah dari Kayu Mahoni dengan finishing duco dusty pink elegan. Desain klasik Eropa ini memperkaya nuansa interior ruang tamu Anda.",
+      "extra": "Memiliki panel ukiran timbul di bagian tengah pintu, dilengkapi aksen bingkai emas mewah, sangat cocok untuk ruang keluarga formal.",
+      "seo_alt": "Lemari ukir klasik Kayu Mahoni warna dusty pink dengan aksen emas mewah",
+      "seo_title": "Lemari Ukir Klasik Dusty Pink Kayu Mahoni Sultan Klasik",
+      "seo_slug": "lemari-ukir-klasik-dusty-pink-kayu-mahoni",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1106.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Maroon Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Maroon Elegan",
+      "sku": "SKF-8UWQFB",
+      "base_sku": "SKF-8UWQFB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Maroon gelap dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco maroon mewah. Desainnya memancarkan keagungan klasik untuk ruang utama Anda.",
+      "extra": "Memiliki panel ukiran detail berwarna emas, memberikan kesan sangat mewah dan berkelas. Cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna maroon dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Maroon Ukir Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-maroon-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1107.webp"
       ]
     }
   ]
