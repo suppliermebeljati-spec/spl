@@ -53018,5 +53018,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1260.webp::101608::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Modern, Desain Panel Berlapis Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Matte",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan desain panel modern berukir halus, menampilkan kesan kemewahan klasik pada ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel melengkung simetris, finishing cokelat tua yang menonjolkan serat alami kayu jati.",
+    "seo_alt": "Pintu ganda kayu jati ukir klasik modern dengan panel melengkung warna cokelat tua",
+    "seo_title": "Pintu Jati Klasik Modern Panel Melengkung",
+    "seo_slug": "pintu-jati-klasik-panel-melengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1260.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1261.webp::134398::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan desain panel vertikal yang kokoh, menawarkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Pintu ganda dengan detail ukiran minimalis pada bagian panel, sangat cocok untuk ruang tamu atau ruang keluarga utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda finishing cokelat tua dengan desain panel vertikal",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Cokelat Tua",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1261.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.4,
+    "from_cache": false
   }
 }
