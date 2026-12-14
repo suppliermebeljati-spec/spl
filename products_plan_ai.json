@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:19:55",
-  "count": 2463,
+  "generated_at": "2026-12-14T13:26:33",
+  "count": 2465,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -61575,6 +61575,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1319.webp"
+      ]
+    },
+    {
+      "title": "Lemari Klasik Mewah Ukir Mahkota Finishing Ivory Elegan",
+      "base_title": "Lemari Klasik Mewah Ukir Mahkota Finishing Ivory Elegan",
+      "sku": "SKF-U4KHAS",
+      "base_sku": "SKF-U4KHAS",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pajangan mewah dari Kayu Mahoni dengan finishing duco ivory dan aksen emas. Desain ukiran mahkota menampilkan kesan kemegahan pada ruang tamu Anda.",
+      "extra": "Memiliki dua pintu besar dengan panel ukiran halus dan detail ornamen mahkota di bagian atas. Cocok sebagai pusat perhatian di ruang keluarga formal.",
+      "seo_alt": "Lemari pajangan klasik Kayu Mahoni finishing ivory dengan ukiran mahkota emas",
+      "seo_title": "Lemari Klasik Mahoni Ivory Ukir Mahkota Mewah",
+      "seo_slug": "lemari-klasik-mahoni-ivory-ukir-mahkota",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1320.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-FGB3RA",
+      "base_sku": "SKF-FGB3RA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ganda ukir megah dari Kayu Jati, menampilkan kemewahan ukiran mahkota dan panel kaca elegan untuk ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua daun pintu dengan panel kaca transparan di bagian atas dan ukiran klasik pada bagian bawah. Cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati dengan motif mahkota dan panel kaca cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Mahkota Sultan",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1321.webp"
       ]
     }
   ]
