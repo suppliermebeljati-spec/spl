@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:43:08",
-  "count": 2605,
+  "generated_at": "2026-12-14T21:49:48",
+  "count": 2607,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -65125,6 +65125,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1461.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "sku": "SKF-3FFHBB",
+      "base_sku": "SKF-3FFHBB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Krem dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni mewah dengan ukiran detail dan sentuhan gold leaf, menciptakan kemegahan elegan untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel berukir simetris, memberikan kesan megah dan berkelas tinggi pada fasad ruangan.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing emas dengan panel ukiran detail",
+      "seo_title": "Pintu Ukir Klasik Mahoni Gold Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "175000000",
+      "image_files": [
+        "pintu-ukir-klasik-1462.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Motif Panel Tanam Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Motif Panel Tanam Elegan",
+      "sku": "SKF-6UUQRU",
+      "base_sku": "SKF-6UUQRU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan panel tanam mewah, menampilkan kemegahan ukiran klasik yang sangat elegan untuk ruang utama Anda.",
+      "extra": "Dilengkapi mahkota ukiran di bagian atas dan desain panel vertikal yang kokoh, sangat cocok untuk pintu utama rumah mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel tanam cokelat tua dan mahkota ukiran mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Tanam Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-panel-tanam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1463.webp"
       ]
     }
   ]
