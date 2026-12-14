@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:47:31",
-  "count": 2471,
+  "generated_at": "2026-12-14T13:54:15",
+  "count": 2473,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -61775,6 +61775,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1327.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Emerald Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Emerald Mewah",
+      "sku": "SKF-VTLSPH",
+      "base_sku": "SKF-VTLSPH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Hijau Emerald & Emas",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan sentuhan warna hijau emerald dan aksen emas. Desain megah ini memperkuat karakter elegan ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel ukiran geometris dan bingkai tebal, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna hijau emerald dengan aksen emas mewah",
+      "seo_title": "Pintu Ukir Jati Hijau Emerald Klasik Sultan",
+      "seo_slug": "pintu-ukir-jati-hijau-emerald-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1328.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Tua Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Hijau Tua Mewah",
+      "sku": "SKF-GJF3TV",
+      "base_sku": "SKF-GJF3TV",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hijau Tua & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan finishing cat duco hijau tua, memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Desain panel kaca dengan bingkai kayu solid, menampilkan kesan elegan pada fasad rumah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna hijau tua dengan panel kaca",
+      "seo_title": "Pintu Kayu Jati Klasik Hijau Tua Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-hijau-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1329.webp"
       ]
     }
   ]
