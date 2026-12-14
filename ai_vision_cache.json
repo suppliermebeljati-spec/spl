@@ -56846,5 +56846,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1434.webp::106120::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegance Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid dengan Aksen Gold Leaf",
+    "color": "Beige Champagne dengan Aksen Emas",
+    "style": "Klasik Eropa Mewah",
+    "description": "Pintu kayu Mahoni mewah ini menampilkan ukiran elegan dan finishing gold leaf, menciptakan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel ukir simetris, dilengkapi gagang pintu kuningan mewah, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik mewah finishing gold champagne untuk ruang tamu",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1434.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 92.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1435.webp::91280::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Berlapis Cat Hitam",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Hitam dengan aksen kaca bening",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Jati dengan finishing cat hitam elegan. Desain panel kaca menampilkan karakter berkelas dan pencahayaan alami.",
+    "extra": "Pintu terdiri dari dua daun pintu dengan panel kaca persegi panjang dan bingkai ukiran minimalis.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing hitam dengan panel kaca",
+    "seo_title": "Pintu Klasik Kayu Jati Hitam Panel Kaca Sultan",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-hitam",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1435.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.8,
+    "from_cache": false
   }
 }
