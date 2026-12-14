@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:21:15",
-  "count": 2335,
+  "generated_at": "2026-12-14T06:26:39",
+  "count": 2337,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -58375,6 +58375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1191.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Merah Maroon Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Merah Maroon Elegan",
+      "sku": "SKF-548FL5",
+      "base_sku": "SKF-548FL5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco merah maroon. Desain klasik Eropa ini menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran detail dan bingkai tebal, sangat cocok untuk ruang tamu atau kamar tidur utama bernuansa megah.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco merah maroon dengan ukiran detail mewah",
+      "seo_title": "Pintu Ukir Mahoni Klasik Merah Maroon Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-merah-maroon",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1192.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara, Finishing Cokelat Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara, Finishing Cokelat Tua Elegan",
+      "sku": "SKF-Z6HXJC",
+      "base_sku": "SKF-Z6HXJC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Cokelat Terakota",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco solid, menampilkan kemewahan ukiran klasik Jepara untuk ruang utama Anda.",
+      "extra": "Memiliki panel ukiran bundar di bagian tengah dan bingkai tebal khas furniture Eropa mewah. Cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing cokelat terakota dengan ukiran mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Cokelat Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-cokelat",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1193.webp"
       ]
     }
   ]
