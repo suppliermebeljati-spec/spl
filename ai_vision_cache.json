@@ -55834,5 +55834,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 70.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1388.webp::111112::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Mahkota Ukiran Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu jati ukir megah dengan desain klasik Eropa, menampilkan detail ukiran mahkota yang elegan dan kokoh.",
+    "extra": "Pintu panel dengan bingkai tebal, ukiran mahkota di bagian atas, dan finishing cokelat madu alami.",
+    "seo_alt": "Pintu ukir kayu jati klasik dengan motif mahkota dan finishing cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1388.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1389.webp::98674::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran mahkota yang elegan. Cocok mempercantik ruang tamu bernuansa mewah.",
+    "extra": "Desain panel vertikal dengan ukiran mahkota di bagian tengah atas, memberikan kesan agung dan berkelas.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1389.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.2,
+    "from_cache": false
   }
 }
