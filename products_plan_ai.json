@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:43:08",
-  "count": 2505,
+  "generated_at": "2026-12-14T15:50:14",
+  "count": 2507,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -62625,6 +62625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1361.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "sku": "SKF-YMBC7V",
+      "base_sku": "SKF-YMBC7V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco champagne, menampilkan kesan kemewahan abadi pada interior rumah Anda.",
+      "extra": "Desain panel vertikal dengan ukiran timbul halus di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing champagne dengan panel vertikal mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Finishing Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1362.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Biru Dongker Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Biru Dongker Motif Mahkota Elegan",
+      "sku": "SKF-RU4HU7",
+      "base_sku": "SKF-RU4HU7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Dongker dengan aksen emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco biru dongker. Desainnya memancarkan kemegahan klasik untuk ruang utama Anda.",
+      "extra": "Dilengkapi ukiran detail motif mahkota dan panel vertikal, menampilkan kesan kemewahan Eropa pada interior.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna biru dongker dengan motif mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Biru Dongker Kayu Mahoni Ukir Mahkota",
+      "seo_slug": "pintu-ukir-klasik-biru-dongker-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1363.webp"
       ]
     }
   ]
