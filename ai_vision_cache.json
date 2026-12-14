@@ -50818,5 +50818,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 76.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1160.webp::120420::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni, Desain Eropa Elegan Sultan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco ivory dan aksen emas. Ciptakan kemegahan klasik pada setiap ruang hunian Anda.",
+    "extra": "Pintu panel ganda dengan ukiran detail di bagian tengah dan bingkai emas elegan. Cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing ivory dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Emas Sultan",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "SUL",
+    "source_image": "pintu-ukir-klasik-1160.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 118.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1161.webp::108384::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Kayu Solid Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain panel kaca dan ukiran klasik, menampilkan kesan kemewahan abadi pada hunian Anda.",
+    "extra": "Pintu ganda dengan bingkai kayu jati tebal, menampilkan panel kaca berbingkai kayu yang memberikan pencahayaan alami.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca, finishing cokelat madu, gaya mewah",
+    "seo_title": "Pintu Jati Klasik Panel Kaca Mewah Sultan Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-kaca",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1161.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.9,
+    "from_cache": false
   }
 }
