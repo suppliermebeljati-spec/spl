@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:04:56",
-  "count": 2545,
+  "generated_at": "2026-12-14T18:13:33",
+  "count": 2547,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -63625,6 +63625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1401.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "sku": "SKF-6NAFJX",
+      "base_sku": "SKF-6NAFJX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu ukir jati dengan desain klasik megah, menampilkan serat kayu alami yang kaya dan finishing natural mewah untuk ruang utama Anda.",
+      "extra": "Pintu panel dengan ukiran detail di bagian atas, memberikan kesan anggun dan berkelas pada interior rumah.",
+      "seo_alt": "Pintu ukir klasik jati finishing natural dengan panel elegan untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Natural Mewah",
+      "seo_slug": "pintu-ukir-klasik-jati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1402.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Vertikal Cokelat Gelap Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Vertikal Cokelat Gelap Mewah",
+      "sku": "SKF-C5CAK4",
+      "base_sku": "SKF-C5CAK4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain vertikal modern, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+      "extra": "Pintu ganda dengan panel bergaris vertikal, finishing cokelat gelap yang menonjolkan serat alami kayu jati.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif vertikal warna cokelat gelap untuk ruang tamu mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Vertikal Cokelat Gelap Sultan",
+      "seo_slug": "pintu-kayu-jati-klasik-vertikal-coklat-gelap",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1403.webp"
       ]
     }
   ]
