@@ -57726,5 +57726,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 84.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1474.webp::92656::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Hitam Modern Minimalis Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hitam dengan aksen cokelat gelap",
+    "style": "Klasik Modern",
+    "description": "Pintu kayu Mahoni dengan finishing duco hitam elegan, memadukan sentuhan ukiran klasik dan garis modern untuk kesan mewah.",
+    "extra": "Desain panel vertikal dengan aksen lingkaran ukir di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur premium.",
+    "seo_alt": "Pintu kayu Mahoni finishing duco hitam dengan ukiran panel klasik modern",
+    "seo_title": "Pintu Klasik Hitam Kayu Mahoni Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-hitam-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1474.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 67.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1475.webp::105806::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Cokelat Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain panel ukir elegan, menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+    "extra": "Memiliki panel tengah berbentuk melingkar dengan detail ukiran halus, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan panel melingkar elegan",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Cokelat Madu",
+    "seo_slug": "pintu-ukir-jati-klasik-coklat-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-1475.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.1,
+    "from_cache": false
   }
 }
