@@ -49498,5 +49498,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1100.webp::115660::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Solid Motif Panel Cokelat Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain panel elegan, menampilkan kemewahan ukiran klasik Jepara. Cocok mempercantik ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran minimalis pada bagian tengah, memberikan kesan kokoh dan berkelas.",
+    "seo_alt": "Pintu kayu jati ukir klasik panel cokelat madu model mewah",
+    "seo_title": "Pintu Jati Klasik Panel Cokelat Madu Sultan Klasik",
+    "seo_slug": "pintu-jati-klasik-panel-cokelat-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1100.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1101.webp::120078::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Duco Biru Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain megah ini menampilkan kesan elegan pada ruang utama Anda.",
+    "extra": "Dilengkapi ukiran mahkota di bagian atas dan aksen bingkai emas pada panel pintu.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna biru tua dengan aksen emas mewah",
+    "seo_title": "Pintu Klasik Biru Mahoni Ukir Mewah Sultan",
+    "seo_slug": "pintu-ukir-klasik-biru-mahoni-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1101.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.9,
+    "from_cache": false
   }
 }
