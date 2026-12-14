@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:50:14",
-  "count": 2489,
+  "generated_at": "2026-12-14T14:58:45",
+  "count": 2491,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -62225,6 +62225,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1345.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Hitam Elegan Modern",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Hitam Elegan Modern",
+      "sku": "SKF-JNHVKX",
+      "base_sku": "SKF-JNHVKX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hitam dengan aksen cokelat natural",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu jati ukir dengan desain panel modern, menampilkan kesan kemewahan klasik pada interior rumah Anda. Finishing hitam elegan menonjolkan detail ukiran.",
+      "extra": "Desain panel vertikal dengan bingkai tebal, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu jati ukir klasik hitam dengan panel modern dan aksen kayu natural",
+      "seo_title": "Pintu Jati Klasik Hitam Panel Modern Sultan Furniture",
+      "seo_slug": "pintu-jati-ukir-klasik-hitam-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1346.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Melingkar Mewah untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Jati Motif Melingkar Mewah untuk Ruang Utama",
+      "sku": "SKF-AHNGWU",
+      "base_sku": "SKF-AHNGWU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati kokoh dengan ukiran melingkar elegan, menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+      "extra": "Desain panel ganda dengan motif lengkung simetris, sangat cocok untuk pintu utama atau ruang keluarga bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif melingkar warna cokelat tua",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Melingkar",
+      "seo_slug": "pintu-jati-ukir-klasik-melingkar",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1347.webp"
       ]
     }
   ]
