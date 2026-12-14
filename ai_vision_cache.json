@@ -52886,5 +52886,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1254.webp::94860::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Biru Abu",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Abu-abu & Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru abu-abu elegan, menampilkan sentuhan kemewahan klasik untuk interior berkelas.",
+    "extra": "Desain panel vertikal dengan bingkai ukiran halus, memberikan kesan megah dan kokoh pada pintu utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna biru abu-abu dengan finishing duco elegan",
+    "seo_title": "Pintu Klasik Mahoni Duco Biru Abu Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-duco-biru-abu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1254.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 67.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1255.webp::95670::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Abu",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu-abu Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco abu-abu elegan, menampilkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan ukiran halus di bagian atas, memberikan kesan megah dan kokoh.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco abu-abu dengan panel ukir mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Abu-abu Sultan Klasik",
+    "seo_slug": "pintu-klasik-mahoni-duco-abu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1255.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.0,
+    "from_cache": false
   }
 }
