@@ -54074,5 +54074,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1308.webp::93402::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Hijau Tua Motif Panel Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Hijau Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda elegan dari Kayu Jati dengan finishing cat duco hijau tua. Desain panel modern berpadu ukiran klasik memberikan kesan megah.",
+    "extra": "Pintu ganda dengan panel kaca di bagian tengah, memberikan pencahayaan alami pada ruangan utama.",
+    "seo_alt": "Pintu ganda kayu jati warna hijau tua dengan panel kaca dan aksen ukiran klasik",
+    "seo_title": "Pintu Kayu Jati Hijau Tua Klasik Modern",
+    "seo_slug": "pintu-jati-hijau-klasik-modern",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1308.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 71.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1309.webp::99780::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Hijau Tua Motif Panel Modern Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Hijau Tua & Cokelat Natural",
+    "style": "Klasik Modern",
+    "description": "Pintu kayu jati dengan finishing cat duco hijau tua, memadukan ukiran klasik dengan panel modern elegan untuk kesan mewah.",
+    "extra": "Desain pintu ganda dengan panel kaca transparan di bagian tengah, memberikan pencahayaan alami pada ruangan.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna hijau tua dengan panel kaca modern",
+    "seo_title": "Pintu Jati Klasik Hijau Tua Panel Kaca",
+    "seo_slug": "pintu-jati-klasik-hijau-tua-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1309.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.4,
+    "from_cache": false
   }
 }
