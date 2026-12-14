@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T00:00:11",
-  "count": 2215,
+  "generated_at": "2026-12-14T00:06:03",
+  "count": 2217,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -55375,6 +55375,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1071.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Panel Horizontal Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Panel Horizontal Elegan",
+      "sku": "SKF-7R5FVU",
+      "base_sku": "SKF-7R5FVU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain panel horizontal modern, memancarkan kemewahan ukiran klasik Jepara yang elegan.",
+      "extra": "Memiliki dua panel pintu dengan detail bilah vertikal yang memberikan kesan tinggi dan kokoh, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel horizontal warna cokelat madu",
+      "seo_title": "Pintu Jati Klasik Panel Horizontal Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-panel-horizontal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1072.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Emas, Detail Ornamen Mahkota Megah",
+      "base_title": "Pintu Ukir Klasik Mewah Emas, Detail Ornamen Mahkota Megah",
+      "sku": "SKF-LMWRKU",
+      "base_sku": "SKF-LMWRKU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Emas Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing emas mewah. Desain klasik Eropa ini menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Dilengkapi ukiran panel vertikal dan ornamen mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna emas dengan ornamen mahkota mewah",
+      "seo_title": "Pintu Ukir Klasik Emas Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-emas-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1073.webp"
       ]
     }
   ]
