@@ -56274,5 +56274,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 79.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1408.webp::98922::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Putih Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco putih menampilkan kesan kemewahan klasik pada hunian Anda. Desain panel elegan ini sangat cocok untuk ruang utama.",
+    "extra": "Memiliki panel ukiran melingkar di bagian tengah, memberikan kesan megah dan formal. Cocok untuk pintu masuk utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik dengan finishing duco putih dan ukiran panel melingkar mewah",
+    "seo_title": "Pintu Mahoni Klasik Duco Putih Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1408.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 70.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1409.webp::109806::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Vertikal Elegansi",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati ukir dengan desain panel vertikal menampilkan kesan kemewahan klasik pada hunian Anda. Detail ukiran halus menonjolkan keanggunan alami kayu.",
+    "extra": "Pintu ganda dengan panel bertekstur menyerupai bilah vertikal, sangat cocok untuk ruang utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat tua untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Vertikal Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1409.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.6,
+    "from_cache": false
   }
 }
