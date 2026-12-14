@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:32:28",
-  "count": 2637,
+  "generated_at": "2026-12-14T23:39:39",
+  "count": 2639,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -65925,6 +65925,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1493.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Ivory, Sentuhan Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Ivory, Sentuhan Elegan Jepara",
+      "sku": "SKF-7EFHLZ",
+      "base_sku": "SKF-7EFHLZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory, menampilkan lekukan ukiran elegan khas Jepara.",
+      "extra": "Desain panel pintu dengan motif melingkar berulang, memberikan kesan megah dan anggun untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing ivory dengan ukiran panel melingkar mewah",
+      "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mewah Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-ukir-klasik-1494.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Tua Elegan",
+      "sku": "SKF-JJSNZY",
+      "base_sku": "SKF-JJSNZY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Dilengkapi panel ukiran detail dan aksen kuningan pada setiap daun pintu, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing hijau tua dengan aksen emas",
+      "seo_title": "Pintu Mahoni Klasik Hijau Tua Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1495.webp"
       ]
     }
   ]
