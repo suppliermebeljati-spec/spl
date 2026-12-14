@@ -50994,5 +50994,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 84.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1168.webp::119070::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Berlapis Ukiran Megah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir dengan desain panel elegan, menampilkan kemewahan ukiran klasik Jepara. Cocok mempercantik pintu utama rumah Anda.",
+    "extra": "Pintu ganda dengan panel ukiran detail pada setiap daun pintu, memberikan kesan megah dan kokoh.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua, desain panel ganda mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Mewah Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-jati-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1168.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1169.webp::116690::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Putih Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih Gading dengan Aksen Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco putih elegan. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi ukiran panel simetris dan bingkai mewah, sangat cocok untuk pintu masuk utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing putih duco dengan aksen emas",
+    "seo_title": "Pintu Ukir Klasik Mahoni Putih Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-putih-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1169.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.1,
+    "from_cache": false
   }
 }
