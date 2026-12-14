@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T11:04:06",
-  "count": 2423,
+  "generated_at": "2026-12-14T11:09:52",
+  "count": 2425,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -60575,6 +60575,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1279.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Solid, Desain Panel Kayu Madu Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Solid, Desain Panel Kayu Madu Mewah",
+      "sku": "SKF-LZFHNJ",
+      "base_sku": "SKF-LZFHNJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan panel ukir elegan, menampilkan kesan kemewahan klasik pada setiap ruangan hunian Anda.",
+      "extra": "Desain panel vertikal dengan kunci pintu tradisional, sangat cocok untuk ruang tamu utama atau kantor mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural madu, model panel vertikal mewah",
+      "seo_title": "Pintu Jati Klasik Panel Madu Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1280.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Melingkar Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Melingkar Mewah",
+      "sku": "SKF-4Q8SZ3",
+      "base_sku": "SKF-4Q8SZ3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan desain panel melingkar elegan, menampilkan kesan kemegahan klasik pada interior rumah Anda.",
+      "extra": "Pintu ganda dengan detail ukiran geometris pada setiap panel, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik ganda dengan panel melingkar finishing cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Melingkar Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-panel-melingkar",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1281.webp"
       ]
     }
   ]
