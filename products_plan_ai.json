@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T03:29:38",
-  "count": 2283,
+  "generated_at": "2026-12-14T03:36:17",
+  "count": 2285,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -57075,6 +57075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1139.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Motif Relief Gebyok Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Motif Relief Gebyok Elegan",
+      "sku": "SKF-VDENG9",
+      "base_sku": "SKF-VDENG9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir klasik ini menampilkan detail relief mendalam, menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Pintu ganda dengan panel ukiran motif flora yang kaya, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik ganda dengan finishing cokelat tua motif relief gebyok",
+      "seo_title": "Pintu Ukir Jati Klasik Mewah Motif Relief",
+      "seo_slug": "pintu-ukir-jati-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1140.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+      "sku": "SKF-QDULXG",
+      "base_sku": "SKF-QDULXG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Beige & Gold",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desainnya memancarkan keagungan untuk ruang utama Anda.",
+      "extra": "Memiliki panel ukiran simetris dengan aksen bingkai emas, sangat cocok untuk ruang tamu utama atau lobi mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing emas mewah bergaya Eropa",
+      "seo_title": "Pintu Klasik Kayu Mahoni Finishing Gold Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1141.webp"
       ]
     }
   ]
