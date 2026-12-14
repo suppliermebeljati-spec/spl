@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:26:33",
-  "count": 2465,
+  "generated_at": "2026-12-14T13:33:37",
+  "count": 2467,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -61625,6 +61625,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1321.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "sku": "SKF-NZS3VU",
+      "base_sku": "SKF-NZS3VU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Cokelat Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco champagne, menampilkan ukiran elegan khas Jepara untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel vertikal, aksen ukiran timbul di setiap panel, memberikan kesan megah pada area masuk.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing champagne dengan ukiran mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1322.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-42VQER",
+      "base_sku": "SKF-42VQER",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail motif gebyok yang elegan. Cocok memperkuat karakter ruang tamu mewah Anda.",
+      "extra": "Memiliki panel ukiran geometris dan aksen bingkai tebal, sangat ideal untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu ukir klasik Kayu Jati dengan motif gebyok berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1323.webp"
       ]
     }
   ]
