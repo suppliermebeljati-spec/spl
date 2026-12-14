@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T05:37:08",
-  "count": 2321,
+  "generated_at": "2026-12-14T05:43:45",
+  "count": 2323,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -57980,8 +57980,8 @@
     {
       "title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Jepara",
       "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Jepara",
-      "sku": "SKF-U4ABV9",
-      "base_sku": "SKF-U4ABV9",
+      "sku": "SKF-2J4FWJ",
+      "base_sku": "SKF-2J4FWJ",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Jati",
@@ -58005,8 +58005,8 @@
     {
       "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Ivory Elegan",
       "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Ivory Elegan",
-      "sku": "SKF-43A9D5",
-      "base_sku": "SKF-43A9D5",
+      "sku": "SKF-GSCFX4",
+      "base_sku": "SKF-GSCFX4",
       "count": 1,
       "category": "Pintu",
       "material": "Kayu Mahoni",
@@ -58025,6 +58025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1177.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Madu Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Madu Mewah",
+      "sku": "SKF-Q35JJY",
+      "base_sku": "SKF-Q35JJY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Cokelat Madu",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan desain klasik megah, menampilkan serat alami kayu dan finishing cokelat madu yang elegan untuk ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel vertikal bergaris, cocok untuk ruang tamu atau kamar tidur utama bernuansa tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan panel vertikal mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Cokelat Madu Sultan Klasik Furniture",
+      "seo_slug": "pintu-kayu-jati-klasik-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1178.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Tua Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Cokelat Tua Mewah",
+      "sku": "SKF-GMSVUE",
+      "base_sku": "SKF-GMSVUE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain vertikal bergaris, menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+      "extra": "Desain panel vertikal yang tegas, cocok untuk ruang tamu utama atau ruang keluarga bernuansa megah.",
+      "seo_alt": "Pintu kayu jati klasik dengan panel vertikal finishing cokelat tua untuk ruang tamu mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Panel Vertikal Cokelat Tua",
+      "seo_slug": "pintu-kayu-jati-klasik-panel-vertikal-cokelat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1179.webp"
       ]
     }
   ]
