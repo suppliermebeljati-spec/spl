@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:53:31",
-  "count": 2213,
+  "generated_at": "2026-12-14T00:00:11",
+  "count": 2215,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -55325,6 +55325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1069.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mahoni Mewah, Detail Ukiran Mahkota Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Mahoni Mewah, Detail Ukiran Mahkota Emas Elegan",
+      "sku": "SKF-BK9FNA",
+      "base_sku": "SKF-BK9FNA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid & Gold Leaf",
+      "color": "Biru Tua, Emas, Hitam",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua dan aksen ukiran emas. Desain megah ini memperkuat nuansa kemewahan ruangan Anda.",
+      "extra": "Dilengkapi panel ukiran mahkota di bagian atas dan aksen bingkai emas yang menonjolkan kesan agung. Cocok untuk ruang utama atau foyer.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni biru tua dengan detail ukiran mahkota emas mewah",
+      "seo_title": "Pintu Mahoni Klasik Biru Tua Ukiran Mahkota Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-biru-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1070.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Megah Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Megah Mewah",
+      "sku": "SKF-D7BLAN",
+      "base_sku": "SKF-D7BLAN",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang kaya. Cocok mempercantik pintu utama rumah bergaya elegan.",
+      "extra": "Pintu panel tunggal dengan ukiran relief sangat detail di bagian tengah, memberikan kesan kemegahan arsitektur klasik.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua motif megah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1071.webp"
       ]
     }
   ]
