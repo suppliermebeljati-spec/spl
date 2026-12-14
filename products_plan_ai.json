@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T01:19:44",
-  "count": 2241,
+  "generated_at": "2026-12-14T01:25:37",
+  "count": 2243,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -56025,6 +56025,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1097.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara, Desain Eropa dengan Finishing Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara, Desain Eropa dengan Finishing Emas",
+      "sku": "SKF-K7DV5Q",
+      "base_sku": "SKF-K7DV5Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco dengan aksen emas",
+      "color": "Putih gading dan emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni, memadukan kemewahan klasik Eropa dengan sentuhan elegan finishing emas.",
+      "extra": "Desain pintu ganda dengan panel ukiran floral yang detail, sangat cocok untuk ruang tamu utama atau area resepsi mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik mewah warna putih gading aksen emas",
+      "seo_title": "Pintu Ukir Klasik Mahoni Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1098.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "sku": "SKF-J4WBWJ",
+      "base_sku": "SKF-J4WBWJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain ukiran klasik elegan, menampilkan kesan kemewahan abadi pada interior rumah Anda.",
+      "extra": "Memiliki panel pintu dengan profil tegas dan detail ukiran halus khas Jepara, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat madu dengan panel vertikal mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Ukir Jepara Finishing Natural",
+      "seo_slug": "pintu-kayu-jati-ukir-klasik-jepara",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1099.webp"
       ]
     }
   ]
