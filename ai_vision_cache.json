@@ -57682,5 +57682,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1472.webp::92092::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Modern Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural/Semi-Gloss",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati dengan panel kaca elegan, memadukan kekayaan ukiran klasik dengan sentuhan modern minimalis.",
+    "extra": "Desain pintu ganda dengan panel kaca transparan di bagian atas, memberikan kesan lapang pada ruangan utama.",
+    "seo_alt": "Pintu ganda kayu jati ukir klasik dengan panel kaca, finishing cokelat madu, gaya mewah",
+    "seo_title": "Pintu Jati Klasik Panel Kaca Sultan Furniture",
+    "seo_slug": "pintu-jati-klasik-panel-kaca",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1472.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1473.webp::116320::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Leaf Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf & Duco",
+    "color": "Beige Champagne & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan sentuhan ukiran mewah dan finishing gold leaf. Cocok mempercantik ruang utama bernuansa elegan.",
+    "extra": "Desain pintu ganda dengan panel berukir simetris, aksen bingkai tebal, dan sentuhan kemewahan ala Eropa.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf warna champagne",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "175000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1473.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.6,
+    "from_cache": false
   }
 }
