@@ -51610,5 +51610,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1196.webp::100766::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran oval di bagian tengah dan bingkai pintu yang kokoh, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing ivory dengan panel oval",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1196.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1197.webp::118786::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Mewah, Desain Panel Kayu Solid Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan panel ukir elegan, menawarkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel melengkung bertekstur, memberikan kesan kokoh dan berkelas pada fasad ruangan.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel melengkung warna cokelat madu",
+    "seo_title": "Pintu Jati Klasik Panel Melengkung Sultan Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-melengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1197.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.7,
+    "from_cache": false
   }
 }
