@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T11:41:44",
-  "count": 2435,
+  "generated_at": "2026-12-14T11:48:14",
+  "count": 2437,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -60875,6 +60875,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1291.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Panel Natural Mewah",
+      "sku": "SKF-2FFNBR",
+      "base_sku": "SKF-2FFNBR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan panel ukir elegan, menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran sederhana, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural cokelat madu",
+      "seo_title": "Pintu Jati Klasik Panel Natural Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-panel-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1292.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Panel Natural Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Panel Natural Mewah Elegan",
+      "sku": "SKF-RXAZ87",
+      "base_sku": "SKF-RXAZ87",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu jati solid dengan desain panel ukir klasik, menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran halus, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural cokelat madu model panel",
+      "seo_title": "Pintu Jati Klasik Panel Natural Sultan Klasik Furniture",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-ukir-klasik-1293.webp"
       ]
     }
   ]
