@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T03:48:29",
-  "count": 2289,
+  "generated_at": "2026-12-14T03:54:34",
+  "count": 2291,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -57225,6 +57225,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1145.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Solid Jepara",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Solid Jepara",
+      "sku": "SKF-6PFYR5",
+      "base_sku": "SKF-6PFYR5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain panel ukir klasik, menampilkan kesan kemewahan elegan pada interior rumah Anda.",
+      "extra": "Pintu ganda dengan panel kaca transparan di bagian atas dan panel kayu solid di bagian bawah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik ganda dengan panel kaca dan finishing natural",
+      "seo_title": "Pintu Jati Klasik Panel Kaca Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-jati-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1146.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Natural Elegan",
+      "sku": "SKF-K9FA47",
+      "base_sku": "SKF-K9FA47",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Natural",
+      "color": "Beige Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni ini menampilkan detail ukiran halus dengan finishing natural yang mewah. Cocok mempercantik ruang utama Anda.",
+      "extra": "Memiliki panel ukiran besar di bagian tengah dan desain mahkota di bagian atas, memberikan kesan agung pada ruangan.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing natural elegan untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Mahoni Finishing Natural",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1147.webp"
       ]
     }
   ]
