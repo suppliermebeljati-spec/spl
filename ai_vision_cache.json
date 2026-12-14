@@ -55042,5 +55042,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 51.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1352.webp::117578::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Ivory",
+    "color": "Ivory dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan finishing duco ivory, menampilkan ukiran detail dan sentuhan kemegahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan panel ukiran timbul pada setiap daun pintu.",
+    "seo_alt": "Pintu ukir klasik mewah kayu mahoni finishing ivory dengan ornamen mahkota",
+    "seo_title": "Pintu Mahoni Klasik Ivory Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1352.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1353.webp::105866::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Cokelat Madu",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir elegan dengan panel vertikal, menampilkan kemewahan alami dan detail ukiran khas Jepara.",
+    "extra": "Desain pintu ganda dengan panel bertekstur horizontal, sangat cocok untuk ruang utama atau ruang tamu mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda finishing cokelat madu dengan panel bertekstur",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Cokelat Madu",
+    "seo_slug": "pintu-ukir-klasik-jati-cokelat-madu",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1353.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 48.4,
+    "from_cache": false
   }
 }
