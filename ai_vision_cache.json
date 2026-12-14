@@ -53414,5 +53414,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 82.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1278.webp::112304::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Leaf Ukiran Mahkota",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Beige, Gold, Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desain klasik Eropa ini memperkaya kemewahan interior rumah Anda.",
+    "extra": "Dilengkapi ukiran mahkota di bagian atas dan panel dekoratif berbingkai elegan, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf dengan ukiran mahkota",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PUK",
+    "source_image": "pintu-ukir-klasik-1278.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 89.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1279.webp::105658::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Jati Klasik Modern, Finishing Natural Rustic Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Tua",
+    "style": "Klasik Modern",
+    "description": "Pintu kayu jati dengan desain panel vertikal modern berpadu ukiran klasik. Menawarkan sentuhan kemewahan alami untuk ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel bergaris vertikal, memberikan kesan kokoh dan elegan. Cocok untuk ruang keluarga atau ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik modern dengan finishing cokelat natural",
+    "seo_title": "Pintu Jati Klasik Modern Panel Vertikal",
+    "seo_slug": "pintu-jati-klasik-modern-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1279.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.7,
+    "from_cache": false
   }
 }
