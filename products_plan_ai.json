@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:00:01",
-  "count": 2593,
+  "generated_at": "2026-12-14T21:07:13",
+  "count": 2595,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -64825,6 +64825,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1449.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "sku": "SKF-FZ7SGG",
+      "base_sku": "SKF-FZ7SGG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Glossy",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir dengan desain gebyok megah, menampilkan keindahan serat alami dan detail ukiran klasik Jepara yang mewah.",
+      "extra": "Memiliki panel ukiran detail di bagian tengah, cocok untuk pintu utama rumah bergaya tradisional atau mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Gebyok Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1450.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Navy Gelap Sultan Klasik",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Navy Gelap Sultan Klasik",
+      "sku": "SKF-MA7KES",
+      "base_sku": "SKF-MA7KES",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Navy Gelap & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan sentuhan ukiran mewah khas Jepara untuk ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran mahkota dan ornamen kuningan berwarna silver pada bagian tengah pintu.",
+      "seo_alt": "Pintu kayu Mahoni klasik navy dengan ukiran mahkota dan aksen silver",
+      "seo_title": "Pintu Klasik Navy Mahoni Ukir Mewah",
+      "seo_slug": "pintu-klasik-navy-mahoni-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1451.webp"
       ]
     }
   ]
