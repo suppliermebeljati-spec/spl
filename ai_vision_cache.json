@@ -53590,5 +53590,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 54.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1286.webp::123144::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan aksen ukiran mewah dan finishing emas. Desain megah ini memperkuat karakter elegan ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel persegi panjang berbingkai ukiran detail, memberikan kesan kemegahan arsitektur klasik.",
+    "seo_alt": "Pintu ganda ukir klasik kayu mahoni biru tua dengan aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1286.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1287.webp::112190::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Putih, Sentuhan Elegan Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco putih mewah. Desainnya memancarkan keanggunan klasik untuk ruang utama Anda.",
+    "extra": "Memiliki ukiran panel simetris di bagian tengah dan mahkota ukiran di atas pintu, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing duco putih dengan ukiran mahkota",
+    "seo_title": "Pintu Ukir Klasik Putih Mahoni Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1287.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.2,
+    "from_cache": false
   }
 }
