@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T20:52:39",
-  "count": 2591,
+  "generated_at": "2026-12-14T21:00:01",
+  "count": 2593,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -64775,6 +64775,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1447.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-P964V8",
+      "base_sku": "SKF-P964V8",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati, menampilkan detail ukiran mahkota yang mewah. Cocok mempercantik ruang utama dengan sentuhan elegan.",
+      "extra": "Ukiran detail mahkota di bagian tengah, bingkai pintu kokoh, memberikan kesan kemegahan pada area masuk.",
+      "seo_alt": "Pintu ukir kayu jati klasik dengan motif mahkota berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Mahkota Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1448.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Desain Panel Melengkung Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Desain Panel Melengkung Mewah",
+      "sku": "SKF-8YTFW2",
+      "base_sku": "SKF-8YTFW2",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat",
+      "color": "Cokelat Madu",
+      "style": "Klasik Modern",
+      "ai_description": "Pintu kayu jati dengan desain panel melengkung elegan, memadukan kekokohan ukiran klasik dan sentuhan modern kontemporer.",
+      "extra": "Pintu ganda dengan detail panel vertikal berukir halus, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern dengan panel melengkung warna cokelat madu",
+      "seo_title": "Pintu Jati Klasik Modern Panel Melengkung",
+      "seo_slug": "pintu-jati-klasik-modern-panel-melengkung",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1449.webp"
       ]
     }
   ]
