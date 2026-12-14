@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T12:51:31",
-  "count": 2455,
+  "generated_at": "2026-12-14T12:57:33",
+  "count": 2457,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -61375,6 +61375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1311.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Champagne",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Champagne",
+      "sku": "SKF-E9XFBZ",
+      "base_sku": "SKF-E9XFBZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan sentuhan ukiran elegan, dilapisi finishing duco mewah warna champagne. Cocok mempercantik interior bernuansa klasik.",
+      "extra": "Desain pintu panel dengan ukiran floral halus di bagian atas, memberikan kesan megah dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik finishing duco champagne untuk interior mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1312.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "sku": "SKF-6798ZB",
+      "base_sku": "SKF-6798ZB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu ukir jati premium dengan desain panel klasik, menampilkan kesan kemewahan elegan pada setiap ruangan hunian Anda.",
+      "extra": "Memiliki panel kaca di bagian atas dan bingkai kayu jati solid dengan ukiran halus khas Jepara.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca dan finishing cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Mewah",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1313.webp"
       ]
     }
   ]

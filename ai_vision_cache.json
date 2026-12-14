@@ -54162,5 +54162,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1312.webp::97994::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Champagne",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Champagne & Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan sentuhan ukiran elegan, dilapisi finishing duco mewah warna champagne. Cocok mempercantik interior bernuansa klasik.",
+    "extra": "Desain pintu panel dengan ukiran floral halus di bagian atas, memberikan kesan megah dan berkelas untuk ruang utama.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik finishing duco champagne untuk interior mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Duco Champagne Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-champagne",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1312.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 70.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1313.webp::90002::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir jati premium dengan desain panel klasik, menampilkan kesan kemewahan elegan pada setiap ruangan hunian Anda.",
+    "extra": "Memiliki panel kaca di bagian atas dan bingkai kayu jati solid dengan ukiran halus khas Jepara.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca dan finishing cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1313.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 52.2,
+    "from_cache": false
   }
 }
