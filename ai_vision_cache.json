@@ -51698,5 +51698,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 89.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1200.webp::99152::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco ivory, menampilkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian tengah dan bingkai tebal khas furniture mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing ivory dengan panel ukiran mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1200.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1201.webp::116844::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Gold Leaf Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Champagne & Gold",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni ini memancarkan kemegahan klasik dengan sentuhan finishing gold leaf yang elegan.",
+    "extra": "Dilengkapi panel ukiran detail di bagian tengah, sangat cocok untuk pintu utama ruang tamu mewah.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni dengan finishing gold leaf elegan",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1201.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.2,
+    "from_cache": false
   }
 }
