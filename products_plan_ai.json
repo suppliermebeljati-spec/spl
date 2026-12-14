@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:29:05",
-  "count": 2567,
+  "generated_at": "2026-12-14T19:37:11",
+  "count": 2569,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -64175,6 +64175,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1423.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+      "sku": "SKF-V2K46G",
+      "base_sku": "SKF-V2K46G",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain klasik Jepara. Menawarkan kemewahan alami dan sentuhan arsitektur tradisional pada hunian Anda.",
+      "extra": "Dilengkapi panel ukiran relief yang detail, bingkai tebal, dan nuansa kayu jati yang kaya serat.",
+      "seo_alt": "Pintu ukir kayu jati klasik dengan motif gebyok cokelat tua untuk ruang utama",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Motif Gebyok Sultan",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1424.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Tanam Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Panel Tanam Elegan",
+      "sku": "SKF-5DRCJ3",
+      "base_sku": "SKF-5DRCJ3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu jati ukir dengan panel tanam memberikan kesan megah dan kokoh. Desain klasik ini sangat cocok mempercantik ruang utama Anda.",
+      "extra": "Memiliki panel ukiran vertikal dengan detail bingkai klasik, menampilkan kesan kemewahan tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel tanam warna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Tanam Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-panel-tanam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1425.webp"
       ]
     }
   ]
