@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:25:47",
-  "count": 2635,
+  "generated_at": "2026-12-14T23:32:28",
+  "count": 2637,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -65875,6 +65875,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1491.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Melengkung Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Melengkung Elegan",
+      "sku": "SKF-PWEWEJ",
+      "base_sku": "SKF-PWEWEJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir dengan panel melengkung menampilkan kesan kemegahan klasik pada hunian Anda. Desainnya kokoh dan elegan.",
+      "extra": "Pintu ganda dengan motif panel melengkung vertikal, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel melengkung warna cokelat tua",
+      "seo_title": "Pintu Jati Klasik Panel Melengkung Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-panel-melengkung",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1492.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Putih Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Putih Elegan",
+      "sku": "SKF-T7NDCK",
+      "base_sku": "SKF-T7NDCK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco putih menampilkan kesan kemewahan klasik pada hunian Anda. Desain panel elegan ini sangat cocok untuk ruang utama.",
+      "extra": "Memiliki panel ukiran melingkar di bagian tengah, memberikan dimensi visual yang mewah. Cocok untuk pintu ruang tamu atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco putih dengan panel melingkar mewah",
+      "seo_title": "Pintu Klasik Mahoni Duco Putih Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1493.webp"
       ]
     }
   ]
