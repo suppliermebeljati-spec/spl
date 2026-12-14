@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T11:28:06",
-  "count": 2431,
+  "generated_at": "2026-12-14T11:34:44",
+  "count": 2433,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -60775,6 +60775,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1287.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Putih, Desain Eropa Elegan Sultan",
+      "base_title": "Pintu Ukir Klasik Mewah Putih, Desain Eropa Elegan Sultan",
+      "sku": "SKF-2LAMK5",
+      "base_sku": "SKF-2LAMK5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mahoni dengan finishing duco putih elegan, menampilkan ukiran klasik mewah yang sangat cocok untuk ruang utama Anda.",
+      "extra": "Desain panel vertikal dengan ukiran floral halus di bagian tengah, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu ukir klasik putih dari Kayu Mahoni dengan finishing duco mewah untuk interior elegan",
+      "seo_title": "Pintu Mahoni Klasik Putih Ukir Mewah Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1288.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Putih Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Putih Elegan",
+      "sku": "SKF-4HTFYJ",
+      "base_sku": "SKF-4HTFYJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati dengan finishing duco putih mewah, menampilkan panel ukiran elegan yang sangat cocok untuk ruang utama.",
+      "extra": "Desain pintu panel ganda dengan bingkai ukiran halus, memberikan kesan megah dan berkelas pada interior rumah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna putih dengan panel elegan untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Putih Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1289.webp"
       ]
     }
   ]
