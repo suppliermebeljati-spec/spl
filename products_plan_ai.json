@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T02:02:41",
-  "count": 2255,
+  "generated_at": "2026-12-14T02:09:12",
+  "count": 2257,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -56375,6 +56375,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1111.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Hitam Emas Megah",
+      "base_title": "Pintu Ukir Klasik Mewah Sultan, Finishing Hitam Emas Megah",
+      "sku": "SKF-9EME64",
+      "base_sku": "SKF-9EME64",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Hitam dengan Aksen Emas",
+      "color": "Hitam dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni ini menampilkan kemewahan klasik dengan finishing duco hitam dan aksen emas elegan.",
+      "extra": "Dilengkapi ukiran mahkota di bagian atas dan panel vertikal yang memberikan kesan sangat formal, cocok untuk ruang utama.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing hitam emas dengan ukiran mahkota",
+      "seo_title": "Pintu Ukir Klasik Mahoni Hitam Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1112.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Hitam Emas Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Hitam Emas Elegan",
+      "sku": "SKF-69XMYB",
+      "base_sku": "SKF-69XMYB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Duco Hitam dengan Aksen Emas",
+      "color": "Hitam dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Jati, memadukan kemewahan klasik dengan sentuhan modern. Desainnya menampilkan detail ukiran emas yang sangat elegan.",
+      "extra": "Pintu panel tunggal dengan bingkai tebal, aksen ornamen ukir emas di bagian tengah, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu ukir kayu jati klasik finishing hitam dengan ornamen emas mewah",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Hitam Emas Sultan",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-hitam-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1113.webp"
       ]
     }
   ]
