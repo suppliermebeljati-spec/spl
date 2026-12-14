@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T08:34:53",
-  "count": 2377,
+  "generated_at": "2026-12-14T08:41:37",
+  "count": 2379,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -59425,6 +59425,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1233.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Putih, Detail Jendela Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Putih, Detail Jendela Elegan",
+      "sku": "SKF-ZWY9S5",
+      "base_sku": "SKF-ZWY9S5",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading dengan aksen kayu natural",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco putih elegan, menampilkan desain jendela kaca yang mewah untuk sentuhan klasik pada hunian Anda.",
+      "extra": "Desain panel pintu terbagi menjadi beberapa bagian dengan bingkai jendela kaca multipanel, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik finishing putih dengan panel jendela kaca elegan",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-putih-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1234.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+      "sku": "SKF-42SUSC",
+      "base_sku": "SKF-42SUSC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco ivory menampilkan kesan kemewahan klasik pada hunian Anda. Desain panel kaca memberikan kesan lapang dan elegan.",
+      "extra": "Pintu memiliki panel kaca berbingkai, finishing duco solid warna ivory, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel kaca elegan",
+      "seo_title": "Pintu Klasik Mahoni Ivory Panel Kaca Sultan",
+      "seo_slug": "pintu-klasik-mahoni-ivory-panel-kaca",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1235.webp"
       ]
     }
   ]
