@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:39:58",
-  "count": 2469,
+  "generated_at": "2026-12-14T13:47:31",
+  "count": 2471,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -61725,6 +61725,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1325.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua Mewah, Sentuhan Elegansi Eropa",
+      "base_title": "Pintu Ukir Klasik Hijau Tua Mewah, Sentuhan Elegansi Eropa",
+      "sku": "SKF-KCPHZM",
+      "base_sku": "SKF-KCPHZM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau tua elegan, menampilkan ukiran mewah bernuansa klasik Eropa untuk kemewahan hunian Anda.",
+      "extra": "Dilengkapi panel ukiran detail berwarna emas, memberikan kesan megah dan berkelas pada setiap ruangan.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1326.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua, Desain Mewah Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Hijau Tua, Desain Mewah Kayu Mahoni Jepara",
+      "sku": "SKF-SM8RAE",
+      "base_sku": "SKF-SM8RAE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua & Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau tua elegan, menampilkan detail panel kaca dan ukiran mewah khas Jepara.",
+      "extra": "Desain pintu ganda dengan panel kaca persegi panjang, memberikan kesan megah dan formal untuk ruang utama.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna hijau tua dengan panel kaca dan ukiran mewah",
+      "seo_title": "Pintu Klasik Hijau Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-hijau-mahoni-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1327.webp"
       ]
     }
   ]
