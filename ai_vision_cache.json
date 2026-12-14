@@ -56412,21 +56412,21 @@
     "category": "Pintu",
     "material": "Kayu Mahoni",
     "finishing": "Gold Leaf",
-    "color": "Ivory & Gold",
+    "color": "Krem Champagne & Emas",
     "style": "Klasik Eropa",
-    "description": "Pintu ukir mewah dari Kayu Mahoni dengan sentuhan finishing Gold Leaf. Desain megah ini memperkaya kemewahan interior rumah Anda.",
-    "extra": "Memiliki panel ukiran detail di bagian tengah dan bingkai klasik dengan aksen emas mewah. Cocok untuk ruang utama atau kamar tidur utama.",
-    "seo_alt": "Pintu ukir klasik Kayu Mahoni dengan finishing emas mewah bergaya Eropa",
-    "seo_title": "Pintu Ukir Mahoni Klasik Gold Leaf Sultan Klasik",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desainnya memancarkan keagungan untuk ruang utama Anda.",
+    "extra": "Memiliki panel tengah berukir detail dan bingkai tebal khas gaya Eropa, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni dengan finishing gold leaf warna krem",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan Klasik",
     "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
     "labels": [
       "Pintu"
     ],
-    "price": "125000000",
+    "price": "92500000",
     "sku_prefix": "PKM",
     "source_image": "pintu-ukir-klasik-1414.webp",
     "model": "gemma4:e4b",
-    "elapsed_sec": 70.2,
+    "elapsed_sec": 70.0,
     "from_cache": false
   },
   "pintu-ukir-klasik-1415.webp::108172::gemma4:e4b::v3.3": {
@@ -56436,19 +56436,19 @@
     "finishing": "Natural Cokelat Tua",
     "color": "Cokelat Tua",
     "style": "Klasik Kontemporer",
-    "description": "Pintu kayu jati kokoh dengan desain panel vertikal modern, memancarkan kemewahan ukiran klasik Jepara yang elegan.",
-    "extra": "Pintu ganda dengan detail panel bergaris vertikal, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
-    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat tua",
+    "description": "Pintu kayu jati solid dengan desain panel vertikal modern, memancarkan kemewahan ukiran klasik Jepara yang kokoh.",
+    "extra": "Pintu ganda dengan detail panel bergaris vertikal yang memberikan kesan tinggi dan megah, sangat cocok untuk ruang utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat tua untuk ruang tamu mewah",
     "seo_title": "Pintu Jati Klasik Panel Vertikal Sultan Furniture",
     "seo_slug": "pintu-jati-klasik-panel-vertikal",
     "labels": [
       "Pintu"
     ],
-    "price": "75000000",
+    "price": "77500000",
     "sku_prefix": "PJT",
     "source_image": "pintu-ukir-klasik-1415.webp",
     "model": "gemma4:e4b",
-    "elapsed_sec": 51.6,
+    "elapsed_sec": 55.1,
     "from_cache": false
   }
 }
