@@ -55570,5 +55570,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 61.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1376.webp::97844::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Gelap Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Solid Gelap",
+    "color": "Hitam pekat dengan aksen cokelat gelap",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati ukir dengan desain panel modern, menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+    "extra": "Memiliki panel tengah bundar yang menonjol, cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel bundar finishing hitam elegan",
+    "seo_title": "Pintu Jati Klasik Panel Bundar Finishing Hitam",
+    "seo_slug": "pintu-jati-klasik-panel-bundar-hitam",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1376.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 85.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1377.webp::89932::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory, menampilkan desain ukiran melingkar yang anggun untuk sentuhan elegan ruang utama Anda.",
+    "extra": "Desain panel pintu dengan ukiran melingkar sentral, memberikan kesan megah dan berkelas pada interior rumah.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco ivory dengan ukiran melingkar mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Ivory Ukiran Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1377.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.8,
+    "from_cache": false
   }
 }
