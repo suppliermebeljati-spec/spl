@@ -62566,5 +62566,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1694.webp::97328::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Merah Maroon Kayu Jati Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Merah Maroon",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Jati dengan finishing cat duco merah maroon, menampilkan kemewahan ukiran klasik Jepara.",
+    "extra": "Desain panel vertikal dengan aksen ukiran melingkar di bagian tengah atas dan bawah, sangat cocok untuk ruang utama atau ruang tamu mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Jati warna merah maroon dengan panel vertikal dan ukiran mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Merah Maroon Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-merah-maroon",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PUJ",
+    "source_image": "pintu-ukir-klasik-1694.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 82.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1695.webp::92830::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir jati mewah ini menawarkan sentuhan kemegahan klasik dengan finishing natural yang menonjolkan serat kayu asli.",
+    "extra": "Desain panel dengan bingkai ukiran halus, cocok untuk ruang tamu utama atau area formal.",
+    "seo_alt": "Pintu ukir jati klasik dengan panel kaca dan finishing cokelat madu mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Natural Sultan Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1695.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.8,
+    "from_cache": false
   }
 }
