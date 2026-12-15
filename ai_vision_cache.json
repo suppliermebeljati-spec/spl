@@ -64106,5 +64106,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1764.webp::98222::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy, Sentuhan Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco navy elegan. Desain klasik Eropa ini memberikan kemewahan pada setiap ruangan.",
+    "extra": "Dilengkapi bingkai ukiran emas mewah dan panel kaca vertikal di bagian tengah pintu.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni warna navy dengan aksen ukiran emas mewah",
+    "seo_title": "Pintu Ukir Klasik Navy Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-navy-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1764.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1765.webp::99900::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy, Detail Bingkai Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy elegan, diperkaya bingkai ukir emas mewah. Cocok mempercantik ruang utama bernuansa megah.",
+    "extra": "Memiliki panel kaca bergrid di bagian tengah dan ukiran bingkai emas yang detail, menampilkan kesan kemewahan klasik.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna navy dengan bingkai ukir emas mewah untuk ruang tamu",
+    "seo_title": "Pintu Klasik Navy Emas Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-navy-emas-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1765.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 70.3,
+    "from_cache": false
   }
 }
