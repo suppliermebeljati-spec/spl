@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T02:00:34",
-  "count": 2681,
+  "generated_at": "2026-12-15T02:06:28",
+  "count": 2683,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -67025,6 +67025,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1537.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Finishing Hitam Modern Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Finishing Hitam Modern Mewah",
+      "sku": "SKF-CM5KJE",
+      "base_sku": "SKF-CM5KJE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hitam dengan aksen kaca bening",
+      "style": "Klasik Modern",
+      "ai_description": "Pintu kayu jati ukir dengan finishing hitam elegan, memadukan kemewahan ukiran klasik dan garis modern minimalis.",
+      "extra": "Desain pintu ganda dengan panel kaca besar, memberikan kesan lapang dan megah untuk ruang utama.",
+      "seo_alt": "Pintu ganda ukir kayu jati hitam finishing duco gaya klasik modern",
+      "seo_title": "Pintu Ukir Kayu Jati Hitam Klasik Modern Sultan",
+      "seo_slug": "pintu-ukir-kayu-jati-hitam-klasik-modern",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-ukir-klasik-1538.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Berlapis Cat Hitam",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Berlapis Cat Hitam",
+      "sku": "SKF-YZBQZP",
+      "base_sku": "SKF-YZBQZP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Hitam dengan aksen kaca bening",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan finishing cat hitam solid, menampilkan panel kaca dan ukiran mewah untuk sentuhan megah.",
+      "extra": "Desain pintu ganda dengan panel kaca transparan di bagian atas dan bawah, memberikan kesan formal dan megah pada ruang utama.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing hitam dengan panel kaca bening mewah",
+      "seo_title": "Pintu Klasik Kayu Jati Hitam Panel Kaca Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-hitam",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1539.webp"
       ]
     }
   ]
