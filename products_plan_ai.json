@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:50:28",
-  "count": 3013,
+  "generated_at": "2026-12-15T22:57:51",
+  "count": 3015,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -75325,6 +75325,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1869.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Navy Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Navy Elegan",
+      "sku": "SKF-Y2UTTW",
+      "base_sku": "SKF-Y2UTTW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Navy Blue & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir mewah dengan finishing navy blue elegan. Desain klasik Eropa ini menampilkan kesan megah pada interior rumah Anda.",
+      "extra": "Pintu ganda dengan panel kaca berukir detail, aksen bingkai emas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik navy blue dengan panel kaca dan aksen emas",
+      "seo_title": "Pintu Jati Ukir Klasik Navy Blue Sultan Furniture",
+      "seo_slug": "pintu-jati-ukir-klasik-navy-blue",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1870.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua, Detail Panel dan Bingkai Mewah",
+      "base_title": "Pintu Ukir Klasik Hijau Tua, Detail Panel dan Bingkai Mewah",
+      "sku": "SKF-GHCX9V",
+      "base_sku": "SKF-GHCX9V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain panel ukiran elegan menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Dilengkapi panel kaca berukir motif floral dan aksen kuningan pada gagang pintu. Cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu ganda kayu mahoni finishing hijau tua dengan ukiran panel klasik dan aksen emas",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1871.webp"
       ]
     }
   ]
