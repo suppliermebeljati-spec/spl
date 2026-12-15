@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:46:16",
-  "count": 2861,
+  "generated_at": "2026-12-15T12:52:35",
+  "count": 2863,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -71525,6 +71525,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1717.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Solid Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Solid Emas",
+      "sku": "SKF-7UTPAY",
+      "base_sku": "SKF-7UTPAY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Rose & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah dari Kayu Mahoni dengan finishing duco solid warna dusty rose, diperkaya aksen ukiran elegan dan sentuhan emas.",
+      "extra": "Desain pintu panel dengan ukiran floral halus di bagian atas, sangat cocok untuk ruang tamu utama bergaya megah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna dusty rose dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Duco Dusty Rose Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-dusty-rose",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1718.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua, Mahoni Mewah dengan Aksen Kuningan",
+      "base_title": "Pintu Ukir Klasik Hijau Tua, Mahoni Mewah dengan Aksen Kuningan",
+      "sku": "SKF-HVHUM6",
+      "base_sku": "SKF-HVHUM6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco hijau tua. Desain klasik Eropa ini menampilkan kesan elegan pada interior rumah Anda.",
+      "extra": "Dilengkapi panel ukiran detail dan aksen kuningan pada gagang pintu, sangat cocok untuk ruang utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen kuningan mewah",
+      "seo_title": "Pintu Klasik Hijau Mahoni Ukir Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1719.webp"
       ]
     }
   ]
