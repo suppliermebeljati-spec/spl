@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:17:10",
-  "count": 2869,
+  "generated_at": "2026-12-15T13:23:13",
+  "count": 2871,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -71725,6 +71725,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1725.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Champagne Elegan",
+      "sku": "SKF-NEYF74",
+      "base_sku": "SKF-NEYF74",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Beige",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan sentuhan ukiran mewah dan finishing duco champagne. Desain elegan ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu ganda dengan panel ukir simetris, memberikan kesan megah dan berkelas untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing champagne mewah untuk ruang tamu",
+      "seo_title": "Pintu Ukir Klasik Mahoni Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1726.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+      "sku": "SKF-KB6NEM",
+      "base_sku": "SKF-KB6NEM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Muda",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir klasik dengan desain panel elegan, menampilkan kesan kemewahan abadi pada ruang utama Anda.",
+      "extra": "Memiliki panel vertikal dengan ukiran timbul halus di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat muda dengan panel vertikal mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Finishing Natural",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1727.webp"
       ]
     }
   ]
