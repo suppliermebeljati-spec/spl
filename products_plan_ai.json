@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T01:40:38",
-  "count": 2675,
+  "generated_at": "2026-12-15T01:46:27",
+  "count": 2677,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -66875,6 +66875,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1531.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Gold Leaf Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Sultan, Finishing Gold Leaf Elegan",
+      "sku": "SKF-JMZSSX",
+      "base_sku": "SKF-JMZSSX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Gold Leaf",
+      "color": "Krem dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan sentuhan finishing emas elegan. Desain klasik ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu panel dengan ukiran detail di bagian tengah, memberikan kesan megah dan berkelas tinggi.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf untuk ruang utama",
+      "seo_title": "Pintu Ukir Klasik Mahoni Gold Leaf Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1532.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Walnut, Desain Panel Melingkar",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Walnut, Desain Panel Melingkar",
+      "sku": "SKF-T6CGZH",
+      "base_sku": "SKF-T6CGZH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu jati ukir dengan panel melingkar elegan, menampilkan kemewahan ukiran klasik Jepara. Cocok mempertegas kesan megah pada ruang utama Anda.",
+      "extra": "Memiliki desain panel vertikal dan lingkaran besar di bagian tengah, memberikan kesan kokoh dan berkelas. Ideal untuk pintu utama rumah mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing walnut dan panel melingkar elegan",
+      "seo_title": "Pintu Jati Klasik Ukir Panel Melingkar Walnut",
+      "seo_slug": "pintu-jati-ukir-klasik-panel-walnut",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1533.webp"
       ]
     }
   ]
