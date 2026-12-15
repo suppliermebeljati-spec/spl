@@ -66790,5 +66790,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 62.4,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1886.webp::86942::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural/Dark Stain",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda ukir dari Kayu Jati menampilkan kemewahan klasik dengan finishing cokelat tua yang mendalam. Desain elegan ini sangat cocok untuk ruang utama bernuansa megah.",
+    "extra": "Pintu terdiri dari dua panel vertikal dengan panel kaca di bagian atas, menampilkan detail ukiran klasik yang presisi.",
+    "seo_alt": "Pintu ganda ukir Kayu Jati klasik warna cokelat tua dengan panel kaca",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-jati-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-1886.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1887.webp::86574::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir dengan desain klasik Eropa, menampilkan kemewahan ukiran dan finishing cokelat tua yang kokoh.",
+    "extra": "Pintu ganda dengan panel kaca di bagian atas, menampilkan detail ukiran mahkota di bagian atas pintu.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat tua dan panel kaca",
+    "seo_title": "Pintu Ukir Jati Klasik Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1887.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.5,
+    "from_cache": false
   }
 }
