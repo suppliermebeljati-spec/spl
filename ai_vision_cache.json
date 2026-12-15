@@ -60102,5 +60102,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 89.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1582.webp::105228::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Daun Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Duco & Ukir Emas",
+    "color": "Cokelat Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan finishing emas mewah, menciptakan kesan agung pada ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel kaca berukir detail motif daun, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda finishing cokelat tua aksen emas mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Finishing Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1582.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 87.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1583.webp::131628::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Gelap",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Cokelat Gelap & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda megah dari Kayu Mahoni dengan ukiran detail dan aksen emas. menampilkan kesan kemewahan elegan pada ruang utama Anda.",
+    "extra": "Dilengkapi panel kaca berukir dengan bingkai kayu tebal, sangat cocok untuk ruang tamu utama atau lobi hotel.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing cokelat gelap dengan aksen emas",
+    "seo_title": "Pintu Ukir Klasik Mahoni Mewah Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1583.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.6,
+    "from_cache": false
   }
 }
