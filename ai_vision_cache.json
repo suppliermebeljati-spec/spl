@@ -62390,5 +62390,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 87.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1686.webp::111102::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Ivory",
+    "color": "Ivory dengan aksen cokelat natural",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco ivory menampilkan kesan kemewahan klasik pada ruangan Anda. Desain ukiran elegan ini sangat cocok untuk interior mewah.",
+    "extra": "Pintu panel ganda dengan ukiran mahkota di bagian atas dan detail bingkai vertikal yang menonjolkan kesan megah.",
+    "seo_alt": "Pintu ukir klasik mewah kayu mahoni finishing ivory dengan ukiran mahkota",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1686.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1687.webp::97988::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Leaf Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Ivory dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan aksen ukiran elegan dan finishing emas. Cocok mempercantik ruang utama bergaya megah.",
+    "extra": "Desain panel vertikal dengan bingkai ukiran mewah dan sentuhan aksen kuningan pada bagian tengah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing gold leaf warna ivory",
+    "seo_title": "Pintu Klasik Mahoni Gold Leaf Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-1687.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.4,
+    "from_cache": false
   }
 }
