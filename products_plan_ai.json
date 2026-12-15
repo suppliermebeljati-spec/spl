@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:14:36",
-  "count": 3003,
+  "generated_at": "2026-12-15T22:20:53",
+  "count": 3005,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -75075,6 +75075,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1859.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Maroon, Detail Panel Berlapis Kayu Jati",
+      "base_title": "Pintu Ukir Klasik Mewah Maroon, Detail Panel Berlapis Kayu Jati",
+      "sku": "SKF-CYQ54Z",
+      "base_sku": "SKF-CYQ54Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Solid",
+      "color": "Maroon Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati mewah dengan finishing cat maroon elegan. Desain panel ukir klasik menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel vertikal berukir geometris, memberikan kesan kokoh dan megah. Cocok untuk ruang tamu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu ganda kayu jati ukir klasik warna maroon dengan panel vertikal mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Maroon Ukir Mewah",
+      "seo_slug": "pintu-kayu-jati-klasik-maroon-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1860.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Mewah, Finishing Maroon Elegan",
+      "base_title": "Pintu Ukir Klasik Jepara Mewah, Finishing Maroon Elegan",
+      "sku": "SKF-UMM933",
+      "base_sku": "SKF-UMM933",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Solid",
+      "color": "Maroon Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir dengan desain panel geometris mewah, menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Desain panel berlapis dengan motif diagonal yang tegas, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna maroon dengan panel geometris mewah",
+      "seo_title": "Pintu Ukir Jati Maroon Klasik Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-maroon-klasik",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1861.webp"
       ]
     }
   ]
