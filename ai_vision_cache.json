@@ -59310,5 +59310,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1546.webp::100532::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Jendela Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir dengan panel kaca memberikan kesan megah dan elegan. Desain klasik ini sangat cocok untuk ruang tamu utama Anda.",
+    "extra": "Pintu ganda dengan bingkai solid dan panel kaca berbingkai kayu, menampilkan detail ukiran halus pada bagian bawah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel kaca jendela, finishing cokelat madu mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Kaca Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-jati-panel-kaca",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1546.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1547.webp::99040::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Jendela Kayu Solid",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir dengan panel kaca memberikan kesan megah dan elegan pada setiap ruangan. Desain klasik ini memadukan kekuatan kayu alami dengan sentuhan cahaya.",
+    "extra": "Pintu ganda dengan bingkai kayu jati solid dan panel kaca transparan, cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu ganda kayu jati ukir klasik dengan panel jendela kaca warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Kaca Mewah",
+    "seo_slug": "pintu-ukir-klasik-jati-panel-kaca",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1547.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.6,
+    "from_cache": false
   }
 }
