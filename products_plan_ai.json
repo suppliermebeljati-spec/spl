@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T08:20:26",
-  "count": 2789,
+  "generated_at": "2026-12-15T08:26:42",
+  "count": 2791,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -69725,6 +69725,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1645.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Gebyok Mewah",
+      "sku": "SKF-8VYF6Z",
+      "base_sku": "SKF-8VYF6Z",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Jawa",
+      "ai_description": "Pintu kayu jati ukir megah dengan desain gebyok klasik. menampilkan kesan kemewahan tradisional pada hunian Anda.",
+      "extra": "Pintu ganda dengan panel kaca di bagian atas dan ukiran solid di bagian bawah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu ganda ukir kayu jati klasik warna cokelat tua dengan panel kaca",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Gebyok Sultan Klasik",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1646.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hitam Modern dengan Kaca Jendela Mewah",
+      "base_title": "Pintu Ukir Klasik Hitam Modern dengan Kaca Jendela Mewah",
+      "sku": "SKF-RGBVN7",
+      "base_sku": "SKF-RGBVN7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen kaca bening",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hitam elegan. Desainnya memadukan kemegahan ukiran klasik dan sentuhan modern kaca.",
+      "extra": "Memiliki panel kaca besar di bagian atas dan bawah, memberikan kesan lapang dan mewah untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni hitam klasik dengan panel kaca jendela bergaya modern",
+      "seo_title": "Pintu Klasik Hitam Kayu Mahoni Kaca Mewah",
+      "seo_slug": "pintu-ukir-klasik-hitam-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1647.webp"
       ]
     }
   ]
