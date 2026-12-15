@@ -63358,5 +63358,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1730.webp::113252::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Mahkota Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural dengan aksen emas",
+    "color": "Cokelat Madu & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir jati premium dengan desain megah dan sentuhan mahkota emas. Cocok mempercantik ruang utama bernuansa mewah.",
+    "extra": "Memiliki panel ukiran detail di bagian tengah dan bingkai mewah dengan aksen ornamen emas.",
+    "seo_alt": "Pintu ukir jati klasik mewah dengan motif mahkota emas untuk ruang tamu utama",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1730.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1731.webp::104448::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Navy, Detail Panel Berlapis",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Silver",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan sentuhan ukiran mewah dan panel vertikal yang berkelas.",
+    "extra": "Dilengkapi dengan ornamen ukiran mahkota di bagian atas dan handle aksen berwarna silver, sangat cocok untuk ruang utama.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna navy dengan ukiran mahkota dan panel vertikal mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Mewah Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1731.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 50.3,
+    "from_cache": false
   }
 }
