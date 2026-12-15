@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T17:40:19",
-  "count": 2935,
+  "generated_at": "2026-12-15T17:49:25",
+  "count": 2937,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -73375,6 +73375,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1791.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Biru Navy Ukir Mahkota Kayu Mahoni",
+      "base_title": "Pintu Klasik Mewah Biru Navy Ukir Mahkota Kayu Mahoni",
+      "sku": "SKF-44PSAS",
+      "base_sku": "SKF-44PSAS",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Navy & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu utama megah dari Kayu Mahoni dengan finishing duco biru navy elegan. Detail ukiran mahkota emas menampilkan kesan kemewahan abadi.",
+      "extra": "Dilengkapi dengan aksen ukiran mahkota di bagian atas dan gagang kuningan mewah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik biru navy dengan ukiran mahkota emas mewah",
+      "seo_title": "Pintu Klasik Biru Navy Ukir Mahkota Kayu Mahoni",
+      "seo_slug": "pintu-klasik-biru-navy-ukir-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1792.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Panel Abu Gelap Kayu Mahoni Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Panel Abu Gelap Kayu Mahoni Elegan",
+      "sku": "SKF-TUG6TK",
+      "base_sku": "SKF-TUG6TK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Gelap & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu panel mewah berbahan Kayu Mahoni dengan finishing duco abu gelap. Desain ukiran elegan menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan panel ukiran detail pada setiap bagian pintu.",
+      "seo_alt": "Pintu kayu mahoni klasik panel abu gelap dengan ukiran mahkota mewah",
+      "seo_title": "Pintu Klasik Mahoni Abu Gelap Ukir Mahkota",
+      "seo_slug": "pintu-klasik-mahoni-abu-gelap-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1793.webp"
       ]
     }
   ]
