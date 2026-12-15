@@ -65558,5 +65558,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1830.webp::95160::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah, Finishing Ivory, Sentuhan Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior Anda.",
+    "extra": "Dilengkapi ukiran mahkota di bagian atas dan aksen bingkai emas pada panel pintu.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing ivory dengan ukiran mahkota emas",
+    "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mahkota Sultan",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1830.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1831.webp::93990::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir klasik dengan desain megah, menampilkan kesan kemewahan abadi pada ruang utama Anda.",
+    "extra": "Memiliki panel kaca di bagian tengah dan ukiran detail pada kusen, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu ukir klasik kayu jati finishing natural dengan panel kaca mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Natural Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1831.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 47.9,
+    "from_cache": false
   }
 }
