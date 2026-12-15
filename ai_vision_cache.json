@@ -65470,5 +65470,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 49.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1826.webp::94292::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Motif Gebyok",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Jawa",
+    "description": "Pintu kayu jati ukir mewah dengan desain klasik Jawa yang kokoh. Detail ukiran geometris dan panel memberikan kesan megah pada setiap ruangan.",
+    "extra": "Pintu panel ganda dengan ukiran relief motif geometris khas Jepara, sangat cocok untuk ruang tamu utama atau ruang kerja.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel dan motif gebyok mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1826.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1827.webp::104850::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Modern, Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural/Semi-doff",
+    "color": "Cokelat Tua",
+    "style": "Klasik Modern",
+    "description": "Pintu kayu jati dengan desain panel modern berpadu ukiran klasik, menampilkan kesan kemewahan elegan pada hunian Anda.",
+    "extra": "Memiliki panel persegi panjang dengan detail ukiran halus di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik modern warna cokelat tua dengan panel persegi",
+    "seo_title": "Pintu Jati Klasik Modern Cokelat Tua Sultan Furniture",
+    "seo_slug": "pintu-jati-klasik-modern-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1827.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.4,
+    "from_cache": false
   }
 }
