@@ -59398,5 +59398,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1550.webp::91036::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Sage, Finishing Duco Mewah Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco hijau sage menampilkan kesan elegan pada interior mewah Anda. Desain ukiran klasik memancarkan kemegahan abadi.",
+    "extra": "Pintu panel dengan bingkai tegas, finishing duco solid warna hijau sage, cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik finishing duco hijau sage gaya Eropa",
+    "seo_title": "Pintu Klasik Hijau Sage Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-hijau-sage-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1550.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1551.webp::121670::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Hijau Emerald Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Emerald & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco hijau emerald. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Dilengkapi panel ukiran detail dan aksen kuningan pada gagang pintu, sangat cocok untuk ruang tamu utama atau lobi mewah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing hijau emerald dengan aksen emas",
+    "seo_title": "Pintu Klasik Mahoni Hijau Emerald Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-hijau-emerald",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1551.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.3,
+    "from_cache": false
   }
 }
