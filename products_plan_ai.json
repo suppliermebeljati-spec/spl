@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:06:12",
-  "count": 3001,
+  "generated_at": "2026-12-15T22:14:36",
+  "count": 3003,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -75025,6 +75025,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1857.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hijau Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hijau Tua",
+      "sku": "SKF-RTTMBH",
+      "base_sku": "SKF-RTTMBH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco hijau tua elegan, menampilkan ukiran mewah dan aksen emas yang megah untuk ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel vertikal, dilengkapi ornamen ukiran klasik di bagian atas dan handle kuningan mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Hijau Tua Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1858.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Mewah, Desain Panel Berlapis Kayu Jati",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Mewah, Desain Panel Berlapis Kayu Jati",
+      "sku": "SKF-Q4PG3E",
+      "base_sku": "SKF-Q4PG3E",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Jati dengan finishing duco merah maroon elegan. Desain panel ukir menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu memiliki dua panel vertikal dengan motif berlapis (reeding) dan dilengkapi dengan kusen kokoh. Cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu ganda kayu jati finishing duco merah maroon dengan desain panel ukir klasik mewah",
+      "seo_title": "Pintu Kayu Jati Merah Maroon Klasik Mewah Sultan Furniture",
+      "seo_slug": "pintu-jati-klasik-merah-maroon-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1859.webp"
       ]
     }
   ]
