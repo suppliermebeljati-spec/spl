@@ -65866,5 +65866,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 68.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1844.webp::90596::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Vertikal Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda elegan dari Kayu Jati dengan panel vertikal dan ukiran halus, menampilkan kesan kemewahan alami pada hunian Anda.",
+    "extra": "Desain pintu ganda dengan panel bertekstur horizontal dan bingkai solid, sangat cocok untuk ruang utama atau ruang tamu mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal cokelat tua untuk ruang tamu mewah",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Cokelat Tua",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1844.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 111.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1845.webp::91734::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Mewah, Finishing Natural Kayu Jati Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural/Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan desain klasik Eropa. Menawarkan kemewahan alami dan sentuhan elegan untuk ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel kaca transparan, dilengkapi ukiran detail di bagian atas dan bingkai kokoh.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda dengan panel kaca finishing cokelat madu",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1845.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.8,
+    "from_cache": false
   }
 }
