@@ -66746,5 +66746,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 66.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1884.webp::82206::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Mahoni Finishing Dove Grey Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu-abu Dove, Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco abu-abu elegan. Desain ukiran panel menampilkan kesan kemegahan klasik pada hunian Anda.",
+    "extra": "Pintu ganda dengan panel persegi panjang berukir halus, dilengkapi dengan lis dekoratif dan aksen bingkai atas berwarna gelap.",
+    "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni finishing abu-abu dove dengan desain panel mewah",
+    "seo_title": "Pintu Klasik Mahoni Abu-abu Dove Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-abu-abu-dove",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1884.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 96.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1885.webp::84384::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Antique Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Antique",
+    "color": "Hijau Olive & Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir dengan desain klasik Eropa, memberikan kesan megah dan elegan pada setiap ruangan utama Anda.",
+    "extra": "Pintu ganda dengan panel ukiran vertikal, finishing antique memberikan kedalaman visual yang mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik warna hijau olive finishing antique untuk ruang tamu mewah",
+    "seo_title": "Pintu Kayu Jati Klasik Ukir Hijau Olive Sultan Klasik",
+    "seo_slug": "pintu-kayu-jati-ukir-klasik-hijau-olive",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1885.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.4,
+    "from_cache": false
   }
 }
