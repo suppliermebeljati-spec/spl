@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T19:37:55",
-  "count": 2963,
+  "generated_at": "2026-12-15T19:45:16",
+  "count": 2965,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -74075,6 +74075,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1819.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Motif Panel Tebal Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Motif Panel Tebal Elegan",
+      "sku": "SKF-WW57ZZ",
+      "base_sku": "SKF-WW57ZZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu jati ukir megah dengan panel tebal, menampilkan kemewahan ukiran klasik Jepara. Cocok mempercantik ruang utama Anda.",
+      "extra": "Memiliki panel ukiran bundar di bagian tengah, bingkai solid, dan desain pintu ganda yang kokoh.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel bundar cokelat tua untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Mewah Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1820.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Panel Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Panel Mewah",
+      "sku": "SKF-DSQJA9",
+      "base_sku": "SKF-DSQJA9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Cokelat Tua",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan panel berbingkai elegan, menampilkan kesan kemewahan klasik pada setiap ruangan.",
+      "extra": "Memiliki panel ukiran berulang dan desain pintu ganda yang kokoh, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel cokelat tua bergaya Eropa",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Panel Mewah",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-panel",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1821.webp"
       ]
     }
   ]
