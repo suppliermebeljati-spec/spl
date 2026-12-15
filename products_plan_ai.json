@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T01:28:18",
-  "count": 2671,
+  "generated_at": "2026-12-15T01:33:52",
+  "count": 2673,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -66775,6 +66775,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1527.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Gold, Elegan untuk Ruang Utama",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Gold, Elegan untuk Ruang Utama",
+      "sku": "SKF-B9UNE4",
+      "base_sku": "SKF-B9UNE4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Emas Champagne & Krem",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan sentuhan ukiran elegan dan finishing gold leaf. Ciptakan kemegahan arsitektur pada hunian Anda.",
+      "extra": "Desain panel ganda dengan bingkai ukiran mewah dan aksen kuningan pada bagian tengah pintu.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf dengan panel elegan",
+      "seo_title": "Pintu Klasik Mahoni Gold Leaf Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1528.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory dengan Ukiran Mahkota",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory dengan Ukiran Mahkota",
+      "sku": "SKF-6HL367",
+      "base_sku": "SKF-6HL367",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Detail ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Memiliki panel tengah berukir detail floral dan bingkai ukiran mahkota di bagian atas. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco ivory dengan ukiran mahkota emas",
+      "seo_title": "Pintu Klasik Mahoni Duco Ivory Ukir Mahkota Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-ivory",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1529.webp"
       ]
     }
   ]

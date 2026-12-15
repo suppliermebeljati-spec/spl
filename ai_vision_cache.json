@@ -58914,5 +58914,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1528.webp::109084::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Gold, Elegan untuk Ruang Utama",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Gold Leaf",
+    "color": "Emas Champagne & Krem",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan sentuhan ukiran elegan dan finishing gold leaf. Ciptakan kemegahan arsitektur pada hunian Anda.",
+    "extra": "Desain panel ganda dengan bingkai ukiran mewah dan aksen kuningan pada bagian tengah pintu.",
+    "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing gold leaf dengan panel elegan",
+    "seo_title": "Pintu Klasik Mahoni Gold Leaf Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold-leaf",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1528.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1529.webp::106992::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory dengan Ukiran Mahkota",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Detail ukiran mahkota dan aksen emas menampilkan kesan kemegahan pada interior Anda.",
+    "extra": "Memiliki panel tengah berukir detail floral dan bingkai ukiran mahkota di bagian atas. Cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco ivory dengan ukiran mahkota emas",
+    "seo_title": "Pintu Klasik Mahoni Duco Ivory Ukir Mahkota Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1529.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 55.3,
+    "from_cache": false
   }
 }
