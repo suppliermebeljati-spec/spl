@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:24:26",
-  "count": 2707,
+  "generated_at": "2026-12-15T03:31:59",
+  "count": 2709,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -67675,6 +67675,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1563.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Putih",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Putih",
+      "sku": "SKF-RVZXDH",
+      "base_sku": "SKF-RVZXDH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih gading dengan aksen cokelat gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco putih elegan. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Memiliki panel tengah berukir detail floral dan bingkai kayu tebal berwarna cokelat gelap.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing duco putih dengan ukiran floral",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Putih Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1564.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Abu Tua Kayu Jati Motif Panel Mewah",
+      "base_title": "Pintu Ukir Klasik Abu Tua Kayu Jati Motif Panel Mewah",
+      "sku": "SKF-NECJSD",
+      "base_sku": "SKF-NECJSD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Abu Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan finishing cat duco abu tua, menampilkan panel ukiran elegan yang memadukan kemewahan klasik dan sentuhan modern.",
+      "extra": "Dilengkapi dengan detail ukiran melingkar di bagian tengah dan gagang pintu klasik, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna abu tua dengan panel dekoratif dan gagang kuningan",
+      "seo_title": "Pintu Jati Klasik Abu Tua Panel Ukir Mewah",
+      "seo_slug": "pintu-jati-klasik-abu-tua-panel-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1565.webp"
       ]
     }
   ]
