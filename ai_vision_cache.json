@@ -60938,5 +60938,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 63.3,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1620.webp::102110::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Sultan, Finishing Navy Solid Ukir Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy yang mewah, menampilkan ukiran klasik elegan untuk sentuhan kemegahan ruang Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran bundar di bagian tengah atas, sangat cocok untuk ruang utama atau foyer.",
+    "seo_alt": "Pintu kayu Mahoni finishing navy klasik dengan ukiran bundar mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Sultan",
+    "seo_slug": "pintu-klasik-navy-mahoni-sultan",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1620.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 75.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1621.webp::140078::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Navy, Sentuhan Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Blue & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy elegan, menampilkan ukiran mewah dan sentuhan aksen kuningan klasik.",
+    "extra": "Pintu tinggi dengan panel vertikal, dilengkapi ornamen bundar di bagian tengah atas dan handle kuningan antik. Cocok untuk ruang utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna navy dengan ukiran emas dan handle kuningan mewah",
+    "seo_title": "Pintu Klasik Navy Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-klasik-navy-mahoni-ukir-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1621.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 67.5,
+    "from_cache": false
   }
 }
