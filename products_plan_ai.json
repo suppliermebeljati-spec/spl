@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:10:14",
-  "count": 2851,
+  "generated_at": "2026-12-15T12:17:11",
+  "count": 2853,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -71275,6 +71275,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1707.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Biru Tua Mewah, Detail Panel Vertikal Elegan",
+      "base_title": "Pintu Ukir Klasik Biru Tua Mewah, Detail Panel Vertikal Elegan",
+      "sku": "SKF-B5QMQH",
+      "base_sku": "SKF-B5QMQH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain panel vertikal dan ukiran emas menampilkan kesan kemegahan klasik.",
+      "extra": "Dilengkapi dengan ornamen ukiran bundar di bagian tengah atas dan gagang pintu elegan berwarna emas.",
+      "seo_alt": "Pintu kayu mahoni klasik warna biru tua dengan ukiran emas dan panel vertikal",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1708.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Biru Tua Mewah, Detail Panel Vertikal Elegan",
+      "base_title": "Pintu Ukir Klasik Biru Tua Mewah, Detail Panel Vertikal Elegan",
+      "sku": "SKF-DUW3YG",
+      "base_sku": "SKF-DUW3YG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco biru tua. Desain panel vertikal dan ukiran emas menampilkan kesan kemegahan klasik.",
+      "extra": "Dilengkapi dengan ornamen ukiran bundar di bagian tengah dan gagang pintu berwarna emas, sangat cocok untuk ruang utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni klasik warna biru tua dengan ukiran emas dan panel vertikal mewah",
+      "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-biru-mahoni-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1709.webp"
       ]
     }
   ]
