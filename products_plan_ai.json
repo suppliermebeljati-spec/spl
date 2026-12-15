@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:09:34",
-  "count": 2867,
+  "generated_at": "2026-12-15T13:17:10",
+  "count": 2869,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -71675,6 +71675,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1723.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+      "sku": "SKF-KUTGQX",
+      "base_sku": "SKF-KUTGQX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah dengan sentuhan mahkota elegan, menciptakan kemewahan abadi pada setiap ruangan Anda.",
+      "extra": "Desain panel ganda dengan ukiran detail mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik Jepara dengan motif mahkota warna cokelat madu",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Motif Mahkota Sultan",
+      "seo_slug": "pintu-ukir-klasik-jati-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1724.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Emerald",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Hijau Emerald",
+      "sku": "SKF-W6GEBR",
+      "base_sku": "SKF-W6GEBR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Emerald & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau emerald mewah, menampilkan ukiran elegan dan sentuhan aksen emas klasik.",
+      "extra": "Desain panel ganda dengan bingkai ukir detail dan pegangan kuningan mewah, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau emerald dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Mahoni Hijau Emerald Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-hijau-emerald",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1725.webp"
       ]
     }
   ]
