@@ -63138,5 +63138,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 56.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1720.webp::99948::gemma4:e4b::v3.3": {
+    "title": "Pintu Klasik Mewah Ukir Mahkota Finishing Navy Gelap Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Navy Gelap",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco navy gelap, menampilkan kemewahan ukiran mahkota yang anggun untuk ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan aksen ukiran mahkota di bagian atas, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu Mahoni klasik navy gelap dengan ukiran mahkota mewah",
+    "seo_title": "Pintu Klasik Mahoni Navy Ukir Mahkota Sultan",
+    "seo_slug": "pintu-klasik-mahoni-navy-ukir-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1720.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1721.webp::112366::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Krem, Emas, Cokelat Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan sentuhan finishing emas mewah. Desainnya memancarkan keagungan untuk ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel ukiran detail dan aksen bingkai emas yang sangat mewah, cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing emas mewah bergaya Eropa",
+    "seo_title": "Pintu Ukir Klasik Mahoni Gold Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1721.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 51.8,
+    "from_cache": false
   }
 }
