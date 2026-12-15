@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:28:44",
-  "count": 2653,
+  "generated_at": "2026-12-15T00:34:53",
+  "count": 2655,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -66325,6 +66325,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1509.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hitam Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Hitam Elegan",
+      "sku": "SKF-6A8EW4",
+      "base_sku": "SKF-6A8EW4",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hitam pekat dengan aksen gelap",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hitam memberikan kesan megah dan elegan untuk ruang utama Anda. Desain ukiran klasik memancarkan kemewahan abadi.",
+      "extra": "Pintu panel dengan desain bundar di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu Mahoni klasik finishing duco hitam dengan panel bundar mewah",
+      "seo_title": "Pintu Klasik Mahoni Hitam Duco Mewah",
+      "seo_slug": "pintu-klasik-mahoni-hitam-duco",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "62500000",
+      "image_files": [
+        "pintu-ukir-klasik-1510.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah, Finishing Duco Champagne, Sentuhan Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah, Finishing Duco Champagne, Sentuhan Elegan",
+      "sku": "SKF-WS7XB6",
+      "base_sku": "SKF-WS7XB6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Cokelat Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco champagne. Desain ukiran elegan ini memperkuat nuansa kemewahan klasik pada interior Anda.",
+      "extra": "Dilengkapi dengan aksen ukiran mahkota di bagian atas dan gagang kuningan mewah. Cocok untuk ruang utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco champagne dengan aksen mahkota",
+      "seo_title": "Pintu Klasik Mahoni Duco Champagne Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1511.webp"
       ]
     }
   ]
