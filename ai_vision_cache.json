@@ -60146,5 +60146,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1584.webp::75900::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Model Doble Panel Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu ganda ukir mewah dari Kayu Jati, menampilkan detail panel kaca dan ornamen ukiran klasik yang anggun. Cocok mempercantik ruang utama Anda.",
+    "extra": "Pintu model double panel dengan bingkai ukir detail dan kaca transparan, memberikan kesan megah pada pintu masuk utama.",
+    "seo_alt": "Pintu ukir kayu jati klasik model double panel dengan finishing cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Double Panel Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-double-panel",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1584.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 115.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1585.webp::105670::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Floral Emas Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco & Ukiran Emas",
+    "color": "Putih Gading & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Jati dengan sentuhan finishing Duco putih dan aksen ukiran emas mewah. Cocok mempercantik ruang utama Anda.",
+    "extra": "Dilengkapi panel vertikal berukir detail floral dan bingkai emas yang memberikan kesan sangat mewah. Ideal untuk ruang tamu utama.",
+    "seo_alt": "Pintu ukir klasik Kayu Jati warna putih gading dengan ukiran emas motif floral mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Putih Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKJ",
+    "source_image": "pintu-ukir-klasik-1585.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.0,
+    "from_cache": false
   }
 }
