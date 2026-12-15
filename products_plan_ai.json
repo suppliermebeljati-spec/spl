@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:13:01",
-  "count": 2737,
+  "generated_at": "2026-12-15T05:18:50",
+  "count": 2739,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -68425,6 +68425,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1593.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Putih, Detail Ukiran Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Putih, Detail Ukiran Mahkota Elegan",
+      "sku": "SKF-T35U6P",
+      "base_sku": "SKF-T35U6P",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco putih, menampilkan ukiran klasik megah nan anggun untuk sentuhan elegan ruang utama.",
+      "extra": "Desain panel ganda dengan ukiran floral dan mahkota di bagian atas, memberikan kesan kemegahan arsitektur klasik.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik putih dengan panel ganda dan detail mahkota mewah",
+      "seo_title": "Pintu Klasik Putih Ukir Mahkota Kayu Mahoni Mewah",
+      "seo_slug": "pintu-ukir-klasik-putih-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1594.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegance Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Gold Elegance Jepara",
+      "sku": "SKF-564MCP",
+      "base_sku": "SKF-564MCP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco dengan aksen Gold Leaf",
+      "color": "Putih Gading dan Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni, menampilkan ukiran elegan dan finishing duco putih berpadu aksen emas mewah.",
+      "extra": "Desain pintu ganda dengan panel vertikal, dilengkapi dengan ornamen ukiran timbul di bagian atas dan handle kuningan.",
+      "seo_alt": "Pintu ganda ukir klasik Mahoni putih dengan aksen emas mewah gaya Eropa",
+      "seo_title": "Pintu Ukir Klasik Mahoni Putih Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1595.webp"
       ]
     }
   ]
