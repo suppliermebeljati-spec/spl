@@ -65294,5 +65294,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1818.webp::96042::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan mahkota, menawarkan kemewahan abadi untuk ruang utama Anda.",
+    "extra": "Ukiran panel berulang dengan detail mahkota di bagian atas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat tua",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1818.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 106.7,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1819.webp::105080::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jepara Kayu Jati Motif Mahkota Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu jati ukir megah dengan desain mahkota elegan, menampilkan kesan kemewahan abadi pada ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail dan bingkai tebal, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat tua",
+    "seo_title": "Pintu Jati Ukir Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-klasik-jati-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1819.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 79.1,
+    "from_cache": false
   }
 }
