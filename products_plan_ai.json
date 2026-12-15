@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T02:06:28",
-  "count": 2683,
+  "generated_at": "2026-12-15T02:12:48",
+  "count": 2685,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -67075,6 +67075,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1539.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+      "base_title": "Pintu Ukir Klasik Hijau Tua Mewah, Detail Panel Berlapis Kayu Mahoni",
+      "sku": "SKF-EVKFX9",
+      "base_sku": "SKF-EVKFX9",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco hijau tua. Desain panel ukir elegan ini memperkaya nuansa interior klasik Anda.",
+      "extra": "Memiliki panel ukiran detail di bagian tengah dan aksen bingkai tebal, sangat cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu kayu mahoni klasik warna hijau tua dengan ukiran panel mewah",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1540.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Berlapis Emas",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Panel Berlapis Emas",
+      "sku": "SKF-RRBUD7",
+      "base_sku": "SKF-RRBUD7",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco & Emas",
+      "color": "Krem, Emas, Cokelat",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ganda elegan dari Kayu Jati dengan panel kaca dan aksen ukiran mewah. menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel kaca transparan di bagian atas dan panel solid di bagian bawah, dipertegas dengan lis ukiran halus.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Jati finishing emas dengan panel kaca untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Emas Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1541.webp"
       ]
     }
   ]
