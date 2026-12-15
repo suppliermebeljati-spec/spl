@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T02:19:37",
-  "count": 2687,
+  "generated_at": "2026-12-15T02:25:22",
+  "count": 2689,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -67175,6 +67175,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1543.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mahoni Mewah, Finishing Duco Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mahoni Mewah, Finishing Duco Champagne Elegan",
+      "sku": "SKF-TMDGK3",
+      "base_sku": "SKF-TMDGK3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Cokelat Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco champagne, menampilkan kesan kemewahan klasik pada hunian Anda.",
+      "extra": "Desain panel vertikal dengan ukiran relief elegan di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni finishing duco champagne dengan panel vertikal mewah",
+      "seo_title": "Pintu Ukir Mahoni Klasik Duco Champagne Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1544.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Vertikal Panel Tebal",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Vertikal Panel Tebal",
+      "sku": "SKF-ZZJ27N",
+      "base_sku": "SKF-ZZJ27N",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Dark Brown",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati kokoh dengan panel vertikal elegan, menawarkan sentuhan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Desain panel melingkar di bagian tengah pintu, memberikan aksen visual yang kuat dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal dan aksen melingkar warna cokelat tua",
+      "seo_title": "Pintu Jati Klasik Panel Vertikal Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1545.webp"
       ]
     }
   ]
