@@ -64766,5 +64766,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1794.webp::93058::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir megah dari Kayu Jati, menampilkan detail ukiran klasik yang mewah. Cocok mempercantik ruang utama dengan sentuhan elegan.",
+    "extra": "Desain pintu panel dengan bagian tengah kaca, ukiran detail pada kusen dan panel kayu.",
+    "seo_alt": "Pintu ukir klasik Kayu Jati finishing natural dengan panel kaca mewah",
+    "seo_title": "Pintu Ukir Klasik Kayu Jati Natural Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-jati-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1794.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 84.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1795.webp::93214::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan aksen mahkota, menawarkan kemewahan abadi untuk ruang utama Anda. Desainnya memancarkan keagungan arsitektur klasik.",
+    "extra": "Memiliki panel kaca di bagian tengah dan ukiran detail mahkota di bagian atas pintu.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota berwarna cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1795.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 65.0,
+    "from_cache": false
   }
 }
