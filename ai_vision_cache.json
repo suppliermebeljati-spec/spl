@@ -60278,5 +60278,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 47.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1590.webp::82208::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Krem Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco krem. Desain ukiran elegan ini memperkaya nuansa interior klasik Anda.",
+    "extra": "Memiliki panel melengkung khas pintu klasik, memberikan kesan megah dan kokoh untuk ruang utama.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco krem dengan panel melengkung mewah",
+    "seo_title": "Pintu Klasik Mahoni Duco Krem Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-krem",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1590.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 89.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1591.webp::82754::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory Modern Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory & Cokelat Tua",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran melingkar menampilkan kesan kemewahan klasik pada interior Anda.",
+    "extra": "Pintu panel dengan relief melingkar di bagian tengah, dikombinasikan dengan bingkai kayu berwarna cokelat tua.",
+    "seo_alt": "Pintu panel kayu mahoni finishing duco ivory dengan ukiran melingkar gaya klasik",
+    "seo_title": "Pintu Klasik Duco Ivory Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-duco-ivory-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1591.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 69.3,
+    "from_cache": false
   }
 }

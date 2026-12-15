@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:58:11",
-  "count": 2733,
+  "generated_at": "2026-12-15T05:05:32",
+  "count": 2735,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -68325,6 +68325,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1589.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Krem Elegan Jepara",
+      "sku": "SKF-JNVVZR",
+      "base_sku": "SKF-JNVVZR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Krem Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco krem. Desain ukiran elegan ini memperkaya nuansa interior klasik Anda.",
+      "extra": "Memiliki panel melengkung khas pintu klasik, memberikan kesan megah dan kokoh untuk ruang utama.",
+      "seo_alt": "Pintu kayu mahoni klasik finishing duco krem dengan panel melengkung mewah",
+      "seo_title": "Pintu Klasik Mahoni Duco Krem Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-krem",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1590.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory Modern Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Ivory Modern Elegan",
+      "sku": "SKF-PF82CE",
+      "base_sku": "SKF-PF82CE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ivory & Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran melingkar menampilkan kesan kemewahan klasik pada interior Anda.",
+      "extra": "Pintu panel dengan relief melingkar di bagian tengah, dikombinasikan dengan bingkai kayu berwarna cokelat tua.",
+      "seo_alt": "Pintu panel kayu mahoni finishing duco ivory dengan ukiran melingkar gaya klasik",
+      "seo_title": "Pintu Klasik Duco Ivory Kayu Mahoni Sultan Klasik",
+      "seo_slug": "pintu-klasik-duco-ivory-kayu-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1591.webp"
       ]
     }
   ]
