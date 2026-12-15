@@ -64898,5 +64898,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 73.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1800.webp::94106::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah, Finishing Ivory, Detail Jendela Kaca",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Cokelat Muda",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ivory elegan. Desain ukiran klasik memancarkan kemewahan untuk ruang utama Anda.",
+    "extra": "Memiliki panel kaca di bagian tengah dan bingkai ukiran halus khas gaya Eropa.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik finishing ivory dengan panel kaca",
+    "seo_title": "Pintu Klasik Mahoni Ivory Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1800.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 113.6,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1801.webp::89480::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Finishing Natural Rustic Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu ukir jati dengan desain klasik mewah, menampilkan serat kayu alami dan finishing cokelat madu yang elegan untuk ruang utama Anda.",
+    "extra": "Pintu panel dengan detail ukiran halus di bagian atas, memberikan kesan megah dan kokoh pada fasad ruangan.",
+    "seo_alt": "Pintu ukir kayu jati klasik finishing cokelat madu dengan detail panel mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Sultan Furniture",
+    "seo_slug": "pintu-ukir-jati-klasik-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1801.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 77.6,
+    "from_cache": false
   }
 }
