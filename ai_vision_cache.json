@@ -65382,5 +65382,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1822.webp::96708::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Berlapis Finishing Cokelat",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir megah dengan panel detail, menawarkan kemewahan abadi untuk ruang utama Anda. Desain klasik ini sangat elegan.",
+    "extra": "Memiliki ukiran panel pada bagian tengah dan bingkai pintu yang kokoh, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel cokelat tua bergaya Eropa mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Panel Cokelat",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1822.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1823.webp::98758::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Desain Panel Kayu Solid Premium",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Cokelat Tua",
+    "color": "Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu jati ukir dengan panel solid memberikan kesan megah dan elegan pada setiap ruangan. Detail ukiran klasik memperkuat nuansa kemewahan abadi.",
+    "extra": "Pintu panel dengan desain pintu ganda, menampilkan ukiran relief klasik yang mendalam, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel cokelat tua, desain mewah untuk interior elegan",
+    "seo_title": "Pintu Ukir Jati Klasik Mewah Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-jati-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1823.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 60.2,
+    "from_cache": false
   }
 }
