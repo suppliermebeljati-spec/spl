@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:15:56",
-  "count": 2649,
+  "generated_at": "2026-12-15T00:23:08",
+  "count": 2651,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -66225,6 +66225,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1505.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Solid Warna Champagne Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Solid Warna Champagne Elegan",
+      "sku": "SKF-RDWUEK",
+      "base_sku": "SKF-RDWUEK",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Champagne & Cokelat Muda",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco solid warna champagne. Desain ukiran klasik menampilkan kesan elegan pada interior Anda.",
+      "extra": "Dilengkapi panel ukiran melingkar berdetail mewah, sangat cocok untuk ruang tamu utama atau kamar tidur utama.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik finishing duco champagne dengan panel dekoratif",
+      "seo_title": "Pintu Klasik Mahoni Duco Champagne Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-champagne",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1506.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "sku": "SKF-3SFCGM",
+      "base_sku": "SKF-3SFCGM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu ukir mewah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang elegan. Cocok mempercantik interior rumah bergaya megah.",
+      "extra": "Desain panel pintu dengan bingkai ukiran khas Jepara, memberikan kesan kokoh dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik finishing natural dengan panel mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1507.webp"
       ]
     }
   ]
