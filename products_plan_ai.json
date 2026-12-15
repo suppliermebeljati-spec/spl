@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T08:06:27",
-  "count": 2785,
+  "generated_at": "2026-12-15T08:13:17",
+  "count": 2787,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -69625,6 +69625,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1641.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Hijau Tua Sultan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Hijau Tua Sultan",
+      "sku": "SKF-NX92QH",
+      "base_sku": "SKF-NX92QH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni dengan finishing duco hijau tua, menampilkan kemewahan ukiran klasik Eropa yang elegan.",
+      "extra": "Dilengkapi dengan aksen kuningan pada gagang pintu dan panel ukiran yang detail, sangat cocok untuk ruang utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda kayu mahoni finishing duco hijau tua dengan ukiran klasik dan aksen kuningan",
+      "seo_title": "Pintu Klasik Hijau Tua Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1642.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Ungu Tua Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Ungu Tua Kayu Mahoni Jepara",
+      "sku": "SKF-VVPUPX",
+      "base_sku": "SKF-VVPUPX",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Ungu Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco ungu tua. Desain klasik elegan ini memperkuat nuansa kemewahan ruang utama Anda.",
+      "extra": "Pintu panel vertikal dengan aksen ukiran bundar di bagian tengah atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu Mahoni klasik warna ungu tua dengan ukiran panel mewah",
+      "seo_title": "Pintu Klasik Ungu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-klasik-ungu-mahoni-sultan",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1643.webp"
       ]
     }
   ]
