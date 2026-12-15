@@ -65162,5 +65162,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1812.webp::103896::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Solid Tebal",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan keagungan desain klasik Jepara. Cocok mempercantik ruang utama Anda.",
+    "extra": "Memiliki panel ukiran detail di bagian tengah, memberikan kesan megah dan kokoh. Ideal untuk ruang tamu utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat madu motif panel mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Mewah Sultan Furniture",
+    "seo_slug": "pintu-ukir-klasik-jati-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-1812.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1813.webp::145058::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Panel Kayu Natural Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu jati ukir panel dengan serat kayu alami yang menawan, menampilkan kesan kemewahan klasik pada setiap ruangan Anda.",
+    "extra": "Memiliki panel tengah dengan ukiran melingkar detail, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel tengah motif matahari warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Natural Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1813.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.5,
+    "from_cache": false
   }
 }
