@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:18:10",
-  "count": 2899,
+  "generated_at": "2026-12-15T15:24:40",
+  "count": 2901,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -72475,6 +72475,56 @@
       "price": "175000000",
       "image_files": [
         "pintu-ukir-klasik-1755.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni, Desain Eropa Elegan Sultan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni, Desain Eropa Elegan Sultan",
+      "sku": "SKF-7MWSYU",
+      "base_sku": "SKF-7MWSYU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco merah maroon dan aksen emas. menampilkan kesan kemegahan klasik pada ruang utama Anda.",
+      "extra": "Dilengkapi panel kaca berukir dan detail ornamen emas pada setiap daun pintu, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu ganda ukir klasik mewah Kayu Mahoni finishing duco merah maroon dengan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Merah Maroon Ukir Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-merah-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1756.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Cokelat Tua",
+      "sku": "SKF-XK3QNZ",
+      "base_sku": "SKF-XK3QNZ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Doff/Semi-Gloss",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Mahoni, menampilkan ukiran panel geometris yang elegan. Cocok memperkuat nuansa kemewahan ruang utama Anda.",
+      "extra": "Pintu ganda dengan desain panel berulang, memberikan kesan kokoh dan sangat formal. Ideal untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu ganda ukir klasik Kayu Mahoni warna cokelat tua dengan panel geometris mewah",
+      "seo_title": "Pintu Klasik Kayu Mahoni Ukir Panel Cokelat Tua",
+      "seo_slug": "pintu-ukir-klasik-kayu-mahoni-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1757.webp"
       ]
     }
   ]
