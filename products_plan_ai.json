@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:23:13",
-  "count": 2871,
+  "generated_at": "2026-12-15T13:31:50",
+  "count": 2873,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -71775,6 +71775,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1727.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Hijau Tua, Sentuhan Elegan Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Hijau Tua, Sentuhan Elegan Mahoni Jepara",
+      "sku": "SKF-QFTTDH",
+      "base_sku": "SKF-QFTTDH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Tua & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco hijau tua mewah, menampilkan ukiran emas elegan untuk sentuhan kemewahan klasik di hunian Anda.",
+      "extra": "Desain panel ganda dengan aksen ukiran relief berwarna emas, sangat cocok untuk ruang tamu utama atau foyer megah.",
+      "seo_alt": "Pintu kayu Mahoni ukir klasik warna hijau tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Hijau Tua Mahoni Ukir Emas Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1728.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Jepara Kayu Jati Finishing Natural Mewah",
+      "sku": "SKF-MKTWMF",
+      "base_sku": "SKF-MKTWMF",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu ukir megah dari Kayu Jati pilihan, menampilkan detail ukiran klasik yang elegan. Cocok mempercantik ruang utama dengan sentuhan kemewahan abadi.",
+      "extra": "Desain panel ganda dengan ukiran relief halus, memberikan kesan kokoh dan berkelas untuk pintu utama rumah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing cokelat madu, model panel mewah untuk ruang tamu",
+      "seo_title": "Pintu Ukir Kayu Jati Klasik Finishing Natural Sultan Klasik",
+      "seo_slug": "pintu-ukir-kayu-jati-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1729.webp"
       ]
     }
   ]
