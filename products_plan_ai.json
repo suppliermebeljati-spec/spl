@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T02:10:40",
-  "count": 3065,
+  "generated_at": "2026-12-16T02:16:46",
+  "count": 3067,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -76625,6 +76625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1921.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Madu Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Panel Kayu Madu Elegan",
+      "sku": "SKF-9LLB8R",
+      "base_sku": "SKF-9LLB8R",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati ukir klasik dengan panel detail motif timbul, menampilkan kesan kemewahan alami pada setiap ruangan Anda.",
+      "extra": "Memiliki dua panel utama dengan ukiran relief yang kaya detail, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural motif panel cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Panel Motif Natural",
+      "seo_slug": "pintu-ukir-jati-klasik-panel-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1922.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Vertikal Mewah Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Motif Vertikal Mewah Elegan",
+      "sku": "SKF-74G4CM",
+      "base_sku": "SKF-74G4CM",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan desain vertikal bergaris menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+      "extra": "Pintu memiliki panel bergaris vertikal yang tegas, bingkai pintu berwarna putih gading, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat madu",
+      "seo_title": "Pintu Jati Klasik Vertikal Finishing Natural",
+      "seo_slug": "pintu-jati-klasik-vertikal-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1923.webp"
       ]
     }
   ]
