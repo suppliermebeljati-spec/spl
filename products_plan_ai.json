@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:34:44",
-  "count": 3149,
+  "generated_at": "2026-12-16T07:43:28",
+  "count": 3151,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -78725,6 +78725,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-2005.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+      "sku": "SKF-PAJLAJ",
+      "base_sku": "SKF-PAJLAJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Rose & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco solid warna dusty rose. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Memiliki panel ukiran floral yang detail di bagian tengah, menampilkan kesan elegan pada interior rumah mewah.",
+      "seo_alt": "Pintu ukir klasik Kayu Mahoni warna dusty rose dengan ukiran floral mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Dusty Rose Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-2006.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Merah Maroon",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Merah Maroon",
+      "sku": "SKF-HHSVRJ",
+      "base_sku": "SKF-HHSVRJ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan ukiran elegan dan finishing duco merah maroon mewah. Cocok mempercantik ruang utama bergaya klasik.",
+      "extra": "Memiliki panel vertikal berbingkai ukiran detail di bagian tengah pintu.",
+      "seo_alt": "Pintu ukir klasik kayu mahoni finishing duco merah maroon dengan detail ukiran mewah",
+      "seo_title": "Pintu Ukir Klasik Mahoni Duco Merah Maroon Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-merah-maroon",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2007.webp"
       ]
     }
   ]

@@ -69430,5 +69430,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2006.webp::93560::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Solid",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Dusty Rose & Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco solid warna dusty rose. Desainnya memancarkan kemewahan klasik untuk ruang utama Anda.",
+    "extra": "Memiliki panel ukiran floral yang detail di bagian tengah, menampilkan kesan elegan pada interior rumah mewah.",
+    "seo_alt": "Pintu ukir klasik Kayu Mahoni warna dusty rose dengan ukiran floral mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Dusty Rose Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2006.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 89.3,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2007.webp::98680::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Duco Merah Maroon",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Merah Maroon & Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan ukiran elegan dan finishing duco merah maroon mewah. Cocok mempercantik ruang utama bergaya klasik.",
+    "extra": "Memiliki panel vertikal berbingkai ukiran detail di bagian tengah pintu.",
+    "seo_alt": "Pintu ukir klasik kayu mahoni finishing duco merah maroon dengan detail ukiran mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Duco Merah Maroon Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-merah-maroon",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2007.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.8,
+    "from_cache": false
   }
 }
