@@ -68858,5 +68858,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 60.7,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1980.webp::91452::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Biru Tua, Detail Panel Melengkung Mewah",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru tua elegan, menampilkan panel melengkung berukir mewah untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Desain pintu ganda dengan panel melengkung simetris, aksen kuningan pada gagang pintu, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+    "seo_alt": "Pintu kayu Mahoni klasik warna biru tua dengan panel melengkung dan ukiran mewah",
+    "seo_title": "Pintu Klasik Biru Tua Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-klasik-biru-mahoni-panel-melengkung",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1980.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1981.webp::88710::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Biru Tua, Detail Melengkung Mewah Kayu Jati",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Biru Tua & Cokelat",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu ganda elegan dari Kayu Jati dengan finishing cat duco biru tua. Desain melengkung menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Pintu ganda dengan panel melingkar berukir halus, memberikan kesan megah untuk ruang utama atau foyer.",
+    "seo_alt": "Pintu ganda kayu jati warna biru tua dengan desain melingkar ukiran klasik",
+    "seo_title": "Pintu Kayu Jati Biru Tua Klasik Sultan Klasik Furniture",
+    "seo_slug": "pintu-kayu-jati-biru-tua-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1981.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 86.2,
+    "from_cache": false
   }
 }
