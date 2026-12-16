@@ -67142,5 +67142,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 87.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1902.webp::105332::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Taupe, Detail Bingkai Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Taupe & Abu-abu",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco taupe elegan. Desain klasik ini menampilkan kesan kemegahan pada setiap ruang interior.",
+    "extra": "Memiliki bingkai ukiran detail dan panel tengah yang memberikan kesan kokoh dan berkelas. Cocok untuk ruang utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni klasik finishing duco taupe dengan bingkai ukiran mewah",
+    "seo_title": "Pintu Klasik Mahoni Taupe Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-taupe",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-1902.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 75.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1903.webp::100486::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Jepara Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Solid",
+    "color": "Cokelat Tua & Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir jati mewah dengan finishing cat duco cokelat tua, menampilkan kemegahan ukiran klasik Jepara yang anggun.",
+    "extra": "Desain panel ganda dengan aksen bingkai ukir dan detail ornamen emas pada bagian atas.",
+    "seo_alt": "Pintu ukir jati klasik mewah warna cokelat tua dengan aksen ukiran emas",
+    "seo_title": "Pintu Ukir Jati Klasik Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-1903.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 56.3,
+    "from_cache": false
   }
 }
