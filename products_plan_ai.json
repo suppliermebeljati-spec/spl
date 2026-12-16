@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:51:32",
-  "count": 3253,
+  "generated_at": "2026-12-16T15:00:08",
+  "count": 3255,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -81325,6 +81325,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-2109.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Putih, Elegan Gaya Eropa",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Putih, Elegan Gaya Eropa",
+      "sku": "SKF-G5PZ5V",
+      "base_sku": "SKF-G5PZ5V",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading dengan Aksen Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah berbahan Kayu Mahoni dengan finishing duco putih elegan. Desain ukiran klasik menampilkan kesan kemegahan pada interior Anda.",
+      "extra": "Dilengkapi panel vertikal tinggi dan ornamen ukiran mahkota di bagian atas, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu mahoni klasik putih dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-putih-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2110.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara Kayu Jati Finishing Gold",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara Kayu Jati Finishing Gold",
+      "sku": "SKF-4F826K",
+      "base_sku": "SKF-4F826K",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Gold Leaf",
+      "color": "Beige, Gold, Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Jati dengan sentuhan finishing emas elegan. Desain megah ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu ganda dengan panel kaca transparan di bagian tengah, dilengkapi ukiran klasik detail di bagian atas dan bawah.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan finishing emas dan panel kaca",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Finishing Gold Mewah",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-2111.webp"
       ]
     }
   ]
