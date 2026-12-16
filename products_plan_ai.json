@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:25:05",
-  "count": 3131,
+  "generated_at": "2026-12-16T06:33:20",
+  "count": 3133,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -78275,6 +78275,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-1987.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Merah Maroon Mewah, Sentuhan Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Merah Maroon Mewah, Sentuhan Elegan Jepara",
+      "sku": "SKF-EN3TNH",
+      "base_sku": "SKF-EN3TNH",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu mahoni dengan finishing duco merah maroon elegan, menampilkan ukiran klasik mewah untuk sentuhan kemegahan ruang Anda.",
+      "extra": "Desain panel vertikal dengan aksen ukiran bundar di bagian tengah atas, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu mahoni ukir klasik warna merah maroon dengan finishing duco mewah",
+      "seo_title": "Pintu Klasik Merah Maroon Kayu Mahoni Sultan Furniture",
+      "seo_slug": "pintu-ukir-klasik-merah-maroon-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1988.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Cokelat Tua Kayu Jati Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Cokelat Tua Kayu Jati Jepara",
+      "sku": "SKF-FUYNES",
+      "base_sku": "SKF-FUYNES",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Doff/Semi-Glossy",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir klasik dengan finishing cokelat tua elegan. Desain megah ini memperkuat karakter mewah ruang utama Anda.",
+      "extra": "Memiliki panel vertikal dengan detail ukiran timbul di bagian tengah atas, sangat cocok untuk ruang tamu utama atau ruang kerja eksekutif.",
+      "seo_alt": "Pintu kayu jati ukir klasik warna cokelat tua dengan panel vertikal mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1989.webp"
       ]
     }
   ]
