@@ -72598,5 +72598,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 65.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2150.webp::86968::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Abu Muda & Cokelat",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco abu muda menampilkan kesan kemewahan klasik pada interior rumah Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief halus di bagian tengah, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik finishing duco abu muda dengan panel elegan",
+    "seo_title": "Pintu Klasik Mahoni Duco Abu Muda Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-duco-abu-muda",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2150.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 61.4,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2151.webp::101442::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Ivory Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Ivory dan Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco ivory, menampilkan detail ukiran elegan untuk sentuhan kemewahan pada hunian Anda.",
+    "extra": "Desain panel ganda dengan ukiran floral timbul, memberikan kesan megah dan anggun, sangat cocok untuk ruang utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna ivory dengan panel dekoratif mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Ivory Sultan Klasik Furniture",
+    "seo_slug": "pintu-ukir-klasik-mahoni-ivory",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2151.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.0,
+    "from_cache": false
   }
 }
