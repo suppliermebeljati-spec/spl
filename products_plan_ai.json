@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:32:11",
-  "count": 3055,
+  "generated_at": "2026-12-16T01:40:27",
+  "count": 3057,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -76375,6 +76375,56 @@
       "price": "62500000",
       "image_files": [
         "pintu-ukir-klasik-1911.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Motif Daun, Finishing Natural Rustic Mewah",
+      "base_title": "Pintu Ukir Jati Klasik Motif Daun, Finishing Natural Rustic Mewah",
+      "sku": "SKF-DSFQUE",
+      "base_sku": "SKF-DSFQUE",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu jati ukir elegan dengan serat alami kayu, menampilkan sentuhan klasik Jepara yang kokoh dan mewah untuk ruang utama Anda.",
+      "extra": "Memiliki panel tengah dengan ukiran melingkar detail, sangat cocok sebagai pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif daun finishing natural rustic",
+      "seo_title": "Pintu Jati Ukir Klasik Natural Rustic Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-natural-rustic",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1912.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Minimalis, Finishing Natural Rustic Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Minimalis, Finishing Natural Rustic Mewah",
+      "sku": "SKF-5VZDTP",
+      "base_sku": "SKF-5VZDTP",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain ukir minimalis elegan. menampilkan kesan hangat dan kemewahan alami pada setiap ruangan.",
+      "extra": "Pintu panel dengan aksen ukiran bundar di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan finishing natural cokelat madu, model panel minimalis",
+      "seo_title": "Pintu Jati Ukir Klasik Natural Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "37500000",
+      "image_files": [
+        "pintu-ukir-klasik-1913.webp"
       ]
     }
   ]
