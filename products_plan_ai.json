@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T12:49:26",
-  "count": 3225,
+  "generated_at": "2026-12-16T12:57:24",
+  "count": 3227,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -80625,6 +80625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-2081.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Geometris Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Geometris Elegan",
+      "sku": "SKF-BA3NCW",
+      "base_sku": "SKF-BA3NCW",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu kayu jati solid dengan ukiran geometris mendalam, menawarkan kemewahan klasik untuk ruang utama Anda.",
+      "extra": "Desain panel ganda dengan ukiran relief yang kaya, memberikan kesan megah dan kokoh pada setiap ruangan.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif geometris warna cokelat madu",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Geometris Sultan Klasik",
+      "seo_slug": "pintu-jati-ukir-klasik-geometris",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-2082.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Desain Eropa dengan Motif Mahkota",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Desain Eropa dengan Motif Mahkota",
+      "sku": "SKF-8KMCES",
+      "base_sku": "SKF-8KMCES",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Tua",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu jati ukir megah ini memancarkan kemewahan klasik dengan detail ukiran mahkota yang elegan. Cocok mempercantik ruang utama Anda.",
+      "extra": "Memiliki panel pintu ganda dengan ukiran relief motif mahkota di bagian tengah, memberikan kesan agung dan berkelas.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan motif mahkota berwarna cokelat tua",
+      "seo_title": "Pintu Ukir Jati Klasik Mahkota Mewah",
+      "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-2083.webp"
       ]
     }
   ]
