@@ -71498,5 +71498,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 64.6,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2100.webp::108198::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Gold Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Krem dan Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni mewah dengan ukiran detail dan sentuhan gold leaf. Cocok mempercantik ruang utama dengan aura keagungan.",
+    "extra": "Desain panel ganda dengan aksen ukiran melingkar di bagian atas, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik dengan finishing emas mewah untuk ruang tamu utama",
+    "seo_title": "Pintu Ukir Klasik Kayu Mahoni Gold Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-kayu-mahoni-gold",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "125000000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2100.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.2,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2101.webp::91576::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Hijau Tua, Detail Panel Mewah Kayu Mahoni",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Tua, Emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco hijau tua elegan, menampilkan panel ukiran mewah bernuansa klasik Eropa.",
+    "extra": "Desain panel ganda dengan aksen ukiran emas pada bagian tengah, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu mahoni klasik warna hijau tua dengan ukiran emas mewah",
+    "seo_title": "Pintu Klasik Hijau Mahoni Ukir Emas Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-hijau-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2101.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 45.9,
+    "from_cache": false
   }
 }
