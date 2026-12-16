@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:45:29",
-  "count": 3105,
+  "generated_at": "2026-12-16T04:52:42",
+  "count": 3107,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -77625,6 +77625,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1961.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Kayu Jati Motif Panel Natural Mewah",
+      "base_title": "Pintu Ukir Klasik Kayu Jati Motif Panel Natural Mewah",
+      "sku": "SKF-E6AVZ3",
+      "base_sku": "SKF-E6AVZ3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik",
+      "ai_description": "Pintu jati solid dengan panel tengah berukir geometris, menawarkan kemewahan alami dan sentuhan arsitektur klasik elegan.",
+      "extra": "Desain panel tengah menampilkan motif roda atau mandala ukir yang menonjol, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan panel tengah motif roda warna cokelat madu",
+      "seo_title": "Pintu Jati Klasik Panel Ukir Natural Sultan Klasik",
+      "seo_slug": "pintu-jati-klasik-panel-ukir-natural",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1962.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah, Finishing Gelap Elegan, Ukiran Mahkota Megah",
+      "base_title": "Pintu Ukir Klasik Mewah, Finishing Gelap Elegan, Ukiran Mahkota Megah",
+      "sku": "SKF-NC7M6Q",
+      "base_sku": "SKF-NC7M6Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu-abu gelap & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu utama mewah dari Kayu Mahoni dengan finishing duco gelap. Desain megah ini memancarkan aura keagungan dan kemewahan pada setiap ruangan.",
+      "extra": "Dilengkapi ukiran mahkota di bagian atas dan aksen kuningan emas pada panel pintu. Cocok untuk ruang tamu utama atau lobi hotel.",
+      "seo_alt": "Pintu kayu mahoni klasik dengan finishing abu-abu gelap dan ukiran mahkota emas",
+      "seo_title": "Pintu Klasik Mahoni Finishing Gelap Ukiran Mahkota",
+      "seo_slug": "pintu-klasik-mahoni-ukiran-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1963.webp"
       ]
     }
   ]
