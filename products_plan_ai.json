@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T02:16:46",
-  "count": 3067,
+  "generated_at": "2026-12-16T02:25:20",
+  "count": 3069,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -76675,6 +76675,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1923.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Relief Gebyok Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Relief Gebyok Elegan",
+      "sku": "SKF-9SUCEL",
+      "base_sku": "SKF-9SUCEL",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir megah dengan motif relief klasik yang menonjolkan keindahan serat alami kayu jati pilihan.",
+      "extra": "Dilengkapi dengan ornamen mahkota di bagian atas dan desain panel vertikal yang kokoh, sangat cocok untuk ruang utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif relief gebyok berwarna cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Relief Gebyok Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-motif-gebyok",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1924.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Motif Bunga Megah Gaya Tradisional Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Motif Bunga Megah Gaya Tradisional Mewah",
+      "sku": "SKF-Q7U5AU",
+      "base_sku": "SKF-Q7U5AU",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Rustic",
+      "color": "Cokelat Madu",
+      "style": "Klasik Tradisional",
+      "ai_description": "Pintu kayu jati solid dengan ukiran bunga megah, menampilkan kehangatan alami dan kemewahan ukiran Jepara otentik.",
+      "extra": "Pintu memiliki panel tengah berukir detail bunga simetris, sangat cocok untuk ruang utama atau pintu masuk utama rumah mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif bunga besar finishing natural cokelat madu",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Bunga Natural Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-motif-bunga",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1925.webp"
       ]
     }
   ]
