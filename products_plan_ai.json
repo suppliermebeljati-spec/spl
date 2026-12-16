@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:46:33",
-  "count": 3059,
+  "generated_at": "2026-12-16T01:54:18",
+  "count": 3061,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -76475,6 +76475,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1915.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah Motif Relief Gebyok Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah Motif Relief Gebyok Elegan",
+      "sku": "SKF-JFFTVR",
+      "base_sku": "SKF-JFFTVR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Glossy",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu kayu jati ukir klasik dengan motif relief mendalam, menampilkan kesan kemewahan tradisional pada setiap ruangan.",
+      "extra": "Memiliki detail ukiran panel tengah yang kaya, sangat cocok untuk pintu utama rumah bergaya tradisional.",
+      "seo_alt": "Pintu kayu jati ukir klasik dengan motif relief cokelat madu untuk pintu utama",
+      "seo_title": "Pintu Ukir Jati Klasik Motif Relief Sultan",
+      "seo_slug": "pintu-ukir-jati-klasik-relief",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1916.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Jati Klasik Mewah Motif Relief Gebyok Elegan",
+      "base_title": "Pintu Ukir Jati Klasik Mewah Motif Relief Gebyok Elegan",
+      "sku": "SKF-3BBHBB",
+      "base_sku": "SKF-3BBHBB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Wood",
+      "color": "Cokelat Madu",
+      "style": "Klasik Jepara",
+      "ai_description": "Pintu jati ukir klasik dengan motif relief mendalam, menampilkan kemewahan ukiran tradisional Jepara yang kokoh dan elegan.",
+      "extra": "Desain panel pintu terdiri dari beberapa bagian ukiran geometris dan floral, memberikan kesan megah pada pintu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik motif relief warna cokelat madu gaya Jepara",
+      "seo_title": "Pintu Jati Ukir Klasik Motif Relief Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-relief-mewah",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1917.webp"
       ]
     }
   ]
