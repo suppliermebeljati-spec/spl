@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:00:22",
-  "count": 3297,
+  "generated_at": "2026-12-16T18:10:39",
+  "count": 3299,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -82425,6 +82425,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-2153.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Ukir Hijau Sage Kayu Mahoni Mewah",
+      "base_title": "Lemari Pakaian Klasik Ukir Hijau Sage Kayu Mahoni Mewah",
+      "sku": "SKF-FTTD5K",
+      "base_sku": "SKF-FTTD5K",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco hijau sage elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+      "extra": "Memiliki dua pintu utama dengan aksen ukiran timbul berwarna emas, sangat cocok untuk kamar tidur utama bergaya mewah.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing duco hijau sage dengan ukiran emas mewah",
+      "seo_title": "Lemari Pakaian Klasik Hijau Sage Kayu Mahoni Sultan",
+      "seo_slug": "lemari-pakaian-klasik-hijau-sage-kayu-mahoni",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-2154.webp"
+      ]
+    },
+    {
+      "title": "Lemari Pakaian Klasik Ukir Mahkota Kayu Mahoni Finishing Duco",
+      "base_title": "Lemari Pakaian Klasik Ukir Mahkota Kayu Mahoni Finishing Duco",
+      "sku": "SKF-Q89DK6",
+      "base_sku": "SKF-Q89DK6",
+      "count": 1,
+      "category": "Lemari",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Hijau Sage & Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Lemari pakaian mewah dari Kayu Mahoni dengan sentuhan ukiran mahkota elegan. Desain duco hijau sage memberikan kesan anggun dan berkelas.",
+      "extra": "Dilengkapi panel ukiran detail pada pintu dan aksen kuningan pada gagang pintu. Cocok untuk kamar tidur utama bergaya mewah.",
+      "seo_alt": "Lemari pakaian klasik Kayu Mahoni warna hijau sage dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Lemari Mahoni Klasik Hijau Sage Ukir Mahkota",
+      "seo_slug": "lemari-pakaian-klasik-mahoni-hijau-sage",
+      "labels": [
+        "Lemari"
+      ],
+      "dimension": "",
+      "price": "142500000",
+      "image_files": [
+        "pintu-ukir-klasik-2155.webp"
       ]
     }
   ]

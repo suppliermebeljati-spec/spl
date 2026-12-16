@@ -72686,5 +72686,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2154.webp::117818::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Ukir Hijau Sage Kayu Mahoni Mewah",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Lemari pakaian mewah dari Kayu Mahoni dengan finishing duco hijau sage elegan. Detail ukiran emas menampilkan kesan kemewahan klasik pada ruangan Anda.",
+    "extra": "Memiliki dua pintu utama dengan aksen ukiran timbul berwarna emas, sangat cocok untuk kamar tidur utama bergaya mewah.",
+    "seo_alt": "Lemari pakaian klasik Kayu Mahoni finishing duco hijau sage dengan ukiran emas mewah",
+    "seo_title": "Lemari Pakaian Klasik Hijau Sage Kayu Mahoni Sultan",
+    "seo_slug": "lemari-pakaian-klasik-hijau-sage-kayu-mahoni",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "92500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-2154.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 115.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2155.webp::110864::gemma4:e4b::v3.3": {
+    "title": "Lemari Pakaian Klasik Ukir Mahkota Kayu Mahoni Finishing Duco",
+    "category": "Lemari",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Hijau Sage & Emas",
+    "style": "Klasik Eropa",
+    "description": "Lemari pakaian mewah dari Kayu Mahoni dengan sentuhan ukiran mahkota elegan. Desain duco hijau sage memberikan kesan anggun dan berkelas.",
+    "extra": "Dilengkapi panel ukiran detail pada pintu dan aksen kuningan pada gagang pintu. Cocok untuk kamar tidur utama bergaya mewah.",
+    "seo_alt": "Lemari pakaian klasik Kayu Mahoni warna hijau sage dengan ukiran mahkota dan aksen emas",
+    "seo_title": "Lemari Mahoni Klasik Hijau Sage Ukir Mahkota",
+    "seo_slug": "lemari-pakaian-klasik-mahoni-hijau-sage",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "142500000",
+    "sku_prefix": "KLM",
+    "source_image": "pintu-ukir-klasik-2155.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 83.8,
+    "from_cache": false
   }
 }
