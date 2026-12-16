@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T23:54:36",
-  "count": 3031,
+  "generated_at": "2026-12-16T00:02:04",
+  "count": 3033,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -75775,6 +75775,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1887.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Madu Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Madu Elegan",
+      "sku": "SKF-NDBR6X",
+      "base_sku": "SKF-NDBR6X",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural/Wood Stain",
+      "color": "Cokelat Madu",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu kayu jati ukir klasik dengan panel kaca memberikan kesan megah dan kokoh. Desainnya sangat cocok untuk ruang tamu utama bernuansa tradisional.",
+      "extra": "Pintu ganda dengan panel kaca di bagian tengah, ukiran khas Jepara pada kusen dan daun pintu, menampilkan kesan kemewahan abadi.",
+      "seo_alt": "Pintu ganda kayu jati ukir klasik warna cokelat madu dengan panel kaca untuk ruang tamu mewah",
+      "seo_title": "Pintu Ukir Jati Klasik Cokelat Madu Sultan Klasik Furniture",
+      "seo_slug": "pintu-ukir-jati-klasik-coklat-madu",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-1888.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Navy Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Navy Elegan",
+      "sku": "SKF-5G3KNT",
+      "base_sku": "SKF-5G3KNT",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco",
+      "color": "Navy Blue & Silver",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Jati dengan finishing cat duco navy yang mewah. Desain ukiran klasik menampilkan kesan elegan pada ruang utama Anda.",
+      "extra": "Pintu terdiri dari dua panel dengan kaca transparan di bagian tengah, dikombinasikan dengan aksen ukiran kayu jati yang detail.",
+      "seo_alt": "Pintu ganda ukir klasik kayu jati finishing navy blue dengan panel kaca",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Navy Blue Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-navy-blue",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1889.webp"
       ]
     }
   ]
