@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:59:25",
-  "count": 3241,
+  "generated_at": "2026-12-16T14:07:19",
+  "count": 3243,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -81025,6 +81025,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-2097.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Elegan",
+      "sku": "SKF-GBB2E6",
+      "base_sku": "SKF-GBB2E6",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Gelap",
+      "color": "Cokelat Tua",
+      "style": "Klasik Mewah",
+      "ai_description": "Pintu ganda ukir jati menampilkan kemewahan ukiran klasik dengan finishing cokelat tua yang kokoh dan berkelas.",
+      "extra": "Desain pintu ganda dengan panel vertikal dan aksen ukiran geometris pada bagian tengah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik ganda finishing cokelat tua mewah",
+      "seo_title": "Pintu Jati Ukir Klasik Cokelat Tua Sultan Klasik",
+      "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "75000000",
+      "image_files": [
+        "pintu-ukir-klasik-2098.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Panel Vertikal Cokelat Gelap Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Panel Vertikal Cokelat Gelap Mewah",
+      "sku": "SKF-8J7N9Q",
+      "base_sku": "SKF-8J7N9Q",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Dark Wood",
+      "color": "Cokelat Gelap",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati solid dengan desain panel vertikal modern, memadukan kemewahan ukiran klasik dan sentuhan kontemporer elegan.",
+      "extra": "Memiliki panel melingkar bertekstur di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern dengan panel vertikal cokelat gelap",
+      "seo_title": "Pintu Jati Klasik Modern Panel Vertikal Cokelat",
+      "seo_slug": "pintu-jati-klasik-modern-panel-vertikal",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2099.webp"
       ]
     }
   ]

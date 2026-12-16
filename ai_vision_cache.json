@@ -71454,5 +71454,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 85.9,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2098.webp::91034::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah, Finishing Cokelat Tua Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Gelap",
+    "color": "Cokelat Tua",
+    "style": "Klasik Mewah",
+    "description": "Pintu ganda ukir jati menampilkan kemewahan ukiran klasik dengan finishing cokelat tua yang kokoh dan berkelas.",
+    "extra": "Desain pintu ganda dengan panel vertikal dan aksen ukiran geometris pada bagian tengah, sangat cocok untuk ruang tamu utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik ganda finishing cokelat tua mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Cokelat Tua Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-coklat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-2098.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2099.webp::96170::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Modern, Panel Vertikal Cokelat Gelap Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Dark Wood",
+    "color": "Cokelat Gelap",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan desain panel vertikal modern, memadukan kemewahan ukiran klasik dan sentuhan kontemporer elegan.",
+    "extra": "Memiliki panel melingkar bertekstur di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik modern dengan panel vertikal cokelat gelap",
+    "seo_title": "Pintu Jati Klasik Modern Panel Vertikal Cokelat",
+    "seo_slug": "pintu-jati-klasik-modern-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-2099.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.6,
+    "from_cache": false
   }
 }
