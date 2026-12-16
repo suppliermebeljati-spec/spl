@@ -67978,5 +67978,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 52.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1940.webp::103502::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Relief Gebyok Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir klasik dengan motif relief mendalam, menampilkan kesan kemewahan abadi pada setiap ruangan Anda.",
+    "extra": "Desain panel ganda dengan ukiran relief detail, sangat cocok untuk pintu utama rumah bergaya tradisional mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif relief cokelat madu gaya gebyok",
+    "seo_title": "Pintu Ukir Jati Klasik Motif Relief Mewah",
+    "seo_slug": "pintu-ukir-jati-klasik-relief",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1940.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1941.webp::95146::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Natural Motif Gebyok Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan finishing natural, menampilkan ukiran gebyok elegan. Cocok mempercantik ruang tamu bernuansa tradisional mewah.",
+    "extra": "Pintu panel dengan desain vertikal, dilengkapi dengan detail ukiran bundar di bagian tengah.",
+    "seo_alt": "Pintu kayu jati ukir klasik natural dengan motif gebyok untuk interior mewah",
+    "seo_title": "Pintu Jati Ukir Klasik Natural Gebyok Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-natural-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-1941.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 63.1,
+    "from_cache": false
   }
 }
