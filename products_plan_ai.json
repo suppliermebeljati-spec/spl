@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:09:48",
-  "count": 3035,
+  "generated_at": "2026-12-16T00:18:36",
+  "count": 3037,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -75875,6 +75875,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1891.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Sultan, Finishing Biru Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Sultan, Finishing Biru Tua Elegan",
+      "sku": "SKF-RYR7ZG",
+      "base_sku": "SKF-RYR7ZG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain ukiran emas menampilkan kesan kemegahan klasik pada hunian Anda.",
+      "extra": "Pintu memiliki panel persegi panjang dengan aksen ukiran emas di bagian tengah dan gagang kuningan mewah. Cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu ganda kayu mahoni ukir klasik warna biru tua dengan aksen emas mewah",
+      "seo_title": "Pintu Klasik Biru Mahoni Ukir Emas Sultan",
+      "seo_slug": "pintu-ukir-klasik-biru-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1892.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jepara Mewah, Finishing Emas Mewah Kayu Jati",
+      "base_title": "Pintu Ukir Klasik Jepara Mewah, Finishing Emas Mewah Kayu Jati",
+      "sku": "SKF-DVVZCB",
+      "base_sku": "SKF-DVVZCB",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Emas (Gold Leaf)",
+      "color": "Emas, Krem, Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda ukir megah dari Kayu Jati, menampilkan kemewahan finishing emas dan detail ukiran presisi untuk ruang utama Anda.",
+      "extra": "Pintu ganda dengan panel vertikal, dilengkapi ukiran floral dan bingkai emas tebal, sangat cocok untuk ruang tamu utama atau lobi mewah.",
+      "seo_alt": "Pintu ganda ukir klasik Jepara Kayu Jati finishing emas dengan panel mewah",
+      "seo_title": "Pintu Ukir Klasik Kayu Jati Emas Mewah Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-kayu-jati-emas",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-1893.webp"
       ]
     }
   ]
