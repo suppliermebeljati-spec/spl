@@ -71322,5 +71322,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 82.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2092.webp::88934::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Motif Panel Mewah Finishing Natural Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati ukir dengan panel elegan, menawarkan sentuhan kemewahan klasik pada setiap ruangan. Desainnya kokoh dan berkelas untuk hunian premium Anda.",
+    "extra": "Memiliki panel tengah berukir detail dan bingkai solid, sangat cocok untuk pintu utama atau ruang tamu formal.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Panel Mewah",
+    "seo_slug": "pintu-ukir-klasik-jati-panel-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-2092.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2093.webp::93182::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Tebal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Brown",
+    "color": "Cokelat Tua",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan ukiran panel mewah, menampilkan kesan kemegahan klasik pada setiap ruangan hunian Anda.",
+    "extra": "Memiliki panel ukiran sentral yang detail, desain pintu ganda dengan finishing cokelat alami yang kaya.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif panel cokelat tua untuk rumah mewah",
+    "seo_title": "Pintu Ukir Jati Klasik Panel Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-jati-klasik-panel-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-2093.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 49.5,
+    "from_cache": false
   }
 }
