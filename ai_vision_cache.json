@@ -67890,5 +67890,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.8,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1936.webp::99264::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Motif Gebyok Mewah Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Rustic",
+    "color": "Cokelat Madu",
+    "style": "Klasik Jepara",
+    "description": "Pintu kayu jati solid dengan ukiran motif gebyok yang menawan. Desain klasik ini menampilkan kesan kemewahan alami pada setiap ruangan.",
+    "extra": "Memiliki panel tengah dengan ukiran melingkar detail, sangat cocok untuk ruang tamu utama atau pintu masuk utama.",
+    "seo_alt": "Pintu kayu jati ukir klasik motif gebyok warna cokelat madu",
+    "seo_title": "Pintu Jati Ukir Klasik Gebyok Sultan Klasik",
+    "seo_slug": "pintu-jati-ukir-klasik-gebyok",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1936.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 116.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1937.webp::94384::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Mewah Motif Panel Vertikal Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Glossy",
+    "color": "Cokelat Madu",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati solid dengan panel vertikal memberikan kesan megah dan elegan. Desain ukiran klasik ini sangat cocok untuk ruang utama bernuansa tradisional.",
+    "extra": "Pintu memiliki panel vertikal bergaris tegas, finishing cokelat madu alami, sangat ideal untuk pintu masuk utama rumah mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal finishing cokelat madu",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Mewah",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1937.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 88.8,
+    "from_cache": false
   }
 }
