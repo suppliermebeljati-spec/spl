@@ -70354,5 +70354,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 58.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2048.webp::118484::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Putih Mewah, Sentuhan Elegan Mahoni Modern",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen emas",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco putih bersih. Desain ukiran elegan menampilkan kesan kemewahan pada interior rumah Anda.",
+    "extra": "Dilengkapi panel ukiran timbul di bagian tengah dan bingkai klasik yang kokoh. Cocok untuk ruang tamu utama atau kamar tidur utama.",
+    "seo_alt": "Pintu kayu mahoni putih duco ukiran klasik dengan aksen emas untuk interior mewah",
+    "seo_title": "Pintu Klasik Putih Mahoni Ukir Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-putih-mahoni-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2048.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 67.8,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2049.webp::93606::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Putih, Sentuhan Elegan Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco putih elegan. Desain ukiran emas menampilkan kesan kemewahan klasik pada hunian Anda.",
+    "extra": "Memiliki panel vertikal dengan bingkai ukiran emas di bagian tengah, sangat cocok untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu mahoni putih ukiran emas gaya klasik mewah",
+    "seo_title": "Pintu Klasik Putih Mahoni Ukir Emas Sultan",
+    "seo_slug": "pintu-klasik-putih-mahoni-ukir-emas",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-2049.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 54.4,
+    "from_cache": false
   }
 }
