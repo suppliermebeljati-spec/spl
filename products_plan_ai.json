@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:33:20",
-  "count": 3133,
+  "generated_at": "2026-12-16T06:41:15",
+  "count": 3135,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -78325,6 +78325,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-1989.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Merah Maroon Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Mahoni Finishing Duco Merah Maroon Elegan",
+      "sku": "SKF-U9F9RG",
+      "base_sku": "SKF-U9F9RG",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Merah Maroon & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir mewah dari Kayu Mahoni dengan finishing duco merah maroon. Desain klasik elegan ini memperkuat kemewahan interior rumah Anda.",
+      "extra": "Memiliki panel ukiran vertikal yang menonjol dan aksen bingkai klasik, sangat cocok untuk ruang utama atau ruang tamu formal.",
+      "seo_alt": "Pintu ukir klasik mewah Kayu Mahoni finishing duco merah maroon dengan ukiran panel vertikal",
+      "seo_title": "Pintu Ukir Mahoni Klasik Duco Merah Maroon Sultan",
+      "seo_slug": "pintu-ukir-klasik-mahoni-duco-merah-maroon",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1990.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Warna Dusty Rose Kayu Mahoni Jepara",
+      "base_title": "Pintu Ukir Klasik Mewah Warna Dusty Rose Kayu Mahoni Jepara",
+      "sku": "SKF-YRZBR3",
+      "base_sku": "SKF-YRZBR3",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Dusty Rose & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ukir megah dari Kayu Mahoni dengan finishing duco dusty rose, menampilkan kemewahan ukiran klasik Jepara.",
+      "extra": "Dilengkapi panel ukiran detail di bagian tengah, memberikan kesan elegan untuk ruang utama atau ruang tamu mewah.",
+      "seo_alt": "Pintu ukir klasik warna dusty rose dari Kayu Mahoni dengan panel ukiran mewah",
+      "seo_title": "Pintu Ukir Mahoni Dusty Rose Klasik Sultan Klasik",
+      "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1991.webp"
       ]
     }
   ]
