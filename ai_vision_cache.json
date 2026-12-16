@@ -68286,5 +68286,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 83.2,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1954.webp::94216::gemma4:e4b::v3.3": {
+    "title": "Pintu Jati Klasik Ukir Vertikal Modern Minimalis Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik Modern",
+    "description": "Pintu kayu jati solid dengan desain vertikal modern, memadukan kehangatan alami kayu dengan sentuhan ukiran elegan untuk ruang tamu mewah.",
+    "extra": "Desain panel vertikal yang tegas, memberikan kesan tinggi dan megah pada pintu utama. Cocok untuk rumah bergaya tradisional kontemporer.",
+    "seo_alt": "Pintu kayu jati solid dengan panel vertikal dan ukiran klasik warna cokelat madu",
+    "seo_title": "Pintu Jati Klasik Vertikal Natural Sultan Klasik Furniture",
+    "seo_slug": "pintu-jati-klasik-vertikal-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1954.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 62.1,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1955.webp::97276::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Panel Vertikal Motif Kayu Madu Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain panel vertikal elegan. menampilkan kesan kemewahan alami pada setiap ruangan utama Anda.",
+    "extra": "Pintu ganda dengan motif bilah vertikal yang menonjolkan serat alami Kayu Jati. Cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu ganda kayu jati ukir klasik dengan panel vertikal finishing natural cokelat madu",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Natural",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal-natural",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJG",
+    "source_image": "pintu-ukir-klasik-1955.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 48.0,
+    "from_cache": false
   }
 }
