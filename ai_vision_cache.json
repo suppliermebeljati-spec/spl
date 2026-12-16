@@ -68330,5 +68330,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 48.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-1956.webp::98480::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Jati Solid Motif Vertikal Elegan Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural",
+    "color": "Cokelat Madu",
+    "style": "Klasik",
+    "description": "Pintu kayu jati solid dengan desain vertikal modern, menampilkan keindahan serat alami kayu jati pilihan. Cocok mempercantik ruang utama Anda.",
+    "extra": "Pintu ganda dengan panel bergaris vertikal, memberikan kesan kokoh dan megah. Finishing natural menonjolkan tekstur asli kayu.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal warna cokelat madu",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Natural",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1956.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 68.0,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-1957.webp::102940::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Kayu Jati Solid Motif Panel Vertikal Mewah",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Wood",
+    "color": "Cokelat Madu",
+    "style": "Klasik Kontemporer",
+    "description": "Pintu kayu jati solid dengan desain panel vertikal elegan, menampilkan kekayaan serat alami dan sentuhan ukiran klasik yang berkelas.",
+    "extra": "Memiliki dua daun pintu dengan panel melengkung di bagian tengah, sangat cocok untuk ruang tamu utama atau ruang keluarga mewah.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan panel vertikal cokelat madu untuk interior mewah",
+    "seo_title": "Pintu Jati Klasik Panel Vertikal Sultan Furniture",
+    "seo_slug": "pintu-jati-klasik-panel-vertikal",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PJT",
+    "source_image": "pintu-ukir-klasik-1957.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 53.6,
+    "from_cache": false
   }
 }
