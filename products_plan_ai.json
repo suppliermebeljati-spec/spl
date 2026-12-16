@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T16:01:31",
-  "count": 3269,
+  "generated_at": "2026-12-16T16:10:33",
+  "count": 3271,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -81725,6 +81725,56 @@
       "price": "75000000",
       "image_files": [
         "pintu-ukir-klasik-2125.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+      "sku": "SKF-V3J5FD",
+      "base_sku": "SKF-V3J5FD",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Klasik",
+      "color": "Cokelat Madu",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda megah dari Kayu Jati dengan ukiran mahkota detail, menampilkan kesan kemewahan abadi pada hunian Anda.",
+      "extra": "Desain pintu panel dengan kaca transparan di bagian tengah, dikombinasikan dengan ukiran relief mahkota di bagian atas.",
+      "seo_alt": "Pintu kayu jati ukir klasik mewah dengan motif mahkota dan panel kaca",
+      "seo_title": "Pintu Jati Ukir Klasik Mahkota Mewah",
+      "seo_slug": "pintu-jati-ukir-klasik-mahkota",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2126.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Jepara, Finishing Gold, Gaya Eropa Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Jepara, Finishing Gold, Gaya Eropa Elegan",
+      "sku": "SKF-8WSMDC",
+      "base_sku": "SKF-8WSMDC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Gold Leaf",
+      "color": "Krem, Emas, Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni mewah dengan ukiran detail dan sentuhan emas. Desain elegan ini memperkaya kemewahan interior rumah Anda.",
+      "extra": "Pintu ganda dengan panel kaca berbingkai, dilengkapi aksen ukiran mahkota di bagian atas dan handle kuningan.",
+      "seo_alt": "Pintu ukir klasik mewah berbahan kayu mahoni dengan finishing gold leaf dan panel kaca",
+      "seo_title": "Pintu Ukir Klasik Mahoni Gold Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-gold",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "125000000",
+      "image_files": [
+        "pintu-ukir-klasik-2127.webp"
       ]
     }
   ]
