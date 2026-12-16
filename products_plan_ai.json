@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:21:34",
-  "count": 3115,
+  "generated_at": "2026-12-16T05:29:28",
+  "count": 3117,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -77875,6 +77875,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-1971.webp"
+      ]
+    },
+    {
+      "title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+      "base_title": "Pintu Klasik Mewah Ukir Mahoni Finishing Duco Biru Tua Elegan",
+      "sku": "SKF-A9UHVQ",
+      "base_sku": "SKF-A9UHVQ",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Tua, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda mewah dari Kayu Mahoni dengan finishing duco biru tua. Desain ukiran elegan menampilkan kesan kemegahan pada ruang utama Anda.",
+      "extra": "Pintu memiliki dua panel utama dengan aksen ukiran halus dan detail kuningan pada gagang pintu.",
+      "seo_alt": "Pintu ganda klasik Kayu Mahoni finishing duco biru tua dengan ukiran mewah",
+      "seo_title": "Pintu Klasik Mahoni Biru Tua Ukir Mewah",
+      "seo_slug": "pintu-klasik-mahoni-biru-tua-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-1972.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Biru Tua Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Kayu Jati Finishing Biru Tua Elegan",
+      "sku": "SKF-7F4PCR",
+      "base_sku": "SKF-7F4PCR",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Cat Duco Solid",
+      "color": "Biru Tua & Cokelat",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu ganda kayu jati dengan finishing biru tua yang memukau, menampilkan ukiran klasik elegan untuk sentuhan kemewahan ruang utama Anda.",
+      "extra": "Desain pintu ganda dengan panel melengkung dan aksen ukiran timbul yang detail, sangat cocok untuk ruang tamu utama atau foyer mewah.",
+      "seo_alt": "Pintu ganda kayu jati ukir klasik warna biru tua dengan panel melengkung mewah",
+      "seo_title": "Pintu Kayu Jati Klasik Biru Tua Ukir Mewah",
+      "seo_slug": "pintu-jati-klasik-biru-tua-ukir",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-1973.webp"
       ]
     }
   ]
