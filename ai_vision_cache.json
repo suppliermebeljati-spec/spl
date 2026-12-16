@@ -69606,5 +69606,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.5,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2014.webp::89454::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Mahoni Finishing Putih Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih gading dengan aksen emas",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan sentuhan ukiran mewah, didominasi finishing duco putih elegan. Cocok mempercantik ruang utama bernuansa megah.",
+    "extra": "Memiliki panel tengah berukir detail floral dan bingkai kayu Mahoni yang kokoh. Ideal untuk ruang tamu utama atau kamar tidur mewah.",
+    "seo_alt": "Pintu kayu Mahoni ukir klasik putih dengan aksen emas, gaya Eropa mewah",
+    "seo_title": "Pintu Ukir Klasik Mahoni Putih Mewah Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-mahoni-putih-mewah",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "62500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-2014.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 89.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2015.webp::101668::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Kayu Jati Motif Mahkota Elegan",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Klasik",
+    "color": "Cokelat Madu",
+    "style": "Klasik Mewah",
+    "description": "Pintu kayu jati ukir megah dengan sentuhan mahkota, menawarkan kemewahan abadi untuk ruang utama Anda.",
+    "extra": "Desain panel vertikal dengan ukiran floral detail di bagian tengah, memberikan kesan agung pada pintu.",
+    "seo_alt": "Pintu kayu jati ukir klasik dengan motif mahkota dan panel vertikal warna cokelat madu",
+    "seo_title": "Pintu Ukir Jati Klasik Mahkota Sultan",
+    "seo_slug": "pintu-ukir-jati-klasik-mahkota",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-2015.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 58.2,
+    "from_cache": false
   }
 }
