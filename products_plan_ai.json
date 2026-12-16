@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:25:02",
-  "count": 3247,
+  "generated_at": "2026-12-16T14:33:56",
+  "count": 3249,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -81175,6 +81175,56 @@
       "price": "77500000",
       "image_files": [
         "pintu-ukir-klasik-2103.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Jati Modern, Finishing Walnut Elegan Mewah",
+      "base_title": "Pintu Ukir Klasik Jati Modern, Finishing Walnut Elegan Mewah",
+      "sku": "SKF-HH9SLC",
+      "base_sku": "SKF-HH9SLC",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Jati",
+      "finishing": "Natural Walnut",
+      "color": "Cokelat Tua",
+      "style": "Klasik Kontemporer",
+      "ai_description": "Pintu kayu jati dengan desain panel modern berpadu ukiran klasik, menampilkan kesan kemewahan elegan pada interior rumah Anda.",
+      "extra": "Memiliki panel bergaris vertikal dan aksen lingkaran dekoratif di bagian tengah, sangat cocok untuk ruang tamu utama.",
+      "seo_alt": "Pintu kayu jati ukir klasik modern finishing walnut dengan panel vertikal dan aksen lingkaran",
+      "seo_title": "Pintu Jati Klasik Modern Walnut Sultan Klasik",
+      "seo_slug": "pintu-jati-klasik-modern-walnut",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2104.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Duco Abu Muda Elegan",
+      "sku": "SKF-L6K55E",
+      "base_sku": "SKF-L6K55E",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Abu Muda, Silver, Emas",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco abu muda menampilkan kesan kemewahan klasik pada ruang utama Anda. Desain ukiran elegan siap mempercantik interior mewah.",
+      "extra": "Pintu ganda dengan panel vertikal, aksen ukiran mahkota di bagian atas, dan detail bingkai berwarna silver serta ornamen emas.",
+      "seo_alt": "Pintu kayu Mahoni klasik duco abu muda dengan ukiran mahkota dan aksen emas",
+      "seo_title": "Pintu Klasik Mahoni Duco Abu Muda Sultan Klasik",
+      "seo_slug": "pintu-klasik-mahoni-duco-abu-muda",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2105.webp"
       ]
     }
   ]
