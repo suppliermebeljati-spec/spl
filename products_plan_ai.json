@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:17:39",
-  "count": 3287,
+  "generated_at": "2026-12-16T17:25:35",
+  "count": 3289,
   "items": [
     {
       "title": "Pintu Klasik Ukir Jepara Kayu Mahoni Gold Leaf",
@@ -82175,6 +82175,56 @@
       "price": "92500000",
       "image_files": [
         "pintu-ukir-klasik-2143.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Mewah Finishing Putih, Detail Ukiran Elegan",
+      "base_title": "Pintu Ukir Klasik Mewah Finishing Putih, Detail Ukiran Elegan",
+      "sku": "SKF-S8ZVHY",
+      "base_sku": "SKF-S8ZVHY",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Putih Gading",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco putih elegan, menampilkan ukiran klasik mewah yang sangat cocok untuk ruang utama.",
+      "extra": "Desain panel ganda dengan ukiran relief halus di bagian tengah, memberikan kesan megah dan berkelas pada interior.",
+      "seo_alt": "Pintu kayu Mahoni klasik finishing putih dengan ukiran detail mewah untuk ruang tamu",
+      "seo_title": "Pintu Klasik Putih Kayu Mahoni Ukir Mewah",
+      "seo_slug": "pintu-ukir-klasik-mahoni-putih",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "77500000",
+      "image_files": [
+        "pintu-ukir-klasik-2144.webp"
+      ]
+    },
+    {
+      "title": "Pintu Ukir Klasik Biru Muda Mewah, Finishing Duco Elegan Jepara",
+      "base_title": "Pintu Ukir Klasik Biru Muda Mewah, Finishing Duco Elegan Jepara",
+      "sku": "SKF-J9E3TA",
+      "base_sku": "SKF-J9E3TA",
+      "count": 1,
+      "category": "Pintu",
+      "material": "Kayu Mahoni",
+      "finishing": "Duco Solid",
+      "color": "Biru Muda & Putih",
+      "style": "Klasik Eropa",
+      "ai_description": "Pintu kayu Mahoni dengan finishing duco biru muda menampilkan kesan kemewahan klasik pada interior rumah Anda. Desain ukiran elegan ini sangat cocok untuk ruang utama.",
+      "extra": "Pintu ganda dengan panel vertikal, dilengkapi aksen ukiran scallop di bagian atas setiap daun pintu, memberikan kesan megah dan berkelas.",
+      "seo_alt": "Pintu kayu Mahoni klasik biru muda dengan ukiran scallop dan finishing duco mewah",
+      "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Finishing Duco",
+      "seo_slug": "pintu-ukir-klasik-biru-muda-mahoni",
+      "labels": [
+        "Pintu"
+      ],
+      "dimension": "",
+      "price": "92500000",
+      "image_files": [
+        "pintu-ukir-klasik-2145.webp"
       ]
     }
   ]

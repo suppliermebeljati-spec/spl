@@ -72466,5 +72466,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 92.0,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2144.webp::94660::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Finishing Putih, Detail Ukiran Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Putih Gading",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco putih elegan, menampilkan ukiran klasik mewah yang sangat cocok untuk ruang utama.",
+    "extra": "Desain panel ganda dengan ukiran relief halus di bagian tengah, memberikan kesan megah dan berkelas pada interior.",
+    "seo_alt": "Pintu kayu Mahoni klasik finishing putih dengan ukiran detail mewah untuk ruang tamu",
+    "seo_title": "Pintu Klasik Putih Kayu Mahoni Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "SUL",
+    "source_image": "pintu-ukir-klasik-2144.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 80.9,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2145.webp::91558::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Biru Muda Mewah, Finishing Duco Elegan Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Biru Muda & Putih",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu Mahoni dengan finishing duco biru muda menampilkan kesan kemewahan klasik pada interior rumah Anda. Desain ukiran elegan ini sangat cocok untuk ruang utama.",
+    "extra": "Pintu ganda dengan panel vertikal, dilengkapi aksen ukiran scallop di bagian atas setiap daun pintu, memberikan kesan megah dan berkelas.",
+    "seo_alt": "Pintu kayu Mahoni klasik biru muda dengan ukiran scallop dan finishing duco mewah",
+    "seo_title": "Pintu Klasik Biru Muda Kayu Mahoni Finishing Duco",
+    "seo_slug": "pintu-ukir-klasik-biru-muda-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "92500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2145.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 66.3,
+    "from_cache": false
   }
 }
