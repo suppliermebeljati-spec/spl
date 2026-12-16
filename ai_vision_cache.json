@@ -69386,5 +69386,49 @@
     "model": "gemma4:e4b",
     "elapsed_sec": 50.1,
     "from_cache": false
+  },
+  "pintu-ukir-klasik-2004.webp::93192::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Dusty Rose Kayu Mahoni Elegan",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Dusty Rose, Cokelat Tua",
+    "style": "Klasik Eropa",
+    "description": "Pintu mewah berbahan Kayu Mahoni dengan finishing duco dusty rose, menampilkan ukiran klasik yang anggun untuk sentuhan elegan ruang utama Anda.",
+    "extra": "Pintu memiliki panel ukiran detail di bagian tengah, memberikan kesan megah dan berkelas pada interior rumah.",
+    "seo_alt": "Pintu kayu mahoni ukir klasik warna dusty rose dengan panel ukiran mewah",
+    "seo_title": "Pintu Klasik Mahoni Dusty Rose Ukir Mewah",
+    "seo_slug": "pintu-ukir-klasik-mahoni-dusty-rose",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "75000000",
+    "sku_prefix": "PNT",
+    "source_image": "pintu-ukir-klasik-2004.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 81.5,
+    "from_cache": false
+  },
+  "pintu-ukir-klasik-2005.webp::110040::gemma4:e4b::v3.3": {
+    "title": "Pintu Ukir Klasik Mewah Warna Merah Maroon Kayu Mahoni Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Duco Solid",
+    "color": "Merah Maroon",
+    "style": "Klasik Eropa",
+    "description": "Pintu kayu mahoni dengan finishing duco merah maroon elegan, menampilkan ukiran klasik mewah untuk sentuhan kemegahan ruang utama Anda.",
+    "extra": "Desain panel ganda dengan aksen ukiran timbul dan gagang kuningan antik, sangat cocok untuk ruang tamu utama atau ruang kerja mewah.",
+    "seo_alt": "Pintu kayu mahoni klasik warna merah maroon dengan ukiran mewah dan gagang kuningan",
+    "seo_title": "Pintu Klasik Merah Maroon Kayu Mahoni Sultan Klasik",
+    "seo_slug": "pintu-ukir-klasik-merah-maroon-kayu-mahoni",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "77500000",
+    "sku_prefix": "PKM",
+    "source_image": "pintu-ukir-klasik-2005.webp",
+    "model": "gemma4:e4b",
+    "elapsed_sec": 64.2,
+    "from_cache": false
   }
 }
