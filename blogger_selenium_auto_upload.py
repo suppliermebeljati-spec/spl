@@ -463,12 +463,6 @@ def ensure_html_view(driver: webdriver.Chrome) -> None:
 
 
 def cut_editor_html_and_extract_url(driver: webdriver.Chrome, timeout: int = 30) -> str:
-    """
-    1. Menunggu HTML gambar (<div class="separator">...googleusercontent.com...</div>) muncul di editor.
-    2. CUT (baca lalu kosongkan) isi editor CodeMirror / textarea.
-    3. Mengambil URL HTTPS resolusi penuh (prioritas href="/s.../", bukan thumbnail src).
-    4. Memastikan bukan base64.
-    """
     ensure_html_view(driver)
     end_time = time.time() + timeout
     raw_html = ""
@@ -574,6 +568,84 @@ def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
     print("[PERINGATAN] Kolom judul tidak ditemukan.")
 
 
+def fill_post_labels(driver: webdriver.Chrome, labels: list[str] | str) -> None:
+    """
+    Mengisi kolom 'Labels' / 'Label' di panel kanan Blogger (dipisah koma).
+    """
+    if isinstance(labels, (list, tuple, set)):
+        clean_labels = [str(x).strip() for x in labels if str(x).strip()]
+        # Hapus duplikat dengan mempertahankan urutan
+        seen = set()
+        unique_labels = []
+        for lbl in clean_labels:
+            k = lbl.lower()
+            if k not in seen:
+                seen.add(k)
+                unique_labels.append(lbl)
+        label_str = ", ".join(unique_labels)
+    else:
+        label_str = str(labels or "").strip()
+
+    if not label_str:
+        return
+
+    driver.switch_to.default_content()
+    try:
+        label_input_selectors = [
+            'textarea[aria-label="Separate labels by commas"]',
+            'input[aria-label="Separate labels by commas"]',
+            'textarea[aria-label*="labels by commas" i]',
+            'input[aria-label*="labels by commas" i]',
+            'textarea[aria-label*="label dengan koma" i]',
+            'input[aria-label*="label dengan koma" i]',
+            'textarea[placeholder*="labels" i]',
+            'input[placeholder*="labels" i]',
+        ]
+
+        # Pastikan panel Labels terbuka jika tertutup
+        label_el = None
+        for sel in label_input_selectors:
+            els = driver.find_elements(By.CSS_SELECTOR, sel)
+            for el in els:
+                if el.is_displayed():
+                    label_el = el
+                    break
+            if label_el is not None:
+                break
+
+        if label_el is None:
+            toggle_xpath = (
+                "//*[@role='button' or self::div or self::span]["
+                "normalize-space(.)='Labels' or normalize-space(.)='Label']"
+            )
+            for t in driver.find_elements(By.XPATH, toggle_xpath):
+                if t.is_displayed():
+                    driver.execute_script("arguments[0].click();", t)
+                    time.sleep(0.8)
+                    break
+
+            for sel in label_input_selectors:
+                els = driver.find_elements(By.CSS_SELECTOR, sel)
+                for el in els:
+                    if el.is_displayed():
+                        label_el = el
+                        break
+                if label_el is not None:
+                    break
+
+        if label_el is not None:
+            label_el.click()
+            label_el.send_keys(Keys.CONTROL, "a")
+            label_el.send_keys(label_str)
+            label_el.send_keys(Keys.ENTER)
+            print(f"[OK] Label diisi: {label_str}")
+            time.sleep(0.5)
+        else:
+            print("[PERINGATAN] Kolom Labels tidak ditemukan di panel kanan.")
+    except Exception as e:
+        print(f"[PERINGATAN] Gagal mengisi Label: {e}")
+
+
 def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
     try:
         toggle_xpath = (
@@ -640,37 +712,74 @@ def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
 
 
 def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    pub_xpath = (
-        "//div[@role='button' and ("
-        "normalize-space(@aria-label)='Publish' or "
-        "normalize-space(@aria-label)='Publikasikan' or "
-        "normalize-space(.)='Publish' or "
-        "normalize-space(.)='Publikasikan')]"
-    )
-    pub_btn = wait.until(EC.element_to_be_clickable((By.XPATH, pub_xpath)))
-    driver.execute_script("arguments[0].click();", pub_btn)
+    """Klik tombol Publish (fleksibel untuk ikon/spasi di dalamnya) lalu Confirm."""
+    driver.switch_to.default_content()
+    pub_selectors = [
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Publish" i]'),
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Publikasikan" i]'),
+        (By.CSS_SELECTOR, 'button[aria-label*="Publish" i]'),
+        (
+            By.XPATH,
+            "//*[@role='button' and (contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'publish') "
+            "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'publikasikan'))]",
+        ),
+    ]
+
+    pub_btn = None
+    end_time = time.time() + 15
+    while time.time() < end_time and pub_btn is None:
+        for by, locator in pub_selectors:
+            els = driver.find_elements(by, locator)
+            for el in els:
+                try:
+                    if el.is_displayed():
+                        pub_btn = el
+                        break
+                except Exception:
+                    continue
+            if pub_btn is not None:
+                break
+        if pub_btn is None:
+            time.sleep(0.5)
+
+    if pub_btn is None:
+        raise RuntimeError("Tombol Publish tidak ditemukan di halaman editor Blogger.")
+
+    driver.execute_script("arguments[0].scrollIntoView({block:'center'});", pub_btn)
+    time.sleep(0.5)
+    try:
+        pub_btn.click()
+    except Exception:
+        driver.execute_script("arguments[0].click();", pub_btn)
+    print("[OK] Tombol Publish diklik.")
     time.sleep(2)
 
     confirm_xpath = (
-        "//div[@role='button' and ("
-        "normalize-space(.)='Confirm' or "
-        "normalize-space(.)='Konfirmasi' or "
-        "normalize-space(.)='OK')]"
+        "//*[@role='button' or self::button]["
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'confirm') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'konfirmasi') or "
+        "normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='ok']"
     )
-    try:
-        confirm_btn = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((By.XPATH, confirm_xpath))
-        )
-        driver.execute_script("arguments[0].click();", confirm_btn)
-        time.sleep(3)
-        print("[OK] Postingan berhasil dipublikasikan.")
-    except Exception:
-        print("[PERINGATAN] Tombol konfirmasi Publish tidak muncul, cek jendela browser.")
+    end_confirm = time.time() + 12
+    while time.time() < end_confirm:
+        btns = driver.find_elements(By.XPATH, confirm_xpath)
+        for btn in btns:
+            try:
+                if btn.is_displayed():
+                    driver.execute_script("arguments[0].click();", btn)
+                    print("[OK] Tombol konfirmasi Publish (Confirm) diklik!")
+                    time.sleep(3)
+                    return
+            except Exception:
+                continue
+        time.sleep(0.5)
+
+    print("[PERINGATAN] Tombol konfirmasi Publish tidak muncul, cek jendela browser.")
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.1 CUT Editor HTML + Cookie Exceptions + Original Size"
+        description="Blogger Selenium Auto Upload - v7.3 CUT Editor HTML + Labels + Robust Publish"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -707,7 +816,7 @@ def main():
         return
 
     print("=" * 68)
-    print(" VERSI SCRIPT  : v7.1-CUT-EDITOR-HTML + COOKIE-EXCEPTIONS + ORIGINAL-SIZE")
+    print(" VERSI SCRIPT  : v7.3-CUT-EDITOR-HTML + LABELS + ROBUST-PUBLISH")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -753,7 +862,14 @@ def main():
                 out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
                 out_file.write_text(post_data["html"], encoding="utf-8")
 
+                # Ambil label dari post_data (prioritas labels -> category + style)
+                labels = post_data.get("labels") or [
+                    post_data.get("category", ""),
+                    post_data.get("style", ""),
+                ]
+
                 fill_post_title(driver, post_data["title"])
+                fill_post_labels(driver, labels)
                 fill_search_description(driver, post_data["description"])
                 paste_html_to_editor(driver, post_data["html"])
                 click_publish(driver, wait)
