@@ -30,14 +30,22 @@ def load_history() -> set:
 
 
 def save_history(history: set) -> None:
-    HISTORY_FILE.write_text(json.dumps(sorted(history), indent=2, ensure_ascii=False), encoding="utf-8")
+    HISTORY_FILE.write_text(
+        json.dumps(sorted(history), indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
 
 
 def prepare_temp_profile(master_dir: Path, profile_key: str) -> Path:
     temp_root = getattr(config, "TEMP_PROFILE_ROOT", Path(r"C:\Temp\skf_chrome_runs"))
     run_dir = temp_root / f"run_{profile_key}_{int(time.time())}"
     if master_dir.exists():
-        shutil.copytree(master_dir, run_dir, dirs_exist_ok=True, ignore=shutil.ignore_patterns("Singleton*", "Lock*"))
+        shutil.copytree(
+            master_dir,
+            run_dir,
+            dirs_exist_ok=True,
+            ignore=shutil.ignore_patterns("Singleton*", "Lock*"),
+        )
     else:
         run_dir.mkdir(parents=True, exist_ok=True)
     return run_dir
@@ -53,7 +61,33 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
     return webdriver.Chrome(options=opts)
 
 
+def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
+    """
+    Mencari dan mengklik tombol Postingan Baru / New Post di Blogger
+    menggunakan XPath fleksibel (aria-label maupun teks tombol).
+    """
+    new_btn_xpath = (
+        "//*[(self::div or self::button or self::a) and ("
+        "contains(@aria-label, 'New post') or "
+        "contains(@aria-label, 'Postingan baru') or "
+        "contains(@aria-label, 'Entri baru') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'new post') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'postingan baru') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'entri baru')"
+        ")]"
+    )
+    new_btn = wait.until(EC.element_to_be_clickable((By.XPATH, new_btn_xpath)))
+    try:
+        new_btn.click()
+    except Exception:
+        driver.execute_script("arguments[0].click();", new_btn)
+
+
 def extract_https_image_url_from_editor(driver: webdriver.Chrome, timeout: int = 45) -> str:
+    """
+    Menunggu hingga gambar selesai diunggah ke server Blogger dan menghasilkan
+    URL HTTPS googleusercontent.com. Gambar data:image / base64 ditolak.
+    """
     end_time = time.time() + timeout
     while time.time() < end_time:
         page_src = driver.page_source
@@ -65,7 +99,9 @@ def extract_https_image_url_from_editor(driver: webdriver.Chrome, timeout: int =
             if "s1600" in m or "/img/b/" in m or "/img/a/" in m:
                 return validate_no_base64_image(m)
         time.sleep(2)
-    raise RuntimeError("Timeout: Tidak ditemukan URL gambar HTTPS dari Blogger (base64 ditolak).")
+    raise RuntimeError(
+        "Timeout: Tidak ditemukan URL gambar HTTPS dari Blogger (base64 ditolak)."
+    )
 
 
 def assert_html_no_base64(html_content: str) -> None:
@@ -77,26 +113,38 @@ def assert_html_no_base64(html_content: str) -> None:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Blogger Selenium Auto Upload (Anti-Base64)")
-    parser.add_argument("--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan"))
-    parser.add_argument("--limit", type=int, default=getattr(config, "BATCH_LIMIT", 50))
+    parser = argparse.ArgumentParser(
+        description="Blogger Selenium Auto Upload (Anti-Base64)"
+    )
+    parser.add_argument(
+        "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
+    )
+    parser.add_argument(
+        "--limit", type=int, default=getattr(config, "BATCH_LIMIT", 50)
+    )
     parser.add_argument("--login-wait", type=int, default=90)
     parser.add_argument("--show-browser", action="store_true")
     args = parser.parse_args()
 
     master_profiles = getattr(config, "MASTER_PROFILES", {})
-    master_dir = master_profiles.get(args.profile, Path(r"D:\furniture\Sultan Furniture\chrome_bot_profile_sultan"))
+    master_dir = master_profiles.get(
+        args.profile,
+        Path(r"D:\furniture\Sultan Furniture\chrome_bot_profile_sultan"),
+    )
     blog_id = getattr(config, "BLOG_ID", "").strip()
     if not blog_id:
         raise RuntimeError("BLOG_ID belum diisi di file .env!")
 
-    images_dir = Path(getattr(config, "IMAGES_DIR", Path(__file__).resolve().parent / "images"))
+    images_dir = Path(
+        getattr(config, "IMAGES_DIR", Path(__file__).resolve().parent / "images")
+    )
     images_dir.mkdir(parents=True, exist_ok=True)
     allowed = (".webp", ".jpg", ".jpeg", ".png")
 
     history = load_history()
     files = [
-        p for p in sorted(images_dir.iterdir())
+        p
+        for p in sorted(images_dir.iterdir())
         if p.is_file() and p.suffix.lower() in allowed and p.name not in history
     ][: args.limit]
 
@@ -118,20 +166,21 @@ def main():
 
         for p in files:
             print(f"\n[PROSES] {p.name}")
-            new_btn = wait.until(
-                EC.element_to_be_clickable((By.CSS_SELECTOR, 'div[aria-label*="New post"], div[aria-label*="Postingan baru"]'))
-            )
-            new_btn.click()
+            click_new_post_button(driver, wait)
             time.sleep(3)
 
             file_inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
             if not file_inputs:
                 print("[INFO] Menunggu input upload gambar di editor Blogger...")
                 time.sleep(3)
-                file_inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+                file_inputs = driver.find_elements(
+                    By.CSS_SELECTOR, 'input[type="file"]'
+                )
 
             if not file_inputs:
-                raise RuntimeError("Elemen input[type=file] tidak ditemukan di editor Blogger.")
+                raise RuntimeError(
+                    "Elemen input[type=file] tidak ditemukan di editor Blogger."
+                )
 
             file_inputs[-1].send_keys(str(p.resolve()))
 
@@ -149,7 +198,9 @@ def main():
             out_dir.mkdir(parents=True, exist_ok=True)
             out_file = out_dir / f"{post_data['slug']}.html"
             out_file.write_text(post_data["html"], encoding="utf-8")
-            print(f"[OK] {post_data['category']} | {post_data['style']} | {out_file.name}")
+            print(
+                f"[OK] {post_data['category']} | {post_data['style']} | {out_file.name}"
+            )
 
             history.add(p.name)
             save_history(history)
