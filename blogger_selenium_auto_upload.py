@@ -87,9 +87,52 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
     opts.add_argument("--no-sandbox")
     opts.add_argument("--disable-dev-shm-usage")
     opts.add_argument("--start-maximized")
+
+    # Paksa izinkan semua cookies (termasuk third-party cookies Google Picker)
+    opts.add_experimental_option(
+        "prefs",
+        {
+            "profile.default_content_setting_values.cookies": 1,  # 1 = Allow
+            "profile.block_third_party_cookies": False,
+            "profile.cookie_controls_mode": 0,  # 0 = Allow all cookies
+        },
+    )
+
     if not show_browser and getattr(config, "HEADLESS", False):
         opts.add_argument("--headless=new")
     return webdriver.Chrome(options=opts)
+
+
+def accept_cookies_if_present(driver: webdriver.Chrome) -> bool:
+    """
+    Mencari dan mengklik tombol 'Allow cookies' / 'Accept all' / 'Terima semua'
+    / 'Izinkan' jika pop-up persetujuan cookies muncul.
+    """
+    cookie_xpath = (
+        "//*[(self::button or self::a or self::div or self::span) and ("
+        "@role='button' or self::button or self::a"
+        ") and ("
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'allow all cookies') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'allow cookies') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'accept all') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'accept cookies') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'i agree') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'terima semua') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'izinkan semua') or "
+        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'izinkan cookie')"
+        ")]"
+    )
+    try:
+        buttons = driver.find_elements(By.XPATH, cookie_xpath)
+        for btn in buttons:
+            if btn.is_displayed():
+                driver.execute_script("arguments[0].click();", btn)
+                print(f"[OK] Pop-up cookies diklik: {btn.text.strip()[:40]}")
+                time.sleep(1)
+                return True
+    except Exception:
+        pass
+    return False
 
 
 def assert_html_no_base64(html_content: str) -> None:
@@ -106,6 +149,7 @@ def wait_for_blogger_login(
     posts_url = f"https://www.blogger.com/blog/posts/{blog_id}"
     end_time = time.time() + wait_seconds
     while time.time() < end_time:
+        accept_cookies_if_present(driver)
         url = driver.current_url.lower()
         if "accounts.google.com" in url or "servicelogin" in url:
             print("[INFO] Silakan login akun Google di jendela Chrome...")
@@ -164,6 +208,7 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
                         or "post/create" in driver.current_url
                     ):
                         print("[OK] Berhasil masuk ke halaman New Post!")
+                        accept_cookies_if_present(driver)
                         return
                 except Exception:
                     continue
@@ -488,7 +533,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v6 Nested Iframe (Anti-Base64)"
+        description="Blogger Selenium Auto Upload - v6 Nested Iframe (Anti-Base64 + Allow Cookies)"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -525,7 +570,7 @@ def main():
         return
 
     print("=" * 55)
-    print(" VERSI SCRIPT  : v6-NESTED-IFRAME")
+    print(" VERSI SCRIPT  : v6-NESTED-IFRAME + ALLOW-COOKIES")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -541,6 +586,8 @@ def main():
     try:
         driver = create_driver(run_profile, show_browser=args.show_browser)
         driver.get(posts_url)
+        time.sleep(2)
+        accept_cookies_if_present(driver)
         wait_for_blogger_login(driver, blog_id, wait_seconds=args.login_wait)
         wait = WebDriverWait(driver, 25)
 
@@ -550,6 +597,7 @@ def main():
                 if f"/blog/posts/{blog_id}" not in driver.current_url:
                     driver.get(posts_url)
                     time.sleep(2.5)
+                    accept_cookies_if_present(driver)
 
                 click_new_post_button(driver, timeout=30)
                 time.sleep(2.5)
