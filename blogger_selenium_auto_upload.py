@@ -175,7 +175,7 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Membuka ikon Insert Image -> Upload from computer di editor Blogger."""
+    """Membuka ikon Insert Image -> klik tepat menu Upload from computer (imageUploadPickerV2)."""
     if driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]'):
         return
 
@@ -202,60 +202,90 @@ def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> 
         if clicked_icon:
             break
 
-    upload_menu_xpath = (
-        "//*[@role='menuitem' or @role='option' or self::div or self::span]"
-        "[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'upload from computer') "
-        "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'upload dari komputer')]"
-    )
-    try:
-        menu_item = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((By.XPATH, upload_menu_xpath))
-        )
-        driver.execute_script("arguments[0].click();", menu_item)
-        print("[OK] Menu Upload from computer diklik.")
-        time.sleep(2)
-    except Exception as e:
-        print(f"[INFO] Menu Upload from computer tidak muncul langsung: {e}")
+    menu_selectors = [
+        (By.CSS_SELECTOR, 'div[data-command="imageUploadPickerV2"]'),
+        (By.CSS_SELECTOR, 'span[role="menuitem"][aria-label="Upload from computer"]'),
+        (By.CSS_SELECTOR, 'span[role="menuitem"][aria-label="Upload dari komputer"]'),
+        (
+            By.XPATH,
+            "//span[@role='menuitem' and (contains(normalize-space(.), 'Upload from computer') or contains(normalize-space(.), 'Upload dari komputer'))]",
+        ),
+    ]
+    clicked_menu = False
+    for by, locator in menu_selectors:
+        try:
+            menu_item = WebDriverWait(driver, 6).until(
+                EC.element_to_be_clickable((by, locator))
+            )
+            try:
+                menu_item.click()
+            except Exception:
+                driver.execute_script("arguments[0].click();", menu_item)
+            clicked_menu = True
+            print("[OK] Menu Upload from computer (imageUploadPickerV2) diklik.")
+            time.sleep(3)
+            break
+        except Exception:
+            continue
+
+    if not clicked_menu:
+        print("[PERINGATAN] Menu Upload from computer belum terklik.")
 
 
-def find_file_input_any_frame(driver: webdriver.Chrome):
-    """Mencari input[type=file] di halaman utama maupun di dalam iframe Google Picker."""
-    driver.switch_to.default_content()
+def _find_file_input_recursive(
+    driver: webdriver.Chrome, max_depth: int = 3, depth: int = 0
+):
+    """Mencari input[type=file] di frame saat ini maupun nested iframe di dalamnya."""
     inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
     if inputs:
-        return inputs[-1], None
+        return inputs[-1]
+
+    if depth >= max_depth:
+        return None
 
     iframes = driver.find_elements(By.TAG_NAME, "iframe")
     for idx, frame in enumerate(iframes):
         try:
-            driver.switch_to.default_content()
             driver.switch_to.frame(frame)
-            inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
-            if inputs:
-                return inputs[-1], idx
+            found = _find_file_input_recursive(
+                driver, max_depth=max_depth, depth=depth + 1
+            )
+            if found is not None:
+                print(
+                    f"[INFO] input[type=file] ditemukan di iframe depth={depth+1} index={idx}"
+                )
+                return found
+            driver.switch_to.parent_frame()
         except Exception:
-            continue
+            try:
+                driver.switch_to.parent_frame()
+            except Exception:
+                pass
+    return None
 
+
+def wait_for_file_input_any_frame(driver: webdriver.Chrome, timeout: int = 20):
+    """Polling mencari input[type=file] di halaman utama maupun nested iframe Google Picker."""
+    end_time = time.time() + timeout
+    while time.time() < end_time:
+        driver.switch_to.default_content()
+        found = _find_file_input_recursive(driver, max_depth=3, depth=0)
+        if found is not None:
+            return found
+        time.sleep(1)
     driver.switch_to.default_content()
-    return None, None
+    return None
 
 
 def upload_image_and_get_https_url(
     driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 60
 ) -> str:
-    """
-    Mengunggah file gambar lewat input[type=file] (halaman utama atau iframe)
-    lalu menunggu URL HTTPS googleusercontent.com baru. Base64 selalu ditolak.
-    """
     open_upload_from_computer(driver, wait)
 
-    file_input, frame_idx = find_file_input_any_frame(driver)
-    if file_input is None:
-        time.sleep(2)
-        file_input, frame_idx = find_file_input_any_frame(driver)
+    file_input = wait_for_file_input_any_frame(driver, timeout=20)
     if file_input is None:
         raise RuntimeError(
-            "Elemen input[type=file] tidak ditemukan di halaman utama maupun iframe."
+            "Elemen input[type=file] tidak ditemukan di halaman utama maupun nested iframe."
         )
 
     existing_urls = set(
@@ -265,8 +295,6 @@ def upload_image_and_get_https_url(
         )
     )
 
-    if frame_idx is not None:
-        print(f"[INFO] Menggunakan input[type=file] di iframe #{frame_idx}")
     file_input.send_keys(str(image_path.resolve()))
     driver.switch_to.default_content()
     print(f"[INFO] Mengunggah gambar: {image_path.name}")
@@ -460,7 +488,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - Full Logic (Anti-Base64)"
+        description="Blogger Selenium Auto Upload - v6 Nested Iframe (Anti-Base64)"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -497,6 +525,7 @@ def main():
         return
 
     print("=" * 55)
+    print(" VERSI SCRIPT  : v6-NESTED-IFRAME")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -522,15 +551,12 @@ def main():
                     driver.get(posts_url)
                     time.sleep(2.5)
 
-                # 1. Klik Create New Post
                 click_new_post_button(driver, timeout=30)
                 time.sleep(2.5)
 
-                # 2. Upload gambar -> ambil URL HTTPS Blogger (tolak base64)
                 img_url = upload_image_and_get_https_url(driver, wait, p, timeout=60)
                 print(f"[OK] URL HTTPS terverifikasi: {img_url}")
 
-                # 3. Generate HTML skf-pdp + Schema.org Product (harga=123, deskripsi acak)
                 post_data = build_pdp_html(
                     img_url=img_url,
                     filename_or_path=str(p.resolve()),
@@ -538,12 +564,10 @@ def main():
                 )
                 assert_html_no_base64(post_data["html"])
 
-                # 4. Backup HTML lokal
                 GENERATED_HTML_DIR.mkdir(parents=True, exist_ok=True)
                 out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
                 out_file.write_text(post_data["html"], encoding="utf-8")
 
-                # 5. Isi Judul, Search Description, HTML (tanpa switch ulang jika sudah HTML View), lalu Publish
                 fill_post_title(driver, post_data["title"])
                 fill_search_description(driver, post_data["description"])
                 paste_html_to_editor(driver, post_data["html"])
@@ -552,7 +576,9 @@ def main():
                 history.add(p.name)
                 save_history(history)
                 sukses += 1
-                print(f"[SELESAI] {post_data['category']} | {post_data['style']} | {out_file.name}")
+                print(
+                    f"[SELESAI] {post_data['category']} | {post_data['style']} | {out_file.name}"
+                )
                 time.sleep(2)
 
             except Exception as err:
