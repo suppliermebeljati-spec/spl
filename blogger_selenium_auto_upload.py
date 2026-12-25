@@ -63,24 +63,45 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
 
 def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
     """
-    Mencari dan mengklik tombol Postingan Baru / New Post di Blogger
-    menggunakan XPath fleksibel (aria-label maupun teks tombol).
+    Hanya mengklik tombol 'New Post' / 'Postingan Baru' / 'Entri Baru' di Blogger
+    dan menghindari link edit postingan lama.
     """
-    new_btn_xpath = (
-        "//*[(self::div or self::button or self::a) and ("
-        "contains(@aria-label, 'New post') or "
-        "contains(@aria-label, 'Postingan baru') or "
-        "contains(@aria-label, 'Entri baru') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'new post') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'postingan baru') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'entri baru')"
-        ")]"
+    selectors = [
+        (
+            By.XPATH,
+            "//*[@role='button' and (@aria-label='New post' or @aria-label='Postingan baru' or @aria-label='Entri baru' or @aria-label='Buat postingan baru')]",
+        ),
+        (
+            By.XPATH,
+            "//*[@role='button' and (normalize-space(.)='New post' or normalize-space(.)='NEW POST' or normalize-space(.)='Postingan baru' or normalize-space(.)='POSTINGAN BARU' or normalize-space(.)='Entri baru' or normalize-space(.)='ENTRI BARU')]",
+        ),
+        (
+            By.XPATH,
+            "//button[contains(@aria-label, 'New post') or contains(@aria-label, 'Postingan baru')]",
+        ),
+    ]
+
+    for by, xpath in selectors:
+        try:
+            el = wait.until(EC.element_to_be_clickable((by, xpath)))
+            href = (el.get_attribute("href") or "").lower()
+            if "/edit" in href:
+                continue
+            try:
+                el.click()
+            except Exception:
+                driver.execute_script("arguments[0].click();", el)
+
+            time.sleep(2)
+            if "/blog/post/edit/" in driver.current_url or "/blog/posts/" not in driver.current_url:
+                print("[OK] Berhasil klik tombol New Post.")
+                return
+        except Exception:
+            continue
+
+    raise RuntimeError(
+        "Tombol 'New Post' / 'Postingan baru' tidak ditemukan. Pastikan sudah login di halaman dashboard Blogger."
     )
-    new_btn = wait.until(EC.element_to_be_clickable((By.XPATH, new_btn_xpath)))
-    try:
-        new_btn.click()
-    except Exception:
-        driver.execute_script("arguments[0].click();", new_btn)
 
 
 def extract_https_image_url_from_editor(driver: webdriver.Chrome, timeout: int = 45) -> str:
@@ -166,6 +187,11 @@ def main():
 
         for p in files:
             print(f"\n[PROSES] {p.name}")
+            # Pastikan selalu mulai dari halaman daftar postingan
+            if f"/blog/posts/{blog_id}" not in driver.current_url:
+                driver.get(posts_url)
+                time.sleep(2)
+
             click_new_post_button(driver, wait)
             time.sleep(3)
 
