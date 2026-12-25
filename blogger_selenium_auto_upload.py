@@ -56,7 +56,6 @@ def save_history(history: set) -> None:
 
 
 def prepare_temp_profile(master_dir: Path, profile_key: str) -> Path:
-    """Salin profil master ke folder temp agar tidak bentrok/lock dengan Chrome utama."""
     temp_root = getattr(config, "TEMP_PROFILE_ROOT", Path(r"C:\Temp\skf_chrome_runs"))
     temp_root.mkdir(parents=True, exist_ok=True)
     run_dir = temp_root / f"run_{profile_key}_{int(time.time())}"
@@ -87,14 +86,17 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
     opts.add_argument("--no-sandbox")
     opts.add_argument("--disable-dev-shm-usage")
     opts.add_argument("--start-maximized")
+    opts.add_argument(
+        "--disable-features=ThirdPartyStoragePartitioning,TrackingProtection3pcd"
+    )
 
-    # Paksa izinkan semua cookies (termasuk third-party cookies Google Picker)
     opts.add_experimental_option(
         "prefs",
         {
-            "profile.default_content_setting_values.cookies": 1,  # 1 = Allow
+            "profile.default_content_setting_values.cookies": 1,
             "profile.block_third_party_cookies": False,
-            "profile.cookie_controls_mode": 0,  # 0 = Allow all cookies
+            "profile.cookie_controls_mode": 0,
+            "profile.tracking_protection_enabled": False,
         },
     )
 
@@ -103,22 +105,17 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
     return webdriver.Chrome(options=opts)
 
 
-def accept_cookies_if_present(driver: webdriver.Chrome) -> bool:
-    """
-    Mencari dan mengklik tombol 'Allow cookies' / 'Accept all' / 'Terima semua'
-    / 'Izinkan' jika pop-up persetujuan cookies muncul.
-    """
+def accept_cookies_current_frame(driver: webdriver.Chrome) -> bool:
+    """Mengklik tombol biru 'Allow cookies' jika muncul di frame saat ini."""
     cookie_xpath = (
         "//*[(self::button or self::a or self::div or self::span) and ("
         "@role='button' or self::button or self::a"
         ") and ("
+        "normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='allow cookies' or "
         "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'allow all cookies') or "
         "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'allow cookies') or "
         "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'accept all') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'accept cookies') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'i agree') or "
         "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'terima semua') or "
-        "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'izinkan semua') or "
         "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'izinkan cookie')"
         ")]"
     )
@@ -127,11 +124,39 @@ def accept_cookies_if_present(driver: webdriver.Chrome) -> bool:
         for btn in buttons:
             if btn.is_displayed():
                 driver.execute_script("arguments[0].click();", btn)
-                print(f"[OK] Pop-up cookies diklik: {btn.text.strip()[:40]}")
-                time.sleep(1)
+                print(f"[OK] Tombol Allow cookies diklik: {btn.text.strip()[:40]}")
+                time.sleep(1.5)
                 return True
     except Exception:
         pass
+    return False
+
+
+def accept_cookies_recursive(
+    driver: webdriver.Chrome, max_depth: int = 3, depth: int = 0
+) -> bool:
+    if accept_cookies_current_frame(driver):
+        return True
+
+    if depth >= max_depth:
+        return False
+
+    iframes = driver.find_elements(By.TAG_NAME, "iframe")
+    for idx, frame in enumerate(iframes):
+        try:
+            driver.switch_to.frame(frame)
+            if accept_cookies_recursive(driver, max_depth=max_depth, depth=depth + 1):
+                print(
+                    f"[INFO] Allow cookies diklik di iframe depth={depth+1} index={idx}"
+                )
+                driver.switch_to.default_content()
+                return True
+            driver.switch_to.parent_frame()
+        except Exception:
+            try:
+                driver.switch_to.parent_frame()
+            except Exception:
+                pass
     return False
 
 
@@ -149,7 +174,8 @@ def wait_for_blogger_login(
     posts_url = f"https://www.blogger.com/blog/posts/{blog_id}"
     end_time = time.time() + wait_seconds
     while time.time() < end_time:
-        accept_cookies_if_present(driver)
+        driver.switch_to.default_content()
+        accept_cookies_recursive(driver, max_depth=2)
         url = driver.current_url.lower()
         if "accounts.google.com" in url or "servicelogin" in url:
             print("[INFO] Silakan login akun Google di jendela Chrome...")
@@ -208,7 +234,6 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
                         or "post/create" in driver.current_url
                     ):
                         print("[OK] Berhasil masuk ke halaman New Post!")
-                        accept_cookies_if_present(driver)
                         return
                 except Exception:
                     continue
@@ -220,7 +245,6 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Membuka ikon Insert Image -> klik tepat menu Upload from computer (imageUploadPickerV2)."""
     if driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]'):
         return
 
@@ -268,7 +292,7 @@ def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> 
                 driver.execute_script("arguments[0].click();", menu_item)
             clicked_menu = True
             print("[OK] Menu Upload from computer (imageUploadPickerV2) diklik.")
-            time.sleep(3)
+            time.sleep(2.5)
             break
         except Exception:
             continue
@@ -280,7 +304,8 @@ def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> 
 def _find_file_input_recursive(
     driver: webdriver.Chrome, max_depth: int = 3, depth: int = 0
 ):
-    """Mencari input[type=file] di frame saat ini maupun nested iframe di dalamnya."""
+    accept_cookies_current_frame(driver)
+
     inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
     if inputs:
         return inputs[-1]
@@ -309,17 +334,78 @@ def _find_file_input_recursive(
     return None
 
 
-def wait_for_file_input_any_frame(driver: webdriver.Chrome, timeout: int = 20):
-    """Polling mencari input[type=file] di halaman utama maupun nested iframe Google Picker."""
+def wait_for_file_input_any_frame(driver: webdriver.Chrome, timeout: int = 25):
     end_time = time.time() + timeout
     while time.time() < end_time:
         driver.switch_to.default_content()
         found = _find_file_input_recursive(driver, max_depth=3, depth=0)
         if found is not None:
             return found
-        time.sleep(1)
+        time.sleep(1.5)
     driver.switch_to.default_content()
     return None
+
+
+def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -> bool:
+    """
+    Menunggu proses upload 'Add Images' selesai hingga dialog 'Choose a layout.'
+    muncul di halaman utama Blogger, lalu klik 'Original size' dan tombol 'OK'.
+    """
+    print("[INFO] Menunggu proses upload gambar selesai & dialog 'Choose a layout.' muncul...")
+    end_time = time.time() + timeout
+    layout_handled = False
+
+    original_size_xpaths = [
+        "//label[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'original size')]",
+        "//label[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'ukuran asli')]",
+        "//*[@role='radio' and (contains(translate(@aria-label, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'original size') or contains(translate(@aria-label, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'ukuran asli'))]",
+        "//*[(self::div or self::span or self::label) and (normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='original size' or normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='ukuran asli')]",
+    ]
+
+    ok_btn_xpaths = [
+        "//div[@role='button' and (normalize-space(.)='OK' or normalize-space(.)='Ok')]",
+        "//button[normalize-space(.)='OK' or normalize-space(.)='Ok']",
+    ]
+
+    while time.time() < end_time:
+        driver.switch_to.default_content()
+        # 1. Cari opsi 'Original size' / 'Ukuran asli'
+        clicked_original = False
+        for xp in original_size_xpaths:
+            els = driver.find_elements(By.XPATH, xp)
+            for el in els:
+                try:
+                    if el.is_displayed():
+                        driver.execute_script("arguments[0].click();", el)
+                        clicked_original = True
+                        print("[OK] Opsi 'Original size' diklik.")
+                        time.sleep(0.8)
+                        break
+                except Exception:
+                    continue
+            if clicked_original:
+                break
+
+        # 2. Jika 'Original size' sudah diklik, langsung klik tombol 'OK'
+        if clicked_original:
+            for xp in ok_btn_xpaths:
+                btns = driver.find_elements(By.XPATH, xp)
+                for btn in btns:
+                    try:
+                        if btn.is_displayed():
+                            driver.execute_script("arguments[0].click();", btn)
+                            print("[OK] Tombol 'OK' pada 'Choose a layout.' diklik.")
+                            layout_handled = True
+                            time.sleep(2)
+                            return True
+                    except Exception:
+                        continue
+
+        time.sleep(1.5)
+
+    if not layout_handled:
+        print("[INFO] Dialog 'Choose a layout.' tidak muncul dalam waktu tunggu (mungkin sudah langsung tersisip).")
+    return layout_handled
 
 
 def upload_image_and_get_https_url(
@@ -327,12 +413,13 @@ def upload_image_and_get_https_url(
 ) -> str:
     open_upload_from_computer(driver, wait)
 
-    file_input = wait_for_file_input_any_frame(driver, timeout=20)
+    file_input = wait_for_file_input_any_frame(driver, timeout=25)
     if file_input is None:
         raise RuntimeError(
             "Elemen input[type=file] tidak ditemukan di halaman utama maupun nested iframe."
         )
 
+    driver.switch_to.default_content()
     existing_urls = set(
         re.findall(
             r'https://[a-zA-Z0-9._-]*googleusercontent\.com/[^\s"\'<>]+',
@@ -340,11 +427,18 @@ def upload_image_and_get_https_url(
         )
     )
 
+    # Kembali cari frame & kirim file
+    file_input = wait_for_file_input_any_frame(driver, timeout=10)
+    if file_input is None:
+        raise RuntimeError("Elemen input[type=file] hilang sebelum send_keys.")
     file_input.send_keys(str(image_path.resolve()))
     driver.switch_to.default_content()
     print(f"[INFO] Mengunggah gambar: {image_path.name}")
 
-    end_time = time.time() + timeout
+    # Tunggu proses upload 'Add Images' -> muncul 'Choose a layout.' -> klik 'Original size' -> 'OK'
+    wait_and_select_original_size(driver, timeout=timeout)
+
+    end_time = time.time() + 30
     while time.time() < end_time:
         page_src = driver.page_source
         matches = re.findall(
@@ -356,7 +450,7 @@ def upload_image_and_get_https_url(
                 continue
             if "s1600" in m or "/img/b/" in m or "/img/a/" in m:
                 return validate_no_base64_image(m)
-        time.sleep(2)
+        time.sleep(1.5)
 
     raise RuntimeError(
         "Timeout: Tidak ditemukan URL gambar HTTPS baru dari Blogger (base64 ditolak)."
@@ -533,7 +627,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v6 Nested Iframe (Anti-Base64 + Allow Cookies)"
+        description="Blogger Selenium Auto Upload - v6 Nested Iframe + Layout Original Size"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -569,12 +663,12 @@ def main():
         print(f"[INFO] Tidak ada gambar baru di folder: {images_dir}")
         return
 
-    print("=" * 55)
-    print(" VERSI SCRIPT  : v6-NESTED-IFRAME + ALLOW-COOKIES")
+    print("=" * 60)
+    print(" VERSI SCRIPT  : v6-NESTED-IFRAME + ALLOW-COOKIES + ORIGINAL-SIZE")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
-    print("=" * 55)
+    print("=" * 60)
 
     acquire_lock()
     run_profile = prepare_temp_profile(master_dir, args.profile)
@@ -587,7 +681,7 @@ def main():
         driver = create_driver(run_profile, show_browser=args.show_browser)
         driver.get(posts_url)
         time.sleep(2)
-        accept_cookies_if_present(driver)
+        accept_cookies_recursive(driver)
         wait_for_blogger_login(driver, blog_id, wait_seconds=args.login_wait)
         wait = WebDriverWait(driver, 25)
 
@@ -597,7 +691,7 @@ def main():
                 if f"/blog/posts/{blog_id}" not in driver.current_url:
                     driver.get(posts_url)
                     time.sleep(2.5)
-                    accept_cookies_if_present(driver)
+                    accept_cookies_recursive(driver)
 
                 click_new_post_button(driver, timeout=30)
                 time.sleep(2.5)
@@ -638,9 +732,9 @@ def main():
                 except Exception:
                     pass
 
-        print("\n" + "=" * 55)
+        print("\n" + "=" * 60)
         print(f" REKAP: {sukses} berhasil, {gagal} gagal dari {len(files)} gambar.")
-        print("=" * 55)
+        print("=" * 60)
     finally:
         if driver:
             try:
