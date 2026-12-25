@@ -69,7 +69,7 @@ def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None
     selectors = [
         (
             By.XPATH,
-            "//*[@role='button' and (@aria-label='New post' or @aria-label='Postingan baru' or @aria-label='Entri baru' or @aria-label='Buat postingan baru')]",
+            "//*[@role='button' and (@aria-label='NEW POST' or @aria-label='Postingan baru' or @aria-label='Entri baru' or @aria-label='Buat postingan baru')]",
         ),
         (
             By.XPATH,
