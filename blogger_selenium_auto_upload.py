@@ -56,7 +56,7 @@ def save_history(history: set) -> None:
 
 
 def prepare_temp_profile(master_dir: Path, profile_key: str) -> Path:
-    """Salin profil master ke folder temp agar tidak crash/lock dengan Chrome lain."""
+    """Salin profil master ke folder temp agar tidak bentrok/lock dengan Chrome utama."""
     temp_root = getattr(config, "TEMP_PROFILE_ROOT", Path(r"C:\Temp\skf_chrome_runs"))
     temp_root.mkdir(parents=True, exist_ok=True)
     run_dir = temp_root / f"run_{profile_key}_{int(time.time())}"
@@ -100,8 +100,9 @@ def assert_html_no_base64(html_content: str) -> None:
         raise ValueError("DIBLOKIR: Konten HTML mengandung gambar base64!")
 
 
-def wait_for_blogger_login(driver: webdriver.Chrome, blog_id: str, wait_seconds: int = 90) -> None:
-    """Menunggu sampai halaman dashboard Blogger benar-benar termuat."""
+def wait_for_blogger_login(
+    driver: webdriver.Chrome, blog_id: str, wait_seconds: int = 90
+) -> None:
     posts_url = f"https://www.blogger.com/blog/posts/{blog_id}"
     end_time = time.time() + wait_seconds
     while time.time() < end_time:
@@ -113,14 +114,12 @@ def wait_for_blogger_login(driver: webdriver.Chrome, blog_id: str, wait_seconds:
         if f"/blog/posts/{blog_id}" in url or "blogger.com/blog/" in url:
             return
         time.sleep(2)
-    raise RuntimeError(f"Login Blogger timeout. URL terakhir: {driver.current_url} (target: {posts_url})")
+    raise RuntimeError(
+        f"Login Blogger timeout. URL terakhir: {driver.current_url} (target: {posts_url})"
+    )
 
 
 def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
-    """
-    Mencari semua tombol Create New Post yang benar-benar TAMPIL (is_displayed),
-    lalu mengklik langsung dengan 3 metode fallback.
-    """
     print(f"[DEBUG] URL sekarang: {driver.current_url}")
     end_time = time.time() + timeout
 
@@ -176,7 +175,7 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Membuka menu Insert Image -> Upload from computer di editor Blogger."""
+    """Membuka ikon Insert Image -> Upload from computer di editor Blogger."""
     if driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]'):
         return
 
@@ -185,15 +184,23 @@ def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> 
         (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Insert image"]'),
         (By.CSS_SELECTOR, 'div[role="button"][aria-label="Sisipkan gambar"]'),
         (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Sisipkan gambar"]'),
+        (By.CSS_SELECTOR, '[aria-label*="image" i][role="button"]'),
     ]
+    clicked_icon = False
     for by, locator in img_btn_selectors:
-        try:
-            btn = wait.until(EC.element_to_be_clickable((by, locator)))
-            driver.execute_script("arguments[0].click();", btn)
-            time.sleep(1.5)
+        els = driver.find_elements(by, locator)
+        for el in els:
+            try:
+                if el.is_displayed():
+                    driver.execute_script("arguments[0].click();", el)
+                    clicked_icon = True
+                    print("[OK] Ikon Insert image diklik.")
+                    time.sleep(1.5)
+                    break
+            except Exception:
+                continue
+        if clicked_icon:
             break
-        except Exception:
-            continue
 
     upload_menu_xpath = (
         "//*[@role='menuitem' or @role='option' or self::div or self::span]"
@@ -205,30 +212,52 @@ def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> 
             EC.element_to_be_clickable((By.XPATH, upload_menu_xpath))
         )
         driver.execute_script("arguments[0].click();", menu_item)
+        print("[OK] Menu Upload from computer diklik.")
         time.sleep(2)
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"[INFO] Menu Upload from computer tidak muncul langsung: {e}")
+
+
+def find_file_input_any_frame(driver: webdriver.Chrome):
+    """Mencari input[type=file] di halaman utama maupun di dalam iframe Google Picker."""
+    driver.switch_to.default_content()
+    inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+    if inputs:
+        return inputs[-1], None
+
+    iframes = driver.find_elements(By.TAG_NAME, "iframe")
+    for idx, frame in enumerate(iframes):
+        try:
+            driver.switch_to.default_content()
+            driver.switch_to.frame(frame)
+            inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+            if inputs:
+                return inputs[-1], idx
+        except Exception:
+            continue
+
+    driver.switch_to.default_content()
+    return None, None
 
 
 def upload_image_and_get_https_url(
     driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 60
 ) -> str:
     """
-    Mengunggah file gambar lewat input[type=file] lalu menunggu URL HTTPS
-    dari server Blogger (googleusercontent.com). Gambar base64 selalu ditolak.
+    Mengunggah file gambar lewat input[type=file] (halaman utama atau iframe)
+    lalu menunggu URL HTTPS googleusercontent.com baru. Base64 selalu ditolak.
     """
     open_upload_from_computer(driver, wait)
 
-    file_inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
-    if not file_inputs:
+    file_input, frame_idx = find_file_input_any_frame(driver)
+    if file_input is None:
         time.sleep(2)
-        file_inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
-    if not file_inputs:
+        file_input, frame_idx = find_file_input_any_frame(driver)
+    if file_input is None:
         raise RuntimeError(
-            "Elemen input[type=file] tidak ditemukan setelah membuka dialog upload."
+            "Elemen input[type=file] tidak ditemukan di halaman utama maupun iframe."
         )
 
-    # Catat URL googleusercontent yang sudah ada sebelumnya agar tidak mengambil gambar lama
     existing_urls = set(
         re.findall(
             r'https://[a-zA-Z0-9._-]*googleusercontent\.com/[^\s"\'<>]+',
@@ -236,7 +265,10 @@ def upload_image_and_get_https_url(
         )
     )
 
-    file_inputs[-1].send_keys(str(image_path.resolve()))
+    if frame_idx is not None:
+        print(f"[INFO] Menggunakan input[type=file] di iframe #{frame_idx}")
+    file_input.send_keys(str(image_path.resolve()))
+    driver.switch_to.default_content()
     print(f"[INFO] Mengunggah gambar: {image_path.name}")
 
     end_time = time.time() + timeout
@@ -278,7 +310,6 @@ def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
 
 
 def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
-    """Mengisi Search Description / Deskripsi Penelusuran di panel kanan Blogger (jika tersedia)."""
     try:
         toggle_xpath = (
             "//div[@role='button' or self::span or self::div]"
@@ -311,10 +342,6 @@ def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
 
 
 def is_html_view_active(driver: webdriver.Chrome) -> bool:
-    """
-    Mengecek apakah editor Blogger sudah berada di mode HTML View.
-    Jika .CodeMirror atau textarea HTML terlihat (visible), berarti sudah di HTML View.
-    """
     return bool(
         driver.execute_script(
             """
@@ -340,7 +367,6 @@ def is_html_view_active(driver: webdriver.Chrome) -> bool:
 
 
 def ensure_html_view(driver: webdriver.Chrome) -> None:
-    """Hanya melakukan switch ke HTML View jika editor BELUM berada di HTML View."""
     if is_html_view_active(driver):
         print("[OK] Sudah berada di mode HTML View (tidak perlu switch).")
         return
@@ -371,10 +397,6 @@ def ensure_html_view(driver: webdriver.Chrome) -> None:
 
 
 def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
-    """
-    Pastikan sudah di HTML View (tanpa switch ulang jika sudah aktif),
-    lalu masukkan konten HTML ke CodeMirror atau textarea.
-    """
     ensure_html_view(driver)
 
     injected = driver.execute_script(
@@ -408,7 +430,6 @@ def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
 
 
 def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Klik tombol Publish lalu tombol Confirm di dialog Blogger."""
     pub_xpath = (
         "//div[@role='button' and ("
         "normalize-space(@aria-label)='Publish' or "
