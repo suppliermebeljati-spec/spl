@@ -9,6 +9,7 @@ from pathlib import Path
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
@@ -62,10 +63,7 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
 
 
 def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """
-    Mengklik tombol 'Create New Post' di dashboard Blogger berdasarkan HTML asli:
-    <div role="button" jsname="UOx8F" aria-label="Create New Post" data-tooltip="Create New Post">
-    """
+    """Mengklik tombol 'Create New Post' di dashboard Blogger."""
     selectors = [
         (By.CSS_SELECTOR, 'div[role="button"][aria-label="Create New Post"]'),
         (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Create New Post"]'),
@@ -96,7 +94,43 @@ def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None
     )
 
 
-def extract_https_image_url_from_editor(driver: webdriver.Chrome, timeout: int = 45) -> str:
+def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
+    """Membuka ikon Insert Image -> Upload from computer di editor Blogger."""
+    # Jika input[type=file] sudah ada di DOM, langsung pakai
+    if driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]'):
+        return
+
+    img_btn_selectors = [
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label="Insert image"]'),
+        (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Insert image"]'),
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label="Sisipkan gambar"]'),
+        (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Sisipkan gambar"]'),
+    ]
+    for by, locator in img_btn_selectors:
+        try:
+            btn = wait.until(EC.element_to_be_clickable((by, locator)))
+            driver.execute_script("arguments[0].click();", btn)
+            time.sleep(1.5)
+            break
+        except Exception:
+            continue
+
+    upload_menu_xpath = (
+        "//*[@role='menuitem' or @role='option' or self::div or self::span]"
+        "[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'upload from computer') "
+        "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'upload dari komputer')]"
+    )
+    try:
+        menu_item = WebDriverWait(driver, 8).until(
+            EC.element_to_be_clickable((By.XPATH, upload_menu_xpath))
+        )
+        driver.execute_script("arguments[0].click();", menu_item)
+        time.sleep(2)
+    except Exception:
+        pass
+
+
+def extract_https_image_url_from_editor(driver: webdriver.Chrome, timeout: int = 60) -> str:
     """
     Menunggu hingga gambar selesai diunggah ke server Blogger dan menghasilkan
     URL HTTPS googleusercontent.com. Gambar data:image / base64 ditolak.
@@ -123,6 +157,104 @@ def assert_html_no_base64(html_content: str) -> None:
     low = html_content.lower()
     if "data:image" in low or "base64," in low:
         raise ValueError("DIBLOKIR: Konten HTML mengandung gambar base64!")
+
+
+def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
+    title_selectors = [
+        'input[aria-label="Title"]',
+        'input[aria-label="Judul"]',
+        'input[placeholder="Title"]',
+        'input[placeholder="Judul"]',
+    ]
+    for sel in title_selectors:
+        els = driver.find_elements(By.CSS_SELECTOR, sel)
+        if els:
+            el = els[0]
+            el.click()
+            el.send_keys(Keys.CONTROL, "a")
+            el.send_keys(title)
+            print(f"[OK] Judul diisi: {title}")
+            return
+    print("[PERINGATAN] Kolom judul tidak ditemukan.")
+
+
+def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
+    """Pindah ke HTML view (jika ada) lalu masukkan konten HTML."""
+    # Coba buka dropdown Switch view -> HTML view
+    try:
+        view_btns = driver.find_elements(
+            By.CSS_SELECTOR,
+            'div[aria-label*="view" i], div[aria-label*="tampilan" i], div[data-tooltip*="view" i]',
+        )
+        if view_btns:
+            driver.execute_script("arguments[0].click();", view_btns[0])
+            time.sleep(1)
+            html_opt = driver.find_elements(
+                By.XPATH,
+                "//*[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'html view') "
+                "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'tampilan html')]",
+            )
+            if html_opt:
+                driver.execute_script("arguments[0].click();", html_opt[0])
+                time.sleep(1.5)
+    except Exception:
+        pass
+
+    # Masukkan ke CodeMirror jika aktif, atau textarea HTML
+    injected = driver.execute_script(
+        """
+        const content = arguments[0];
+        const cmEl = document.querySelector('.CodeMirror');
+        if (cmEl && cmEl.CodeMirror) {
+            cmEl.CodeMirror.setValue(content);
+            cmEl.CodeMirror.save();
+            return 'codemirror';
+        }
+        const ta = document.querySelector('textarea');
+        if (ta) {
+            ta.value = content;
+            ta.dispatchEvent(new Event('input', { bubbles: true }));
+            ta.dispatchEvent(new Event('change', { bubbles: true }));
+            return 'textarea';
+        }
+        return '';
+        """,
+        html_content,
+    )
+    if injected:
+        print(f"[OK] HTML dimasukkan lewat {injected}.")
+    else:
+        raise RuntimeError("Editor HTML (CodeMirror / textarea) tidak ditemukan.")
+
+
+def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
+    """Klik tombol Publish lalu tombol Confirm di dialog Blogger."""
+    pub_xpath = (
+        "//div[@role='button' and ("
+        "normalize-space(@aria-label)='Publish' or "
+        "normalize-space(@aria-label)='Publikasikan' or "
+        "normalize-space(.)='Publish' or "
+        "normalize-space(.)='Publikasikan')]"
+    )
+    pub_btn = wait.until(EC.element_to_be_clickable((By.XPATH, pub_xpath)))
+    driver.execute_script("arguments[0].click();", pub_btn)
+    time.sleep(2)
+
+    confirm_xpath = (
+        "//div[@role='button' and ("
+        "normalize-space(.)='Confirm' or "
+        "normalize-space(.)='Konfirmasi' or "
+        "normalize-space(.)='OK')]"
+    )
+    try:
+        confirm_btn = WebDriverWait(driver, 10).until(
+            EC.element_to_be_clickable((By.XPATH, confirm_xpath))
+        )
+        driver.execute_script("arguments[0].click();", confirm_btn)
+        time.sleep(3)
+        print("[OK] Postingan berhasil dipublikasikan.")
+    except Exception:
+        print("[PERINGATAN] Tombol konfirmasi Publish tidak muncul, cek jendela browser.")
 
 
 def main():
@@ -183,27 +315,24 @@ def main():
                 driver.get(posts_url)
                 time.sleep(2)
 
+            # 1. Klik Create New Post
             click_new_post_button(driver, wait)
             time.sleep(3)
 
+            # 2. Buka dialog Upload from computer & kirim file gambar
+            open_upload_from_computer(driver, wait)
             file_inputs = driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
             if not file_inputs:
-                print("[INFO] Menunggu input upload gambar di editor Blogger...")
-                time.sleep(3)
-                file_inputs = driver.find_elements(
-                    By.CSS_SELECTOR, 'input[type="file"]'
-                )
-
-            if not file_inputs:
                 raise RuntimeError(
-                    "Elemen input[type=file] tidak ditemukan di editor Blogger."
+                    "Elemen input[type=file] tidak ditemukan setelah membuka dialog upload."
                 )
-
             file_inputs[-1].send_keys(str(p.resolve()))
 
-            img_url = extract_https_image_url_from_editor(driver, timeout=45)
+            # 3. Ambil URL HTTPS hasil upload Blogger (tolak base64)
+            img_url = extract_https_image_url_from_editor(driver, timeout=60)
             print(f"[OK] URL HTTPS terverifikasi: {img_url}")
 
+            # 4. Generate HTML skf-pdp + Schema.org Product (harga=123, deskripsi acak)
             post_data = build_pdp_html(
                 img_url=img_url,
                 filename_or_path=str(p.resolve()),
@@ -211,14 +340,20 @@ def main():
             )
             assert_html_no_base64(post_data["html"])
 
+            # 5. Backup lokal ke generated_html/
             out_dir = Path(__file__).resolve().parent / "generated_html"
             out_dir.mkdir(parents=True, exist_ok=True)
             out_file = out_dir / f"{post_data['slug']}.html"
             out_file.write_text(post_data["html"], encoding="utf-8")
-            print(
-                f"[OK] {post_data['category']} | {post_data['style']} | {out_file.name}"
-            )
 
+            # 6. Isi Judul, masukkan HTML, lalu Publish
+            fill_post_title(driver, post_data["title"])
+            paste_html_to_editor(driver, post_data["html"])
+            click_publish(driver, wait)
+
+            print(
+                f"[SELESAI] {post_data['category']} | {post_data['style']} | {out_file.name}"
+            )
             history.add(p.name)
             save_history(history)
             time.sleep(2)
