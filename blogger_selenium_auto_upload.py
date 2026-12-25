@@ -63,44 +63,36 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
 
 def click_new_post_button(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
     """
-    Hanya mengklik tombol 'New Post' / 'Postingan Baru' / 'Entri Baru' di Blogger
-    dan menghindari link edit postingan lama.
+    Mengklik tombol 'Create New Post' di dashboard Blogger berdasarkan HTML asli:
+    <div role="button" jsname="UOx8F" aria-label="Create New Post" data-tooltip="Create New Post">
     """
     selectors = [
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label="Create New Post"]'),
+        (By.CSS_SELECTOR, 'div[role="button"][data-tooltip="Create New Post"]'),
+        (By.CSS_SELECTOR, 'div[role="button"][jsname="UOx8F"]'),
         (
             By.XPATH,
-            "//*[@role='button' and (@aria-label='NEW POST' or @aria-label='Postingan baru' or @aria-label='Entri baru' or @aria-label='Buat postingan baru')]",
-        ),
-        (
-            By.XPATH,
-            "//*[@role='button' and (normalize-space(.)='New post' or normalize-space(.)='NEW POST' or normalize-space(.)='Postingan baru' or normalize-space(.)='POSTINGAN BARU' or normalize-space(.)='Entri baru' or normalize-space(.)='ENTRI BARU')]",
-        ),
-        (
-            By.XPATH,
-            "//button[contains(@aria-label, 'New post') or contains(@aria-label, 'Postingan baru')]",
+            "//*[@role='button' and (contains(@aria-label, 'Create New Post') or contains(@aria-label, 'Postingan Baru') or contains(@aria-label, 'Buat postingan baru'))]",
         ),
     ]
 
-    for by, xpath in selectors:
+    for by, locator in selectors:
         try:
-            el = wait.until(EC.element_to_be_clickable((by, xpath)))
-            href = (el.get_attribute("href") or "").lower()
-            if "/edit" in href:
-                continue
+            el = wait.until(EC.element_to_be_clickable((by, locator)))
             try:
                 el.click()
             except Exception:
                 driver.execute_script("arguments[0].click();", el)
 
             time.sleep(2)
-            if "/blog/post/edit/" in driver.current_url or "/blog/posts/" not in driver.current_url:
-                print("[OK] Berhasil klik tombol New Post.")
+            if "/blog/post/edit/" in driver.current_url:
+                print("[OK] Berhasil klik tombol Create New Post.")
                 return
         except Exception:
             continue
 
     raise RuntimeError(
-        "Tombol 'New Post' / 'Postingan baru' tidak ditemukan. Pastikan sudah login di halaman dashboard Blogger."
+        "Tombol 'Create New Post' tidak ditemukan. Pastikan sudah login di halaman dashboard Blogger."
     )
 
 
@@ -187,7 +179,6 @@ def main():
 
         for p in files:
             print(f"\n[PROSES] {p.name}")
-            # Pastikan selalu mulai dari halaman daftar postingan
             if f"/blog/posts/{blog_id}" not in driver.current_url:
                 driver.get(posts_url)
                 time.sleep(2)
