@@ -89,6 +89,7 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
     opts.add_argument(
         "--disable-features=ThirdPartyStoragePartitioning,TrackingProtection3pcd"
     )
+    opts.add_argument("--disable-site-isolation-trials")
 
     opts.add_experimental_option(
         "prefs",
@@ -97,6 +98,11 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
             "profile.block_third_party_cookies": False,
             "profile.cookie_controls_mode": 0,
             "profile.tracking_protection_enabled": False,
+            "profile.content_settings.exceptions.cookies": {
+                "[*.]google.com,*": {"setting": 1},
+                "[*.]blogger.com,*": {"setting": 1},
+                "[*.]googleusercontent.com,*": {"setting": 1},
+            },
         },
     )
 
@@ -106,7 +112,6 @@ def create_driver(profile_dir: Path, show_browser: bool = True) -> webdriver.Chr
 
 
 def accept_cookies_current_frame(driver: webdriver.Chrome) -> bool:
-    """Mengklik tombol biru 'Allow cookies' jika muncul di frame saat ini."""
     cookie_xpath = (
         "//*[(self::button or self::a or self::div or self::span) and ("
         "@role='button' or self::button or self::a"
@@ -347,10 +352,6 @@ def wait_for_file_input_any_frame(driver: webdriver.Chrome, timeout: int = 25):
 
 
 def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -> bool:
-    """
-    Menunggu proses upload 'Add Images' selesai hingga dialog 'Choose a layout.'
-    muncul di halaman utama Blogger, lalu klik 'Original size' dan tombol 'OK'.
-    """
     print("[INFO] Menunggu proses upload gambar selesai & dialog 'Choose a layout.' muncul...")
     end_time = time.time() + timeout
     layout_handled = False
@@ -369,7 +370,6 @@ def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -
 
     while time.time() < end_time:
         driver.switch_to.default_content()
-        # 1. Cari opsi 'Original size' / 'Ukuran asli'
         clicked_original = False
         for xp in original_size_xpaths:
             els = driver.find_elements(By.XPATH, xp)
@@ -386,7 +386,6 @@ def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -
             if clicked_original:
                 break
 
-        # 2. Jika 'Original size' sudah diklik, langsung klik tombol 'OK'
         if clicked_original:
             for xp in ok_btn_xpaths:
                 btns = driver.find_elements(By.XPATH, xp)
@@ -404,108 +403,8 @@ def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -
         time.sleep(1.5)
 
     if not layout_handled:
-        print("[INFO] Dialog 'Choose a layout.' tidak muncul dalam waktu tunggu (mungkin sudah langsung tersisip).")
+        print("[INFO] Dialog 'Choose a layout.' tidak muncul dalam waktu tunggu.")
     return layout_handled
-
-
-def upload_image_and_get_https_url(
-    driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 60
-) -> str:
-    open_upload_from_computer(driver, wait)
-
-    file_input = wait_for_file_input_any_frame(driver, timeout=25)
-    if file_input is None:
-        raise RuntimeError(
-            "Elemen input[type=file] tidak ditemukan di halaman utama maupun nested iframe."
-        )
-
-    driver.switch_to.default_content()
-    existing_urls = set(
-        re.findall(
-            r'https://[a-zA-Z0-9._-]*googleusercontent\.com/[^\s"\'<>]+',
-            driver.page_source,
-        )
-    )
-
-    # Kembali cari frame & kirim file
-    file_input = wait_for_file_input_any_frame(driver, timeout=10)
-    if file_input is None:
-        raise RuntimeError("Elemen input[type=file] hilang sebelum send_keys.")
-    file_input.send_keys(str(image_path.resolve()))
-    driver.switch_to.default_content()
-    print(f"[INFO] Mengunggah gambar: {image_path.name}")
-
-    # Tunggu proses upload 'Add Images' -> muncul 'Choose a layout.' -> klik 'Original size' -> 'OK'
-    wait_and_select_original_size(driver, timeout=timeout)
-
-    end_time = time.time() + 30
-    while time.time() < end_time:
-        page_src = driver.page_source
-        matches = re.findall(
-            r'https://[a-zA-Z0-9._-]*googleusercontent\.com/[^\s"\'<>]+',
-            page_src,
-        )
-        for m in matches:
-            if m in existing_urls:
-                continue
-            if "s1600" in m or "/img/b/" in m or "/img/a/" in m:
-                return validate_no_base64_image(m)
-        time.sleep(1.5)
-
-    raise RuntimeError(
-        "Timeout: Tidak ditemukan URL gambar HTTPS baru dari Blogger (base64 ditolak)."
-    )
-
-
-def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
-    title_selectors = [
-        'input[aria-label="Title"]',
-        'input[aria-label="Judul"]',
-        'input[placeholder="Title"]',
-        'input[placeholder="Judul"]',
-    ]
-    for sel in title_selectors:
-        els = driver.find_elements(By.CSS_SELECTOR, sel)
-        for el in els:
-            if el.is_displayed():
-                el.click()
-                el.send_keys(Keys.CONTROL, "a")
-                el.send_keys(title)
-                print(f"[OK] Judul diisi: {title}")
-                return
-    print("[PERINGATAN] Kolom judul tidak ditemukan.")
-
-
-def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
-    try:
-        toggle_xpath = (
-            "//div[@role='button' or self::span or self::div]"
-            "[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'search description') "
-            "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'deskripsi penelusuran')]"
-        )
-        toggles = driver.find_elements(By.XPATH, toggle_xpath)
-        for t in toggles:
-            if t.is_displayed():
-                driver.execute_script("arguments[0].click();", t)
-                time.sleep(0.8)
-                break
-
-        desc_selectors = [
-            'textarea[aria-label*="Search description" i]',
-            'textarea[aria-label*="Deskripsi penelusuran" i]',
-            'textarea[maxlength="150"]',
-        ]
-        for sel in desc_selectors:
-            els = driver.find_elements(By.CSS_SELECTOR, sel)
-            for el in els:
-                if el.is_displayed():
-                    el.click()
-                    el.send_keys(Keys.CONTROL, "a")
-                    el.send_keys(description[:150])
-                    print("[OK] Search Description diisi.")
-                    return
-    except Exception:
-        pass
 
 
 def is_html_view_active(driver: webdriver.Chrome) -> bool:
@@ -563,6 +462,150 @@ def ensure_html_view(driver: webdriver.Chrome) -> None:
         print(f"[PERINGATAN] Gagal klik switch view: {e}")
 
 
+def cut_editor_html_and_extract_url(driver: webdriver.Chrome, timeout: int = 30) -> str:
+    """
+    1. Menunggu HTML gambar (<div class="separator">...googleusercontent.com...</div>) muncul di editor.
+    2. CUT (baca lalu kosongkan) isi editor CodeMirror / textarea.
+    3. Mengambil URL HTTPS resolusi penuh (prioritas href="/s.../", bukan thumbnail src).
+    4. Memastikan bukan base64.
+    """
+    ensure_html_view(driver)
+    end_time = time.time() + timeout
+    raw_html = ""
+
+    while time.time() < end_time:
+        raw_html = driver.execute_script(
+            """
+            const cmEl = document.querySelector('.CodeMirror');
+            if (cmEl && cmEl.CodeMirror) {
+                return cmEl.CodeMirror.getValue() || '';
+            }
+            const tas = Array.from(document.querySelectorAll('textarea'));
+            const ta = tas.find(el => {
+                const r = el.getBoundingClientRect();
+                return r.width > 50 && r.height > 50;
+            }) || tas[0];
+            return ta ? (ta.value || '') : '';
+            """
+        ) or ""
+
+        if "googleusercontent.com" in raw_html:
+            driver.execute_script(
+                """
+                const cmEl = document.querySelector('.CodeMirror');
+                if (cmEl && cmEl.CodeMirror) {
+                    cmEl.CodeMirror.setValue('');
+                    cmEl.CodeMirror.save();
+                    return;
+                }
+                const tas = Array.from(document.querySelectorAll('textarea'));
+                const ta = tas.find(el => {
+                    const r = el.getBoundingClientRect();
+                    return r.width > 50 && r.height > 50;
+                }) || tas[0];
+                if (ta) {
+                    ta.value = '';
+                    ta.dispatchEvent(new Event('input', { bubbles: true }));
+                    ta.dispatchEvent(new Event('change', { bubbles: true }));
+                }
+                """
+            )
+            print("[OK] HTML gambar berhasil di-CUT dari editor Blogger.")
+            break
+        time.sleep(1.5)
+
+    if not raw_html or "googleusercontent.com" not in raw_html:
+        raise RuntimeError(
+            "Timeout: HTML gambar googleusercontent.com tidak muncul di editor Blogger."
+        )
+
+    href_match = re.search(
+        r'href=["\'](https://[a-zA-Z0-9._-]*googleusercontent\.com/[^"\']+)["\']',
+        raw_html,
+    )
+    if href_match:
+        return validate_no_base64_image(href_match.group(1))
+
+    src_match = re.search(
+        r'src=["\'](https://[a-zA-Z0-9._-]*googleusercontent\.com/[^"\']+)["\']',
+        raw_html,
+    )
+    if src_match:
+        return validate_no_base64_image(src_match.group(1))
+
+    raise RuntimeError("Tidak ditemukan URL HTTPS googleusercontent.com di dalam HTML gambar.")
+
+
+def upload_image_and_cut_https_url(
+    driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 60
+) -> str:
+    open_upload_from_computer(driver, wait)
+
+    file_input = wait_for_file_input_any_frame(driver, timeout=25)
+    if file_input is None:
+        raise RuntimeError(
+            "Elemen input[type=file] tidak ditemukan di halaman utama maupun nested iframe."
+        )
+
+    file_input.send_keys(str(image_path.resolve()))
+    driver.switch_to.default_content()
+    print(f"[INFO] Mengunggah gambar: {image_path.name}")
+
+    wait_and_select_original_size(driver, timeout=timeout)
+    return cut_editor_html_and_extract_url(driver, timeout=30)
+
+
+def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
+    title_selectors = [
+        'input[aria-label="Title"]',
+        'input[aria-label="Judul"]',
+        'input[placeholder="Title"]',
+        'input[placeholder="Judul"]',
+    ]
+    for sel in title_selectors:
+        els = driver.find_elements(By.CSS_SELECTOR, sel)
+        for el in els:
+            if el.is_displayed():
+                el.click()
+                el.send_keys(Keys.CONTROL, "a")
+                el.send_keys(title)
+                print(f"[OK] Judul diisi: {title}")
+                return
+    print("[PERINGATAN] Kolom judul tidak ditemukan.")
+
+
+def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
+    try:
+        toggle_xpath = (
+            "//div[@role='button' or self::span or self::div]"
+            "[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'search description') "
+            "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'deskripsi penelusuran')]"
+        )
+        toggles = driver.find_elements(By.XPATH, toggle_xpath)
+        for t in toggles:
+            if t.is_displayed():
+                driver.execute_script("arguments[0].click();", t)
+                time.sleep(0.8)
+                break
+
+        desc_selectors = [
+            'textarea[aria-label*="Search description" i]',
+            'textarea[aria-label*="Deskripsi penelusuran" i]',
+            'textarea[maxlength="150"]',
+        ]
+        for sel in desc_selectors:
+            els = driver.find_elements(By.CSS_SELECTOR, sel)
+            for el in els:
+                if el.is_displayed():
+                    el.click()
+                    el.send_keys(Keys.CONTROL, "a")
+                    el.send_keys(description[:150])
+                    print("[OK] Search Description diisi.")
+                    return
+    except Exception:
+        pass
+
+
 def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
     ensure_html_view(driver)
 
@@ -591,7 +634,7 @@ def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
         html_content,
     )
     if injected:
-        print(f"[OK] HTML dimasukkan lewat {injected}.")
+        print(f"[OK] Seluruh HTML olahan berhasil di-paste lewat {injected}.")
     else:
         raise RuntimeError("Editor HTML (CodeMirror / textarea) tidak ditemukan.")
 
@@ -627,7 +670,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v6 Nested Iframe + Layout Original Size"
+        description="Blogger Selenium Auto Upload - v7.1 CUT Editor HTML + Cookie Exceptions + Original Size"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -663,12 +706,12 @@ def main():
         print(f"[INFO] Tidak ada gambar baru di folder: {images_dir}")
         return
 
-    print("=" * 60)
-    print(" VERSI SCRIPT  : v6-NESTED-IFRAME + ALLOW-COOKIES + ORIGINAL-SIZE")
+    print("=" * 68)
+    print(" VERSI SCRIPT  : v7.1-CUT-EDITOR-HTML + COOKIE-EXCEPTIONS + ORIGINAL-SIZE")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
-    print("=" * 60)
+    print("=" * 68)
 
     acquire_lock()
     run_profile = prepare_temp_profile(master_dir, args.profile)
@@ -696,8 +739,8 @@ def main():
                 click_new_post_button(driver, timeout=30)
                 time.sleep(2.5)
 
-                img_url = upload_image_and_get_https_url(driver, wait, p, timeout=60)
-                print(f"[OK] URL HTTPS terverifikasi: {img_url}")
+                img_url = upload_image_and_cut_https_url(driver, wait, p, timeout=60)
+                print(f"[OK] URL HTTPS resolusi penuh: {img_url}")
 
                 post_data = build_pdp_html(
                     img_url=img_url,
@@ -732,9 +775,9 @@ def main():
                 except Exception:
                     pass
 
-        print("\n" + "=" * 60)
+        print("\n" + "=" * 68)
         print(f" REKAP: {sukses} berhasil, {gagal} gagal dari {len(files)} gambar.")
-        print("=" * 60)
+        print("=" * 68)
     finally:
         if driver:
             try:
