@@ -1,16 +1,12 @@
-SULTAN KLASIK FURNITURE - AUTOMATION PACK v4 (OLLAMA FULL DI GITHUB)
-====================================================================
-Tidak perlu server/tunnel/PC menyala untuk Ollama!
-Semua proses install Ollama, pull model vision (default: llava:7b),
-scan 1 gambar/produk, dan auto-push data/products_specs.json berjalan
-100% di dalam GitHub Actions runner (ubuntu-latest).
-
-Pengaturan Wajib di GitHub Repo:
-- Settings -> Actions -> General -> Workflow permissions: "Read and write permissions"
-- (Opsional) Variables -> OLLAMA_MODEL: ganti model (mis. llava:7b atau qwen2.5vl:7b)
-- Tidak perlu secret OLLAMA_HOST lagi.
-
-Cara Pakai:
-1. Taruh 1 gambar per produk di folder images/
-2. Jalankan 4_SYNC_GITHUB.bat -> push gambar ke GitHub, Actions otomatis jalan
-3. Setelah Actions selesai, jalankan 3_JALANKAN_UPLOAD.bat sultan (atau sultan_baru)
+SEO Copywriting Engine v5 (Siap Pakai dengan .bat Asli Anda)
+============================================================
+Isi paket:
+- config.py                      : Asli dari proyek Anda (MASTER_PROFILES sultan & sultan_baru)
+- .env                           : Asli (BLOG_ID=2953013709913605643, CHROME_PROFILE_KEY=sultan)
+- 1_BERSIHKAN_CHROME.bat         : Asli
+- 2_LOGIN_PROFIL.bat             : Asli
+- 3_JALANKAN_UPLOAD.bat          : Asli
+- 4_SYNC_GITHUB.bat              : Asli
+- local_seo_builder.py           : Universal untuk berbagai produk furniture & desain, deskripsi acak, harga 123, ANTI-BASE64, dan bisa dijalankan langsung oleh 3_JALANKAN_UPLOAD.bat
+- blogger_selenium_auto_upload.py: Mendukung --profile, --limit, --login-wait, --show-browser, serta proteksi ketat ANTI-BASE64
+- requirements.txt               : selenium, python-dotenv
