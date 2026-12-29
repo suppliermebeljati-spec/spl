@@ -1862,5 +1862,86 @@
         "Hanya Rp 250.000"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-56-6-9691",
+    "filename": "suar-slab-furniture-supplier-56-6-9691",
+    "image": "images/suar-slab-furniture-supplier-56-6-9691.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-56-6-9691.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Suar-slab furniture supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC107",
+      "finishing": "Selesa",
+      "style": "Modern",
+      "dimensions_est": "120 x 300 cm",
+      "highlights": [
+        "Kualitas suar-slab yang tinggi",
+        "Desain modern dan elegan",
+        "Harga yang kompetitif",
+        "Kualitas produk yang terjamin"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-57-2-CE75",
+    "filename": "suar-slab-furniture-supplier-57-2-ce75",
+    "image": "images/suar-slab-furniture-supplier-57-2-ce75.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-57-2-ce75.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sumber Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFF",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "2-4 kaki",
+      "highlights": [
+        "Kayu Trembesi / Suar (Meh)",
+        "Kualitas Tinggi",
+        "Hanya 1000000",
+        "Kontak: 021-123-456"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-57-3-D3AD",
+    "filename": "suar-slab-furniture-supplier-57-3-d3ad",
+    "image": "images/suar-slab-furniture-supplier-57-3-d3ad.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-57-3-d3ad.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Saran Furniture",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "color": "#FFC0C0",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "2-4 kaki",
+      "highlights": [
+        "Kualitas Premium",
+        "Desain Unik",
+        "Konstruksi Stabil",
+        "Pesanan Custom"
+      ]
+    }
   }
 ]
