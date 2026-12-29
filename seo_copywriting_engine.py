@@ -284,10 +284,17 @@ def select_seo_keywords(
     t_word = trans[int(_stable_ratio(f"{code}-tr") * len(trans)) % len(trans)]
     q_word = trust[int(_stable_ratio(f"{code}-qt") * len(trust)) % len(trust)]
 
-    # Kombinasikan ke judul SEO alami (tanpa keyword stuffing)
-    seo_title = f"{product_name} - {primary_kw.title()} {q_word.title()}"
-    if len(seo_title) > 78:
-        seo_title = f"{product_name} | {primary_kw.title()}"
+    # Judul standar SEO: ringkas (~45-60 karakter), natural dibaca manusia, tanpa full keyword stuffing
+    mat_short = material.replace("Kayu ", "").split("(")[0].strip()
+    title_candidates = [
+        f"{product_name} {mat_short} Asli Jepara",
+        f"{product_name} {mat_short} – Sultan Klasik",
+        f"{product_name} {style.title()} Jepara",
+        f"{product_name} – {BRAND_NAME}",
+    ]
+    seo_title = next((t for t in title_candidates if 35 <= len(t) <= 60), title_candidates[0])
+    if len(seo_title) > 62:
+        seo_title = f"{product_name} – Jepara"
 
     # Susun maksimal 4 label Blogger yang relevan & bersih
     labels: List[str] = []
