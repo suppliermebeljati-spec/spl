@@ -2866,5 +2866,37 @@
         "Harga papan meja ini dapat dikonfirmasi dengan menghubungi nomor telepon yang terlihat pada gambar"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-SUPPLIER",
+    "filename": "suar-slab-supplier",
+    "image": "images/suar-slab-supplier.webp",
+    "images": [
+      "images/suar-slab-supplier.webp",
+      "images/suar-slab-supplier-2.webp",
+      "images/suar-slab-supplier-3.webp",
+      "images/suar-slab-supplier-4.webp",
+      "images/suar-slab-supplier-5.webp",
+      "images/suar-slab-supplier-6.webp"
+    ],
+    "title": "Suar Slab Supplier",
+    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "Kayu Suar Slab dengan Finishing Kemasan",
+      "finishing": "Finishing Kemasan",
+      "style": "Stil Modern dan Minimalis",
+      "dimensions_est": "Dimensi Estimasi: 2,5 x 4,5 m",
+      "highlights": [
+        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+        "Kayu Suar Slab dengan Finishing Kemasan",
+        "Stil Modern dan Minimalis",
+        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi"
+      ]
+    }
   }
 ]
