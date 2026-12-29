@@ -1390,54 +1390,45 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-55-4-6BF1",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-55-4-6bf1",
     "image": "images/suar-slab-furniture-supplier-55-4-6bf1.webp",
     "images": [
       "images/suar-slab-furniture-supplier-55-4-6bf1.webp"
     ],
-    "title": "Furniture Supplier",
-    "description": "Sukan Furniture Supplier",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "#FFC0C0",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "1.20 x 2.40 m",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Kayu Slab",
-        "Furniture Supplier",
-        "Modern Design"
+        "Serat kayu melengkung alami",
+        "Tepi papan tidak rata",
+        "Warna cokelat hangat",
+        "Ornamen emas di bawah"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-55-5-71EF",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-55-5-71ef",
     "image": "images/suar-slab-furniture-supplier-55-5-71ef.webp",
     "images": [
       "images/suar-slab-furniture-supplier-55-5-71ef.webp"
     ],
-    "title": "Suar Slab Furniture Supplier",
-    "description": "Suar Slab Furniture Supplier",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
       "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "#FFC0C0",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "100 x 100 cm",
+      "style": "Slab",
       "highlights": [
-        "Kualitas Premium",
-        "Desain Unik",
-        "Kerja Profesional",
-        "Harga Terjangkau"
+        "Serat kayu lurus dan halus",
+        "Tepi alami tidak rata",
+        "Aksen dekoratif berwarna emas",
+        "Desain minimalis modern"
       ]
     }
   },
