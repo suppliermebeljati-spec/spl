@@ -1,327 +1,45 @@
 [
   {
-    "code": "PAPAN-MEJA-MODERN-3625-TOP-TABLE-KAYU-SUAR",
-    "filename": "papan-meja-modern-3625-top-table-kayu-suar",
-    "image": "images/papan-meja-modern-3625-top-table-kayu-suar.webp",
-    "images": [
-      "images/papan-meja-modern-3625-top-table-kayu-suar.webp",
-      "images/papan-meja-modern-3625-top-table-kayu-suar-2.webp",
-      "images/papan-meja-modern-3625-top-table-kayu-suar-3.webp",
-      "images/papan-meja-modern-3625-top-table-kayu-suar-4.webp",
-      "images/papan-meja-modern-3625-top-table-kayu-suar-5.webp",
-      "images/papan-meja-modern-3625-top-table-kayu-suar-6.webp"
-    ],
-    "title": "Papan Meja Modern",
-    "description": "Papan Meja Suar dengan Tekstur Keras yang Menggambarkan Kualitas dan Ketahanan",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Kayu Suar",
-      "finishing": "Tekstur Keras",
-      "style": "Modern",
-      "dimensions_est": "120 x 180 cm",
-      "highlights": [
-        "Kualitas dan Ketahanan Kayu Suar",
-        "Tekstur Keras yang Menggambarkan Kualitas dan Ketahanan",
-        "Papan Meja yang Menggambarkan Kualitas dan Ketahanan",
-        "Kayu Suar yang Menggambarkan Kualitas dan Ketahanan"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SLAB-6968-PAPAN-MEJA-SUAR-SLAB",
-    "filename": "papan-meja-slab-6968-papan-meja-suar-slab",
-    "image": "images/papan-meja-slab-6968-papan-meja-suar-slab.webp",
-    "images": [
-      "images/papan-meja-slab-6968-papan-meja-suar-slab.webp",
-      "images/papan-meja-slab-6968-papan-meja-suar-slab-2.webp",
-      "images/papan-meja-slab-6968-papan-meja-suar-slab-3.webp",
-      "images/papan-meja-slab-6968-papan-meja-suar-slab-4.webp",
-      "images/papan-meja-slab-6968-papan-meja-suar-slab-5.webp",
-      "images/papan-meja-slab-6968-papan-meja-suar-slab-6.webp"
-    ],
-    "title": "Papan Meja Slab",
-    "description": "Papan meja slab dengan warna coklat dan tulisan 'Sultan Furniture' dan nomor telepon '08133691' yang terlihat di foto.",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Coklat",
-      "finishing": "Slab",
-      "style": "Sederhana",
-      "dimensions_est": "120 x 120 cm",
-      "highlights": [
-        "Papan meja slab dengan warna coklat",
-        "Tulisan 'Sultan Furniture' dan nomor telepon yang terlihat di foto"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-3333-TOP-TABLE-TREMBESI-JEPARA",
-    "filename": "papan-meja-suar-slab-3333-top-table-trembesi-jepara",
-    "image": "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara.webp",
-    "images": [
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara.webp",
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara-2.webp",
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara-3.webp",
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara-4.webp",
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara-5.webp",
-      "images/papan-meja-suar-slab-3333-top-table-trembesi-jepara-6.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan meja suar slab dengan warna dan tekstur yang menarik, dengan ukuran yang sesuai untuk meja makan atau kursi makan. Dapatkan papan meja suar slab dengan harga yang terlihat di foto. Hubungi kami untuk informasi lebih lanjut. 08123456789",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Kayu Suar Slab",
-      "finishing": "Slab",
-      "style": "Suar",
-      "dimensions_est": "120 x 240 cm",
-      "highlights": [
-        "Papan meja suar slab dengan warna dan tekstur yang menarik, dengan ukuran yang sesuai untuk meja makan atau kursi makan. Dapatkan papan meja suar slab dengan harga yang terlihat di foto. Hubungi kami untuk informasi lebih lanjut. 08123456789"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-4262-MEJA-SLAB-KAYU-UTUH",
-    "filename": "papan-meja-suar-slab-4262-meja-slab-kayu-utuh",
-    "image": "images/papan-meja-suar-slab-4262-meja-slab-kayu-utuh.webp",
-    "images": [
-      "images/papan-meja-suar-slab-4262-meja-slab-kayu-utuh.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "Biru Tua",
-      "finishing": "Slab",
-      "style": "Kayu Suar Slab",
-      "dimensions_est": "120 x 300 cm",
-      "highlights": [
-        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-        "Kayu Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-        "Kayu Suar Slab dengan Desain Unik dan Kualitas Tinggi"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-8079-TOP-TABLE-TREMBESI-JEPARA-6E86",
-    "filename": "papan-meja-suar-slab-8079-top-table-trembesi-jepara-6e86",
-    "image": "images/papan-meja-suar-slab-8079-top-table-trembesi-jepara-6e86.webp",
-    "images": [
-      "images/papan-meja-suar-slab-8079-top-table-trembesi-jepara-6e86.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan warna cokelat dan teksuris yang menarik. Dapat digunakan sebagai meja atau tempat tidur. Hanya dijual 1 unit. Hubungi 08123456789 untuk informasi lebih lanjut.",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "Cokelat",
-      "finishing": "Slab",
-      "style": "Suar",
-      "dimensions_est": "120 x 180 cm",
-      "highlights": [
-        "Papan Meja Suar Slab dengan warna cokelat dan teksuris yang menarik. Dapat digunakan sebagai meja atau tempat tidur. Hanya dijual 1 unit. Hubungi 08123456789 untuk informasi lebih lanjut.",
-        "base_price_idr_promo"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-8598-TOP-TABLE-TREMBESI-JEPARA",
-    "filename": "papan-meja-suar-slab-8598-top-table-trembesi-jepara",
-    "image": "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara.webp",
-    "images": [
-      "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Biru Tua, Kuning, Marmer",
-      "finishing": "Finishing yang Menggambarkan Kualitas dan Kesan",
-      "style": "Stil Modern dan Minimalis",
-      "dimensions_est": "120 x 240 cm",
-      "highlights": [
-        "Desain Unik dan Kreatif",
-        "Kualitas Tinggi dan Tahan Lama",
-        "Finishing yang Menggambarkan Kualitas dan Kesan",
-        "Stil Modern dan Minimalis"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-8598-TOP-TABLE-TREMBESI-JEPARA-64A6",
-    "filename": "papan-meja-suar-slab-8598-top-table-trembesi-jepara-64a6",
-    "image": "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara-64a6.webp",
-    "images": [
-      "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara-64a6.webp"
-    ],
-    "title": "Papan Meja Suar Trembesi",
-    "description": "Papan Meja Suar Trembesi dengan Desain Unik dan Kualitas Tinggi",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Meh (Suar / Trembesi)",
-      "color": "Biru Tekstur",
-      "finishing": "Polishing",
-      "style": "Modern",
-      "dimensions_est": "120 x 300 cm",
-      "highlights": [
-        "Desain Unik",
-        "Kualitas Tinggi",
-        "Polishing",
-        "Modern"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-8598-TOP-TABLE-TREMBESI-JEPARA-EC59",
-    "filename": "papan-meja-suar-slab-8598-top-table-trembesi-jepara-ec59",
-    "image": "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara-ec59.webp",
-    "images": [
-      "images/papan-meja-suar-slab-8598-top-table-trembesi-jepara-ec59.webp"
-    ],
-    "title": "Papan Meja Suar / Slab Kayu Trembesi",
-    "description": "Papan meja suar dengan slab kayu trembesi, menawarkan desain yang unik dan elegan. Dengan warna yang menarik dan tekstur yang kuat, papan meja ini menjadi pilihan yang tepat untuk menghiasi ruangan dengan stil modern. Dengan ukur yang sesuai, papan meja ini dapat menjadi fokus atau pusat ruangan. Hanya itu, papan meja ini juga dapat menjadi tempat tidur atau meja kopi yang menarik. Dengan harga yang kompetitif, papan meja ini menjadi pilihan yang tepat untuk penggunaan rumah atau kantor. Jangan ragu untuk memilih papan meja ini, karena pasti akan menjadi pilihan yang tepat untuk Anda!",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Kayu Trembesi / Suar",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 240 cm",
-      "highlights": [
-        "Desain yang unik dan elegan",
-        "Warna yang menarik dan tekstur yang kuat",
-        "Ukur yang sesuai",
-        "Harga yang kompetitif"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-9653-TOP-TABLE-KAYU-SUAR-28B2",
-    "filename": "papan-meja-suar-slab-9653-top-table-kayu-suar-28b2",
-    "image": "images/papan-meja-suar-slab-9653-top-table-kayu-suar-28b2.webp",
-    "images": [
-      "images/papan-meja-suar-slab-9653-top-table-kayu-suar-28b2.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan warna yang sangat menarik dan menawarkan kualitas tinggi. Dengan dimensi yang sesuai untuk meja makan, kursi makan, atau tempat tidur, papan ini menawarkan pilihan yang sangat menarik. Dengan harga yang terlihat, Anda dapat memiliki papan meja suar slab yang sesuai dengan budget Anda. Jangan ragu untuk memilih papan meja ini, karena Anda akan mendapat papan meja yang berkualitas tinggi dan menawarkan desain yang sangat menarik. Hanya Anda yang dapat memiliki papan meja ini, jangan ragu untuk memilih papan meja ini sekarang!",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Meh (Suar / Trembesi)",
-      "color": "#FFC0C0",
-      "finishing": "Slab",
-      "style": "Suar",
-      "dimensions_est": "120 x 300 cm",
-      "highlights": [
-        "Papan Meja Suar Slab dengan warna yang sangat menarik dan menawarkan kualitas tinggi. Dengan dimensi yang sesuai untuk meja makan, kursi makan, atau tempat tidur, papan ini menawarkan pilihan yang sangat menarik. Dengan harga yang terlihat, Anda dapat memiliki papan meja ini yang sesuai dengan budget Anda. Jangan ragu untuk memilih papan meja ini sekarang!"
-      ]
-    }
-  },
-  {
-    "code": "PAPAN-MEJA-SUAR-SLAB-9653-TOP-TABLE-KAYU-SUAR-348C",
-    "filename": "papan-meja-suar-slab-9653-top-table-kayu-suar-348c",
-    "image": "images/papan-meja-suar-slab-9653-top-table-kayu-suar-348c.webp",
-    "images": [
-      "images/papan-meja-suar-slab-9653-top-table-kayu-suar-348c.webp"
-    ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-    "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
-    "base_price_idr": 2500000,
-    "specs": {
-      "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Kayu Suar",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 300 cm",
-      "highlights": [
-        "Desain Unik",
-        "Kualitas Tinggi",
-        "Slab",
-        "Modern"
-      ]
-    }
-  },
-  {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-0CA4",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-4-0ca4",
     "image": "images/suar-slab-furniture-supplier-4-0ca4.webp",
     "images": [
       "images/suar-slab-furniture-supplier-4-0ca4.webp"
     ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan meja suar slab dengan warna abu-abu dan teksuris. Dapat digunakan sebagai meja makan, kursi makan, atau lemari. Dimensi est: 1,5 x 4,5 m. Harga: 2500000. Highlights: Kualitas, durabilitas, desain unik.",
+    "description": "Meja ini menampilkan papan kayu utuh dengan serat alami yang mengalir dan warna cokelat gelap kontras dengan tepi terang. Bentuknya tidak beraturan, menonjolkan tekstur organik tanpa pemotongan berlebihan.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
       "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "Abu-abu",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "1,5 x 4,5 m",
+      "style": "Slab",
       "highlights": [
-        "Kualitas",
-        "Durabilitas",
-        "Desain Unik"
+        "Serat kayu melingkar alami",
+        "Tepi kasar tanpa dipotong rata",
+        "Warna cokelat tua dominan",
+        "Bentuk asimetris unik"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-2-967A",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-4-2-967a",
     "image": "images/suar-slab-furniture-supplier-4-2-967a.webp",
     "images": [
       "images/suar-slab-furniture-supplier-4-2-967a.webp"
     ],
-    "title": "Suar Slab Furniture Supplier",
-    "description": "Suar Slab Furniture Supplier",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Meh (Suar / Trembesi)",
-      "color": "#000000",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 600 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Suar Slab Furniture Supplier",
-        "Kayu Suar Slab Furniture Supplier",
-        "Kayu Suar Slab Furniture Supplier"
+        "Serat kayu melengkung alami",
+        "Tepi kasar tanpa finishing tambahan",
+        "Warna cokelat gelap kontras terang",
+        "Bentuk asimetris organik"
       ]
     }
   },
