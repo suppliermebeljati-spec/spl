@@ -478,8 +478,6 @@ def render_html(item: Dict[str, Any], image_urls: List[str] = (), page_url: str 
         f"<h2>{esc(name)}: {esc(primary_kw.title())}</h2>",
         f"<p>{esc(intro)}{esc(longtail_sentence)}</p>",
         f"<p>{esc(custom)}</p>",
-        "<h3>Keunggulan Produk</h3>",
-        "<ul>" + "".join(f"<li>{esc(h)}</li>" for h in item["highlights"]) + "</ul>",
         f"<h3>Spesifikasi Teknis {esc(name)}</h3>",
     ]
     rows = [
@@ -504,6 +502,36 @@ def render_html(item: Dict[str, Any], image_urls: List[str] = (), page_url: str 
         + "".join(f'<tr><th style="{th}">{k}</th><td style="{td}">{esc(str(v))}</td></tr>' for k, v in rows)
         + "</table>"
     )
+
+    supplier_verbs = [
+        "supplier",
+        "menjual",
+        "menjajakan",
+        "memproduksi",
+        "menyediakan",
+        "membuat",
+        "menghadirkan",
+        "menyalurkan",
+    ]
+    verb = pick(supplier_verbs, "supplier-verb")
+    if verb == "supplier":
+        supplier_heading = f"Sultan Furniture Supplier {esc(name)}"
+        supplier_paragraph = (
+            f"Sultan Furniture merupakan supplier {esc(name)} ({esc(primary_kw)}) berbahan {esc(item['material'])} "
+            f"yang dikerjakan langsung dari workshop di Jepara. "
+            f"Keunggulan: {', '.join(esc(h) for h in item['highlights'])}."
+        )
+    else:
+        supplier_heading = f"Sultan Furniture {verb.title()} {esc(name)}"
+        supplier_paragraph = (
+            f"Sultan Furniture {verb} {esc(name)} ({esc(primary_kw)}) berbahan {esc(item['material'])} "
+            f"dengan standar pengerjaan halus dari Jepara. "
+            f"Keunggulan: {', '.join(esc(h) for h in item['highlights'])}."
+        )
+    parts += [
+        f"<h3>{supplier_heading}</h3>",
+        f"<p>{supplier_paragraph}</p>",
+    ]
 
     faqs = item.get("faqs") or []
     if faqs:
