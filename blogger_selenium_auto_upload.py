@@ -575,11 +575,48 @@ def _finish_upload_select_and_oke(driver: webdriver.Chrome, switched_iframe: boo
     handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=12, wait_first=2.5)
 
 
+def _switch_to_add_images_frame(driver: webdriver.Chrome, timeout: float = 15.0) -> bool:
+    """Cari dan masuk ke iframe dialog 'Add Images' milik Blogger."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        driver.switch_to.default_content()
+        frames = driver.find_elements(By.TAG_NAME, "iframe")
+        for fr in reversed(frames):
+            try:
+                if not fr.is_displayed():
+                    continue
+                src = (fr.get_attribute("src") or "").lower()
+                title = (fr.get_attribute("title") or "").lower()
+                driver.switch_to.frame(fr)
+                has_input = len(driver.find_elements(By.CSS_SELECTOR, "input[type='file']")) > 0
+                has_browse = len(driver.find_elements(By.XPATH, "//*[contains(text(),'Add Images') or contains(text(),'Browse') or contains(text(),'drag photos')]")) > 0
+                if has_input or has_browse or "picker" in src or "upload" in src or "images" in title:
+                    return True
+                # Cek nested iframe 1 level
+                for sub in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
+                    try:
+                        if not sub.is_displayed():
+                            continue
+                        driver.switch_to.frame(sub)
+                        if driver.find_elements(By.CSS_SELECTOR, "input[type='file']") or driver.find_elements(
+                            By.XPATH, "//*[contains(text(),'Browse') or contains(text(),'drag photos')]"
+                        ):
+                            return True
+                        driver.switch_to.parent_frame()
+                    except WebDriverException:
+                        pass
+                driver.switch_to.default_content()
+            except WebDriverException:
+                driver.switch_to.default_content()
+        time.sleep(0.3)
+    driver.switch_to.default_content()
+    return False
+
+
 def _wait_for_uploaded_image_url(driver: webdriver.Chrome, before: set, timeout: int = 90) -> str:
     deadline = time.time() + timeout
     while time.time() < deadline:
         driver.switch_to.default_content()
-        # Klik tombol Pilih / Select / Insert jika dialog sudah menampilkan hasil upload
         click_first(driver, SELECT_IMAGE_XPATHS)
         in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
         handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=6, wait_first=0.4)
@@ -597,7 +634,7 @@ def _wait_for_uploaded_image_url(driver: webdriver.Chrome, before: set, timeout:
 
 
 def upload_image(driver: webdriver.Chrome, path: Path) -> str:
-    """Upload gambar ke Blogger secara ketat dan pastikan URL hosted Blogger benar-benar muncul."""
+    """Upload gambar ke Blogger lewat menu Upload from computer -> iframe Add Images."""
     if not path.exists() or not path.is_file():
         raise RuntimeError(f"File gambar tidak ada: {path}")
 
@@ -624,51 +661,23 @@ def upload_image(driver: webdriver.Chrome, path: Path) -> str:
                     option.click()
                 except WebDriverException:
                     js_click(driver, option)
-            time.sleep(1.5)
-            # Pastikan frame/modal 'Add Images' benar-benar muncul sebelum mencari input[type='file']
-            try:
-                WebDriverWait(driver, 10).until(
-                    lambda d: len(d.find_elements(By.CSS_SELECTOR, "iframe")) > 1
-                    or len(d.find_elements(By.XPATH, "//*[contains(text(),'Add Images') or contains(text(),'Tambahkan Gambar') or normalize-space()='Browse']")) > 0
-                    or len(d.find_elements(By.CSS_SELECTOR, "input[type='file']")) > 0
-                )
-            except TimeoutException:
-                try:
-                    option.send_keys(Keys.ENTER)
-                except WebDriverException:
-                    try:
-                        ActionChains(driver).send_keys(Keys.ENTER).perform()
-                    except WebDriverException:
-                        pass
-                time.sleep(1.5)
+            time.sleep(1.2)
 
+            switched_iframe = _switch_to_add_images_frame(driver, timeout=15)
             file_input = None
-            switched_iframe = False
-            deadline = time.time() + 20
-            while time.time() < deadline and file_input is None:
+            if switched_iframe:
+                inputs = driver.find_elements(By.CSS_SELECTOR, "input[type='file']")
+                if inputs:
+                    file_input = inputs[-1]
+
+            if file_input is None:
                 driver.switch_to.default_content()
                 inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
                 if inputs:
                     file_input = inputs[-1]
-                    break
-                for fr in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
-                    try:
-                        if not fr.is_displayed():
-                            continue
-                        driver.switch_to.default_content()
-                        driver.switch_to.frame(fr)
-                        sub_inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
-                        if sub_inputs:
-                            file_input = sub_inputs[-1]
-                            switched_iframe = True
-                            break
-                    except WebDriverException:
-                        continue
-                if file_input is None:
-                    time.sleep(0.35)
 
-            driver.switch_to.default_content()
             if file_input is None:
+                driver.switch_to.default_content()
                 shadow_el = driver.execute_script(
                     """
                     function walk(root) {
@@ -685,18 +694,37 @@ def upload_image(driver: webdriver.Chrome, path: Path) -> str:
                     """
                 )
                 if shadow_el is None:
-                    raise RuntimeError("Input file upload Blogger tidak muncul.")
+                    raise RuntimeError("Input file upload Blogger tidak muncul di frame Add Images.")
                 shadow_el.send_keys(str(path.resolve()))
             else:
                 file_input.send_keys(str(path.resolve()))
 
-            print(f"      [IMG-SEND] {path.name} dikirim ke Blogger (percobaan {attempt}/2), menunggu URL...")
-            _finish_upload_select_and_oke(driver, switched_iframe, timeout=45)
-            url = _wait_for_uploaded_image_url(driver, before=before, timeout=75)
+            print(f"      [IMG-SEND] {path.name} dikirim ke frame Add Images (percobaan {attempt}/2)...")
+            time.sleep(2.5)
+
+            # Klik tombol Select / Pilih / Add / Insert di dalam iframe Add Images jika muncul
+            select_deadline = time.time() + 45
+            while time.time() < select_deadline:
+                clicked_any = False
+                if switched_iframe:
+                    clicked_any = click_first(driver, SELECT_IMAGE_XPATHS)
+                if not clicked_any:
+                    driver.switch_to.default_content()
+                    clicked_any = click_first(driver, SELECT_IMAGE_XPATHS)
+                if not clicked_any:
+                    clicked_any = bool(in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS)))
+                if clicked_any:
+                    time.sleep(1.2)
+                    break
+                time.sleep(0.8)
+
+            driver.switch_to.default_content()
+            handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=12, wait_first=2.5)
+
+            url = _wait_for_uploaded_image_url(driver, before=before, timeout=60)
             if url:
                 return url
 
-            # Cek sekali lagi setelah pindah ke HTML view (kadang URL baru ter-render di CodeMirror)
             switch_to_html_editor(driver, retries=2)
             url_html = _wait_for_uploaded_image_url(driver, before=before, timeout=15)
             if url_html:
@@ -713,6 +741,8 @@ def upload_image(driver: webdriver.Chrome, path: Path) -> str:
         time.sleep(1.0)
 
     raise RuntimeError(last_err or f"Gagal mengunggah gambar {path.name}.")
+
+
 def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> bool:
     field = find_visible(driver, selectors, timeout=1)
     if field is None:
