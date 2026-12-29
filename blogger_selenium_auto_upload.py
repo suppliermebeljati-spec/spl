@@ -963,6 +963,14 @@ def merge_image_urls_into_full_html(
 
 
 
+def switch_to_compose_editor(driver: webdriver.Chrome) -> None:
+    if not is_html_mode_active(driver):
+        return
+    click_first(driver, VIEW_MENU_XPATHS, timeout=3)
+    click_first(driver, COMPOSE_OPTION_XPATHS, timeout=3)
+    time.sleep(0.8)
+
+
 def upload_single_post(
     driver: webdriver.Chrome,
     blog_id: str,
@@ -1057,9 +1065,30 @@ def main():
             return
         run_profile = prepare_isolated_profile(MASTER_PROFILES[args.profile])
         driver = create_driver(run_profile, headless=not args.show_browser and HEADLESS)
+
+        def _is_driver_alive(drv) -> bool:
+            if drv is None:
+                return False
+            try:
+                _ = drv.current_url
+                _ = drv.window_handles
+                return True
+            except Exception:
+                return False
         for idx, item in enumerate(plan, start=1):
             name = item.get("sku") or item.get("code") or f"item-{idx}"
             print(f"--- [{idx}/{len(plan)}] {name} ---")
+            if not _is_driver_alive(driver):
+                print('[RECOVER] Sesi Chrome tertutup/crash, membuat ulang sesi Chrome...')
+                try:
+                    if driver:
+                        driver.quit()
+                except Exception:
+                    pass
+                if run_profile and run_profile.exists():
+                    shutil.rmtree(run_profile, ignore_errors=True)
+                run_profile = prepare_isolated_profile(MASTER_PROFILES[args.profile])
+                driver = create_driver(run_profile, headless=not args.show_browser and HEADLESS)
             try:
                 status = upload_single_post(driver, BLOG_ID, item, login_wait=args.login_wait, publish=args.publish)
                 save_history(BLOG_ID, item_key(item), status)
@@ -1070,6 +1099,13 @@ def main():
             except Exception as e:
                 print(f"[ERROR] {name}: {e}")
                 problems.append(f"{name}: {type(e).__name__}")
+                if "no such window" in str(e).lower() or "target window already closed" in str(e).lower():
+                    try:
+                        if driver:
+                            driver.quit()
+                    except Exception:
+                        pass
+                    driver = None
                 if args.keep_open_on_error:
                     input("Periksa Chrome, lalu tekan Enter untuk lanjut...")
     finally:
