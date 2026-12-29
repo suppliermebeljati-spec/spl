@@ -8,3 +8,10 @@ C:/Temp/
 upload_*.lock
 upload_history.json
 upload_history.*.tmp
+
+# Profil Chrome berisi cookie dan data login: jangan pernah di-commit
+chrome_profile*/
+chrome_bot_profile*/
+%~dp0*/
+debug_blogger.*
+.env

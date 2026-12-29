@@ -4,6 +4,7 @@ import os
 import re
 import shutil
 import sys
+import tempfile
 import time
 import uuid
 from datetime import date
@@ -28,7 +29,7 @@ if os.name == "nt":
 else:
     import fcntl
 
-from seo_copywriting_engine import SITE_URL, render_html
+from seo_copywriting_engine import render_html
 from config import (
     BLOG_ID,
     HEADLESS,
@@ -916,13 +917,16 @@ def rename_image_for_seo(img_path: Path, item: Dict[str, Any], index: int = 1) -
     raw = f"{base_name} {primary_kw}".strip().lower()
     slug = re.sub(r"[^a-z0-9]+", "-", raw).strip("-")[:60] or img_path.stem.lower()
     suffix = f"-{index}" if index > 1 else ""
-    target = img_path.with_name(f"{slug}{suffix}{img_path.suffix.lower()}")
+    # Salinan disimpan di folder temp agar tidak ikut ter-push dan di-scan sebagai produk baru.
+    out_dir = Path(tempfile.gettempdir()) / "skf_seo_images"
+    out_dir.mkdir(exist_ok=True)
+    target = out_dir / f"{slug}{suffix}{img_path.suffix.lower()}"
     if target.resolve() == img_path.resolve():
         return img_path
     if target.exists():
         # Jika nama sudah dipakai, tambahkan potongan hash singkat agar unik
         short = uuid.uuid4().hex[:4]
-        target = img_path.with_name(f"{slug}{suffix}-{short}{img_path.suffix.lower()}")
+        target = out_dir / f"{slug}{suffix}-{short}{img_path.suffix.lower()}"
     try:
         shutil.copy2(img_path, target)
         print(f"[RENAME] {img_path.name} -> {target.name}")
@@ -1037,9 +1041,8 @@ def upload_single_post(
     if paths and not merged_urls:
         print(f"[WARN] Tidak ada URL gambar terupload untuk {item['sku']}; HTML tetap di-cut & ditimpa.")
 
-    page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
-    base_html = item.get("long_description_html") or render_html(item, merged_urls, page_url)
-    final_html = merge_image_urls_into_full_html(base_html, merged_urls, item=item) if merged_urls else base_html
+    # HTML & schema selalu dibuat SETELAH upload, supaya Product memakai URL gambar asli.
+    final_html = render_html(item, merged_urls)
 
     # Timpa langsung isi editor HTML penuh (CodeMirror / textarea)
     fill_html_body(driver, final_html)
@@ -1050,7 +1053,7 @@ def upload_single_post(
     if failed:
         print(f"[WARN] Kolom gagal diisi: {', '.join(failed)}. {save_diagnostics(driver)}")
 
-    status = click_publish(driver, publish=True)
+    status = click_publish(driver, publish=publish and bool(merged_urls))
     if not merged_urls:
         status = "DRAFT_NO_IMAGE"
     elif failed:

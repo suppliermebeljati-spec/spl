@@ -2,7 +2,7 @@ import hashlib
 import html
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from typing import Any, Dict, List, Tuple
 from urllib.parse import quote
 
@@ -95,6 +95,23 @@ PHONE = "+6285111395677"
 POSTAL_CODE = "59417"
 SHIPPING_FEE_IDR = 0
 LEAD_TIME_DAYS = (60, 90)
+TRANSIT_DAYS = (3, 7)
+RETURN_DAYS = 7
+PRICE_VALID_DAYS = 365
+
+# Data AI hanya dipakai jika cocok dengan daftar ini; selebihnya dibuang.
+VARIANTS = [("slab", "Slab"), ("minimalis", "Minimalis"), ("modern", "Modern"), ("klasik", "Klasik"),
+            ("ukir", "Ukir"), ("tradisional", "Tradisional"), ("traditional", "Tradisional")]
+MATERIAL_TITLE = {
+    "Kayu Trembesi / Suar (Meh)": "Trembesi Suar",
+    "Kayu Jati Solid": "Jati Solid",
+    "Kayu Mahoni Oven": "Mahoni",
+}
+DEFAULT_HIGHLIGHTS = [
+    "Dikerjakan pengrajin Jepara",
+    "Konstruksi kayu solid",
+    "Ukuran, ketebalan, dan warna finishing bisa custom",
+]
 RETURN_URL = f"{SITE_URL}/p/kebijakan-pengembalian-dan-pengembalian.html"
 LOGO_URL = (
     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirBwto65U_cu_wAd9bdWQmAl-iUmp0ZvZFj03IiWnrql_rYDTG-Vov1ApOMEc51kyFxZFj0rM13wGVlm_tBHm48rZF80viNGRwYjlyJPwIqaCpB5j-uUzCODIb5Fr9zd0Nj4np0l20H52G/s1600/sultan+furniture+logo.webp"
@@ -133,14 +150,11 @@ def make_sku(code: str) -> str:
     return f"SKF-{letters}"
 
 
-def product_name_from(ai_title: str, prefix: str, style: str, code: str) -> str:
-    words = [w for w in re.findall(r"[A-Za-z]+", ai_title) if w.lower() not in BANNED_WORDS]
-    base = " ".join(words)
-    if base.lower().startswith(prefix.lower()):
-        base = base[len(prefix):].strip()
-    if not base or len(base.split()) > 4:
-        base = " ".join(re.findall(r"[A-Za-z]+", style)[:2]) or "Jepara"
-    return f"{prefix} {base.title()} {_number(code)}"
+def product_name_from(family: str, prefix: str, style: str, code: str) -> str:
+    low = (style or "").lower()
+    variant = next((label for token, label in VARIANTS if token in low), "")
+    words = [prefix, "Kayu", MATERIAL_TITLE.get(family, "Solid"), variant, str(_number(code))]
+    return " ".join(w for w in words if w)
 
 
 def label_url(label: str) -> str:
@@ -284,17 +298,7 @@ def select_seo_keywords(
     t_word = trans[int(_stable_ratio(f"{code}-tr") * len(trans)) % len(trans)]
     q_word = trust[int(_stable_ratio(f"{code}-qt") * len(trust)) % len(trust)]
 
-    # Judul standar SEO: ringkas (~45-60 karakter), natural dibaca manusia, tanpa full keyword stuffing
-    mat_short = material.replace("Kayu ", "").split("(")[0].strip()
-    title_candidates = [
-        f"{product_name} {mat_short} Asli Jepara",
-        f"{product_name} {mat_short} – Sultan Klasik",
-        f"{product_name} {style.title()} Jepara",
-        f"{product_name} – {BRAND_NAME}",
-    ]
-    seo_title = next((t for t in title_candidates if 35 <= len(t) <= 60), title_candidates[0])
-    if len(seo_title) > 62:
-        seo_title = f"{product_name} – Jepara"
+    seo_title = f"{product_name} Jepara"
 
     # Susun maksimal 4 label Blogger yang relevan & bersih
     labels: List[str] = []
@@ -329,100 +333,101 @@ def _text(value: Any, default: str) -> str:
     return " ".join(str(value or "").split()) or default
 
 
-def build_json_ld(item: Dict[str, Any], image_urls: List[str], page_url: str) -> str:
+def _real_reviews(item: Dict[str, Any]) -> list:
+    """Hanya ulasan asli yang diisi manual di harga.json. Jangan pernah dikarang."""
+    return [r for r in item.get("reviews") or []
+            if r.get("author") and r.get("text") and 1 <= float(r.get("rating", 0)) <= 5]
+
+
+def build_json_ld(item: Dict[str, Any], image_urls: List[str], page_url: str = "") -> str:
+    """page_url hanya diisi jika URL postingan asli diketahui; jika tidak, dikosongkan."""
     org_id = f"{SITE_URL}/#org"
-    returns = {
-        "@type": "MerchantReturnPolicy",
-        "applicableCountry": "ID",
-        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-        "merchantReturnDays": 7,
-        "returnMethod": "https://schema.org/ReturnByMail",
-        "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
-        "merchantReturnLink": RETURN_URL,
-    }
-    store = {
-        "@type": "FurnitureStore",
+    organization = {
+        "@type": "Organization",
         "@id": org_id,
         "name": BRAND_NAME,
         "url": f"{SITE_URL}/",
         "logo": LOGO_URL,
-        "image": image_urls[:1] or [LOGO_URL],
         "telephone": PHONE,
-        "priceRange": "Rp 1.500.000 - Rp 150.000.000",
         "address": {"@type": "PostalAddress", **STORE_ADDRESS, "postalCode": POSTAL_CODE},
         "sameAs": SAME_AS,
     }
+    days = lambda lo, hi: {"@type": "QuantitativeValue", "minValue": lo, "maxValue": hi, "unitCode": "DAY"}
+    today = date.today()
     offer = {
         "@type": "Offer",
-        "url": page_url,
         "priceCurrency": "IDR",
-        "price": item["price_idr"],
-        "priceValidUntil": f"{date.today().year + 1}-12-31",
+        "price": int(item["price_idr"]),
+        "validFrom": f"{today.isoformat()}T00:00:00+07:00",
+        "priceValidUntil": (today + timedelta(days=PRICE_VALID_DAYS)).isoformat(),
         "itemCondition": "https://schema.org/NewCondition",
         "availability": "https://schema.org/PreOrder",
         "seller": {"@id": org_id},
-        "hasMerchantReturnPolicy": returns,
-    }
-    if SHIPPING_FEE_IDR is not None:
-        days = lambda lo, hi: {"@type": "QuantitativeValue", "minValue": lo, "maxValue": hi, "unitCode": "DAY"}
-        offer["shippingDetails"] = {
+        "shippingDetails": {
             "@type": "OfferShippingDetails",
             "shippingRate": {"@type": "MonetaryAmount", "value": SHIPPING_FEE_IDR, "currency": "IDR"},
             "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ID"},
             "deliveryTime": {
                 "@type": "ShippingDeliveryTime",
                 "handlingTime": days(*LEAD_TIME_DAYS),
-                "transitTime": days(3, 7),
+                "transitTime": days(*TRANSIT_DAYS),
             },
-        }
+        },
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "ID",
+            "returnPolicyCountry": "ID",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": RETURN_DAYS,
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+            "merchantReturnLink": RETURN_URL,
+        },
+    }
     product = {
         "@type": "Product",
-        "@id": f"{page_url}#product",
         "name": item["product_name"],
+        "image": image_urls,
+        "description": item["short_description"],
         "sku": item["sku"],
         "mpn": item["sku"],
+        "brand": {"@type": "Brand", "name": BRAND_NAME},
         "category": item["label"],
         "material": item["material"],
-        "color": item["color"],
-        "keywords": ", ".join(item.get("seo_keywords") or []),
-        "description": item["short_description"],
-        "brand": {"@type": "Brand", "name": BRAND_NAME},
         "offers": offer,
     }
-    if image_urls:
-        product["image"] = image_urls
+    for key in ("color", "size"):
+        if item.get(f"verified_{key}"):
+            product[key] = item[f"verified_{key}"]
+    reviews = _real_reviews(item)
+    if reviews:
+        product["review"] = [
+            {"@type": "Review", "author": {"@type": "Person", "name": r["author"]}, "reviewBody": r["text"],
+             "reviewRating": {"@type": "Rating", "ratingValue": r["rating"], "bestRating": 5, "worstRating": 1}}
+            for r in reviews
+        ]
+        product["aggregateRating"] = {
+            "@type": "AggregateRating",
+            "ratingValue": round(sum(float(r["rating"]) for r in reviews) / len(reviews), 1),
+            "reviewCount": len(reviews),
+            "bestRating": 5,
+            "worstRating": 1,
+        }
 
-    crumbs = [
-        (BRAND_NAME, f"{SITE_URL}/"),
-        (item["label"], label_url(item["label"])),
-        (item["product_name"], page_url),
-    ]
-    breadcrumb = {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(crumbs, 1)
-        ],
-    }
+    crumbs = [(BRAND_NAME, f"{SITE_URL}/"), (item["label"], label_url(item["label"])), (item["product_name"], page_url)]
+    elements = []
+    for i, (n, u) in enumerate(crumbs, 1):
+        element = {"@type": "ListItem", "position": i, "name": n}
+        if u:
+            element["item"] = u
+        elements.append(element)
 
-    graph: List[Dict[str, Any]] = [store, product, breadcrumb]
-
-    faqs = item.get("faqs") or []
-    if faqs:
-        graph.append(
-            {
-                "@type": "FAQPage",
-                "@id": f"{page_url}#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": f["q"],
-                        "acceptedAnswer": {"@type": "Answer", "text": f["a"]},
-                    }
-                    for f in faqs
-                    if f.get("q") and f.get("a")
-                ],
-            }
-        )
+    graph: List[Dict[str, Any]] = [organization, {"@type": "BreadcrumbList", "itemListElement": elements}]
+    if image_urls:  # Product tanpa image = error di Google, jadi tidak diterbitkan
+        if page_url:
+            product["@id"] = f"{page_url}#product"
+            offer["url"] = page_url
+        graph.insert(1, product)
 
     schema = {"@context": "https://schema.org", "@graph": graph}
     payload = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
@@ -433,120 +438,66 @@ def render_html(item: Dict[str, Any], image_urls: List[str] = (), page_url: str 
     esc = html.escape
     image_urls = list(image_urls)
     name, label = item["product_name"], item["label"]
-    low = name.lower()
-    page_url = page_url or label_url(label)
     primary_kw = item.get("primary_keyword") or label.lower()
-    longtails = item.get("longtail_keywords") or []
 
     parts = []
     for i, url in enumerate(image_urls, 1):
         lazy = "" if i == 1 else 'loading="lazy" '
-        alt_kw = longtails[i - 1] if i - 1 < len(longtails) else primary_kw
+        alt = f"{name} buatan Jepara" + (f", foto {i}" if i > 1 else "")
         parts.append(
-            f'<div style="margin:0 0 14px;text-align:center;"><a href="{esc(url)}" target="_blank" rel="noopener">'
-            f'<img src="{esc(url)}" alt="{esc(name)} - {esc(alt_kw)} - {BRAND_NAME} Jepara" '
-            f"{lazy}"
+            f'<div style="margin:0 0 14px;text-align:center;"><a href="{esc(url)}">'
+            f'<img src="{esc(url)}" alt="{esc(alt)}" {lazy}'
             f'style="max-width:100%;height:auto;border-radius:8px;border:1px solid #e5e7eb;" /></a></div>'
         )
 
-    pick = lambda options, salt: options[int(_stable_ratio(f"{item['code']}-{salt}") * 997) % len(options)]
-    intro = item.get("ai_description") or pick(
-        [
-            f"{name} dikerjakan langsung oleh pengrajin Jepara menggunakan {item['material']} pilihan.",
-            f"{name} hadir sebagai solusi {primary_kw} bergaya {item['style']} dari workshop {BRAND_NAME} di Jepara.",
-        ],
-        "intro",
-    )
-    longtail_sentence = (
-        f" Cocok bagi Anda yang mencari {longtails[0]} maupun {longtails[1]} dengan standar pengerjaan halus."
-        if len(longtails) >= 2
-        else (f" Cocok untuk kebutuhan {longtails[0]}." if longtails else "")
-    )
-    custom = pick(
-        [
-            f"Ukuran, ketebalan, dan warna finishing {low} dapat disesuaikan dengan ruangan Anda sebelum produksi dimulai.",
-            f"Kirim ukuran ruangan dan referensi warna yang diinginkan, lalu tim kami sesuaikan {low} secara presisi.",
-        ],
-        "custom",
-    )
-    greeting = f"Halo {BRAND_NAME}, saya tertarik dengan {name} ({item['sku']}) - {primary_kw}"
+    greeting = f"Halo {BRAND_NAME}, saya tertarik dengan {name} ({item['sku']})"
     wa = f"https://wa.me/{PHONE.lstrip('+')}?text={quote(greeting)}"
-
     parts += [
-        f'<p class="pdp-lead"><strong>{esc(name)}</strong> — {esc(primary_kw)} berbahan {esc(item["material"])}, '
-        f'finishing {esc(item["finishing"])}. Estimasi harga mulai {item["price_formatted"]}.</p>',
-        f"<h2>{esc(name)}: {esc(primary_kw.title())}</h2>",
-        f"<p>{esc(intro)}{esc(longtail_sentence)}</p>",
-        f"<p>{esc(custom)}</p>",
-        f"<h3>Spesifikasi Teknis {esc(name)}</h3>",
+        f"<p>{esc(item['short_description'])}</p>",
+        f"<h2>Detail {esc(name)}</h2>",
+        f"<p>{esc(item.get('ai_description') or '')}</p>" if item.get("ai_description") else "",
+        f"<p>{esc(name)} adalah pilihan {esc(primary_kw)} berbahan {esc(item['material'])}, "
+        f"dibuat berdasarkan pesanan di workshop {BRAND_NAME}, Jepara. "
+        f"Kirim ukuran ruangan dan referensi warna Anda sebelum produksi dimulai.</p>",
+        "<ul>" + "".join(f"<li>{esc(h)}</li>" for h in item["highlights"]) + "</ul>",
+        "<h2>Spesifikasi, Harga, dan Pengiriman</h2>",
     ]
+    shipping = "Gratis ke seluruh Indonesia" if SHIPPING_FEE_IDR == 0 else f"Rp {SHIPPING_FEE_IDR:,}".replace(",", ".")
     rows = [
-        ("Nama Produk", name),
         ("Kode / SKU", item["sku"]),
         ("Kategori", label),
-        ("Material Utama", item["material"]),
-        ("Finishing", item["finishing"]),
-        ("Pilihan Warna", item["color"]),
-        ("Perkiraan Ukuran", item["dimensions"]),
-        ("Estimasi Harga", f"Mulai {item['price_formatted']} (Pre-Order {LEAD_TIME_DAYS[0]}-{LEAD_TIME_DAYS[1]} hari)"),
-        (
-            "Workshop",
-            f"{STORE_ADDRESS['streetAddress']}, {STORE_ADDRESS['addressLocality']}, "
-            f"{STORE_ADDRESS['addressRegion']} {POSTAL_CODE}",
-        ),
+        ("Material", item["material"]),
+        ("Kondisi", "Baru"),
+        ("Ukuran", item["dimensions"]),
+        ("Harga", item["price_formatted"]),
+        ("Ketersediaan", f"Pre-order, produksi {LEAD_TIME_DAYS[0]}-{LEAD_TIME_DAYS[1]} hari"),
+        ("Lama kirim", f"{TRANSIT_DAYS[0]}-{TRANSIT_DAYS[1]} hari setelah produksi"),
+        ("Ongkos kirim", shipping),
+        ("Pengembalian", f"{RETURN_DAYS} hari, biaya kirim balik ditanggung pembeli"),
+        ("Workshop", f"{STORE_ADDRESS['streetAddress']}, {STORE_ADDRESS['addressLocality']}, "
+                     f"{STORE_ADDRESS['addressRegion']} {POSTAL_CODE}"),
     ]
-    th = "text-align:left;padding:10px 14px;width:35%;background:#f8fafc;border-bottom:1px solid #e5e7eb;color:#14532d;"
-    td = "text-align:left;padding:10px 14px;border-bottom:1px solid #e5e7eb;color:#1f2937;background:#fff;"
+    cell = "text-align:left;padding:10px 14px;border-bottom:1px solid #e5e7eb;"
     parts.append(
-        '<table style="width:100%;max-width:760px;border-collapse:collapse;margin:14px 0 22px;border:1px solid #e5e7eb;">'
-        + "".join(f'<tr><th style="{th}">{k}</th><td style="{td}">{esc(str(v))}</td></tr>' for k, v in rows)
+        '<table style="width:100%;max-width:760px;border-collapse:collapse;margin:14px 0 22px;">'
+        + "".join(f'<tr><th style="{cell}width:35%;">{k}</th><td style="{cell}">{esc(str(v))}</td></tr>' for k, v in rows)
         + "</table>"
     )
 
-    supplier_verbs = [
-        "supplier",
-        "menjual",
-        "menjajakan",
-        "memproduksi",
-        "menyediakan",
-        "membuat",
-        "menghadirkan",
-        "menyalurkan",
-    ]
-    verb = pick(supplier_verbs, "supplier-verb")
-    if verb == "supplier":
-        supplier_heading = f"Sultan Furniture Supplier {esc(name)}"
-        supplier_paragraph = (
-            f"Sultan Furniture merupakan supplier {esc(name)} ({esc(primary_kw)}) berbahan {esc(item['material'])} "
-            f"yang dikerjakan langsung dari workshop di Jepara. "
-            f"Keunggulan: {', '.join(esc(h) for h in item['highlights'])}."
-        )
-    else:
-        supplier_heading = f"Sultan Furniture {verb.title()} {esc(name)}"
-        supplier_paragraph = (
-            f"Sultan Furniture {verb} {esc(name)} ({esc(primary_kw)}) berbahan {esc(item['material'])} "
-            f"dengan standar pengerjaan halus dari Jepara. "
-            f"Keunggulan: {', '.join(esc(h) for h in item['highlights'])}."
-        )
-    parts += [
-        f"<h3>{supplier_heading}</h3>",
-        f"<p>{supplier_paragraph}</p>",
-    ]
+    reviews = _real_reviews(item)
+    if reviews:
+        parts.append("<h2>Ulasan Pembeli</h2>")
+        parts += [f"<p><strong>{esc(r['author'])}</strong> ({r['rating']}/5): {esc(r['text'])}</p>" for r in reviews]
 
-    faqs = item.get("faqs") or []
+    faqs = [f for f in item.get("faqs") or [] if f.get("q") and f.get("a")]
     if faqs:
-        parts.append(f"<h3>Pertanyaan Umum Seputar {esc(label)}</h3>")
-        for f in faqs:
-            if f.get("q") and f.get("a"):
-                parts.append(f"<p><strong>{esc(f['q'])}</strong><br />{esc(f['a'])}</p>")
-
-    if longtails:
-        tags_html = " &bull; ".join(esc(k) for k in longtails)
-        parts.append(f'<p style="font-size:13px;color:#4b5563;">Pencarian terkait: {tags_html}</p>')
+        parts.append(f"<h2>Pertanyaan Umum tentang {esc(label)}</h2>")
+        parts += [f"<h3>{esc(f['q'])}</h3><p>{esc(f['a'])}</p>" for f in faqs]
 
     parts.append(
-        f'<p><a href="{esc(wa)}" target="_blank" rel="noopener">Konsultasi &amp; Pesan {esc(name)} via WhatsApp</a> | '
-        f'<a href="{esc(label_url(label))}">Lihat koleksi {esc(label)} lainnya</a></p>'
+        f'<p><a href="{esc(wa)}" target="_blank" rel="noopener">Konsultasi &amp; pesan via WhatsApp</a> | '
+        f'<a href="{esc(RETURN_URL)}">Kebijakan pengembalian</a> | '
+        f'<a href="{esc(label_url(label))}">Koleksi {esc(label)} lainnya</a></p>'
     )
     parts.append(build_json_ld(item, image_urls, page_url))
     return "\n".join(parts)
@@ -562,8 +513,9 @@ def build_seo_package(item: Dict[str, Any]) -> Dict[str, Any]:
     prefix = CATEGORY_PREFIX.get(cat, "Produk Furniture")
 
     family = normalize_material_family(_text(specs.get("material"), "Kayu Jati Solid"))
-    style = _text(specs.get("style"), "Klasik Jepara")
-    dimensions = _text(specs.get("dimensions_est"), "Custom sesuai kebutuhan ruang")
+    style = _text(specs.get("style"), "")
+    dimensions = _text(specs.get("dimensions_est"), "")
+    override = (harga_cfg.get("product_overrides") or {}).get(code) or {}
 
     price = calculate_flexible_price(
         category=cat,
@@ -576,16 +528,8 @@ def build_seo_package(item: Dict[str, Any]) -> Dict[str, Any]:
     )
     price_fmt = f"Rp {price['final_price_idr']:,.0f}".replace(",", ".")
 
-    highlights = specs.get("highlights")
-    if isinstance(highlights, str):
-        highlights = [highlights]
-    highlights = [_text(h, "") for h in highlights or [] if h][:4] or [
-        "Dikerjakan pengrajin berpengalaman asli Jepara",
-        "Konstruksi kayu solid kuat dan tahan lama",
-        "Bisa custom ukuran, ketebalan, dan warna finishing",
-    ]
-
-    name = product_name_from(_text(item.get("title"), ""), prefix, style, code)
+    checked = item.get("spec_version") == 2  # hasil scanner baru yang sudah divalidasi
+    name = override.get("name") or product_name_from(family, prefix, style, code)
     material = MATERIAL_DISPLAY.get(family, family)
     kw_pack = select_seo_keywords(cat, name, material, style, code, kw_cfg=kw_cfg)
 
@@ -604,17 +548,19 @@ def build_seo_package(item: Dict[str, Any]) -> Dict[str, Any]:
         "faqs": kw_pack["faqs"],
         "material": material,
         "style": style,
-        "finishing": _text(specs.get("finishing"), "Natural / Custom"),
-        "color": _text(specs.get("color"), "Sesuai pilihan"),
-        "dimensions": dimensions,
-        "highlights": highlights,
-        "ai_description": _text(item.get("description"), "")[:320],
+        # Ukuran/warna tebakan AI tidak ditampilkan; isi yang asli di product_overrides.
+        "dimensions": override.get("size") or "Custom sesuai pesanan",
+        "verified_size": override.get("size", ""),
+        "verified_color": override.get("color", ""),
+        "reviews": override.get("reviews") or [],
+        "highlights": override.get("highlights") or (checked and specs.get("highlights")) or DEFAULT_HIGHLIGHTS,
+        "ai_description": item.get("description", "") if checked else "",
         "price_idr": price["final_price_idr"],
         "price_formatted": price_fmt,
         "price_source": price["price_source"],
         "short_description": (
-            f"{name} ({kw_pack['primary_keyword']}) dari {material}, buatan Jepara. "
-            f"Estimasi mulai {price_fmt}, bisa custom ukuran dan finishing."
+            f"{name} dari Jepara, dibuat pre-order dengan ukuran dan finishing custom. "
+            f"Harga {price_fmt}."
         ),
         "images": item.get("images") or [item["image"]],
     }
