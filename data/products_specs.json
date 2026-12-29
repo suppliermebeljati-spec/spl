@@ -1,0 +1,153 @@
+[
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-0CA",
+    "filename": "suar-slab-furniture-supplier-4-0ca4",
+    "image": "images/suar-slab-furniture-supplier-4-0ca4.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "finishing": "Seleng, Kuningan, Kuningan",
+      "style": "Slab",
+      "dimensions_est": "120 cm x 150 cm",
+      "highlights": [
+        "Kayu Suar, Kuningan, Seleng",
+        "Tekstur Unik, Kualitas Tinggi",
+        "Desain Minimalis, Menggabungkan Kedua Slab",
+        "Hanya Rp 250.000, Cicilan Mungkin Rp 100.000"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-2-967A",
+    "filename": "suar-slab-furniture-supplier-4-2-967a",
+    "image": "images/suar-slab-furniture-supplier-4-2-967a.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "finishing": "Natural / Custom",
+      "style": "Klasik Jepara",
+      "dimensions_est": "Custom sesuai pesanan",
+      "highlights": []
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-3-CE1A",
+    "filename": "suar-slab-furniture-supplier-4-3-ce1a",
+    "image": "images/suar-slab-furniture-supplier-4-3-ce1a.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "finishing": "Natural / Custom",
+      "style": "Klasik Jepara",
+      "dimensions_est": "Custom sesuai pesanan",
+      "highlights": []
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-4-237D",
+    "filename": "suar-slab-furniture-supplier-4-4-237d",
+    "image": "images/suar-slab-furniture-supplier-4-4-237d.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "finishing": "Suar",
+      "style": "Suar",
+      "dimensions_est": "120 x 300 cm",
+      "highlights": [
+        "Suar slab dengan finis suar, memiliki ukur 120 x 300 cm, dan harga yang ditentukan adalah 2500000 IDR."
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-5-DAEB",
+    "filename": "suar-slab-furniture-supplier-4-5-daeb",
+    "image": "images/suar-slab-furniture-supplier-4-5-daeb.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "finishing": "Seleng, Pintu, dan Kaki",
+      "style": "Modern",
+      "dimensions_est": "120 x 300 x 10 mm",
+      "highlights": [
+        "Kayu Suar",
+        "Seleng, Pintu, dan Kaki",
+        "Modern",
+        "120 x 300 x 10 mm"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-6-A0FA",
+    "filename": "suar-slab-furniture-supplier-4-6-a0fa",
+    "image": "images/suar-slab-furniture-supplier-4-6-a0fa.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "finishing": "Selesa",
+      "style": "Slab",
+      "dimensions_est": "120 x 600 x 2 cm",
+      "highlights": [
+        "Kayu Suar",
+        "Slab",
+        "Selesa",
+        "Kayu Trembesi / Suar (Meh)"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-40",
+    "filename": "suar-slab-furniture-supplier-40-2",
+    "image": "images/suar-slab-furniture-supplier-40-2.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "120x600 cm",
+      "highlights": [
+        "Kayu Suar",
+        "Slab",
+        "Kayu Trembesi / Suar (Meh)"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-41",
+    "filename": "suar-slab-furniture-supplier-41-2",
+    "image": "images/suar-slab-furniture-supplier-41-2.webp",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "100 x 100 cm",
+      "highlights": [
+        "Slab kayu suar, dengan keterangan yang jelas tentang material dan finishing, serta informasi tentang dimensi dan harga yang sesuai dengan kualitas dan ukuran produk. Pintu pada gambar ini menunjukkan bahwa produk ini adalah papan meja dengan material kayu dan finishing suar. Slab kayu suar ini dapat digunakan sebagai meja makan, kursi makan, atau tempat tidur. Dimensi yang ditunjukkan adalah 100 x 100 cm, dan harga yang ditunjukkan adalah 2500000 IDR. Produk ini dapat menjadi pilihan yang tepat untuk penggunaan dalam rumah atau perusahaan yang inginkan meja makan atau kursi makan dengan material kayu dan finishing suar. "
+      ]
+    }
+  }
+]

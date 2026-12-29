@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+upload.lock
+chrome_bot_profile*/
+C:/Temp/
+*.log
+upload_*.lock
+upload_history.json
+upload_history.*.tmp
