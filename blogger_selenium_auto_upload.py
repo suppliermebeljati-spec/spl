@@ -86,7 +86,12 @@ IMAGE_BUTTON_SELECTORS = [
     "div[role='button'][aria-label*='Sisipkan gambar']",
 ]
 UPLOAD_OPTION_XPATHS = [
-    "//*[contains(text(),'Upload from computer') or contains(text(),'Upload dari komputer') or contains(text(),'From computer')]",
+    "[data-command='imageUploadPickerV2']",
+    "span[role='menuitem'][aria-label='Upload from computer']",
+    "span[role='menuitem'][aria-label='Upload dari komputer']",
+    "//div[@data-command='imageUploadPickerV2']",
+    "//span[@role='menuitem' and (@aria-label='Upload from computer' or @aria-label='Upload dari komputer')]",
+    "//div[contains(@class,'jO7h3c') and (normalize-space()='Upload from computer' or normalize-space()='Upload dari komputer')]",
 ]
 SELECT_IMAGE_XPATHS = [
     "//*[(self::button or @role='button') and (normalize-space()='Select' or normalize-space()='Pilih' or normalize-space()='Add selected' or normalize-space()='Insert' or normalize-space()='Sisipkan')]",
@@ -570,80 +575,144 @@ def _finish_upload_select_and_oke(driver: webdriver.Chrome, switched_iframe: boo
     handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=12, wait_first=2.5)
 
 
-def upload_image(driver: webdriver.Chrome, path: Path) -> str:
-    driver.switch_to.default_content()
-    before = set(dom_or_codemirror_image_urls(driver))
-    button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=12)
-    if button is None:
-        raise RuntimeError("Tombol Insert image tidak ditemukan.")
-    js_click(driver, button)
-    time.sleep(0.5)
-    option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=10)
-    if option is None:
-        raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
-    js_click(driver, option)
-    time.sleep(1.0)
-
-    file_input = None
-    switched_iframe = False
-    deadline = time.time() + 18
-    while time.time() < deadline and file_input is None:
+def _wait_for_uploaded_image_url(driver: webdriver.Chrome, before: set, timeout: int = 90) -> str:
+    deadline = time.time() + timeout
+    while time.time() < deadline:
         driver.switch_to.default_content()
-        inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
-        if inputs:
-            file_input = inputs[0]
-            break
-        for fr in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
-            try:
-                if not fr.is_displayed():
-                    continue
-                driver.switch_to.default_content()
-                driver.switch_to.frame(fr)
-                sub_inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
-                if sub_inputs:
-                    file_input = sub_inputs[0]
-                    switched_iframe = True
-                    break
-            except WebDriverException:
-                continue
-        if file_input is None:
-            time.sleep(0.3)
+        # Klik tombol Pilih / Select / Insert jika dialog sudah menampilkan hasil upload
+        click_first(driver, SELECT_IMAGE_XPATHS)
+        in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
+        handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=6, wait_first=0.4)
 
-    driver.switch_to.default_content()
-    if file_input is None:
-        shadow_el = driver.execute_script(
-            """
-            function walk(root) {
-                for (const el of root.querySelectorAll('*')) {
-                    if (el.tagName === 'INPUT' && el.type === 'file') return el;
-                    if (el.shadowRoot) {
-                        const r = walk(el.shadowRoot);
-                        if (r) return r;
-                    }
-                }
-                return null;
-            }
-            return walk(document);
-            """
-        )
-        if shadow_el is None:
-            raise RuntimeError("Elemen <input type='file'> di dialog Upload Blogger tidak ditemukan.")
-        shadow_el.send_keys(str(path.resolve()))
-    else:
-        file_input.send_keys(str(path.resolve()))
-
-    _finish_upload_select_and_oke(driver, switched_iframe, timeout=45)
-
-    deadline_url = time.time() + 30
-    while time.time() < deadline_url:
-        new = [u for u in dom_or_codemirror_image_urls(driver) if u not in before]
-        if new:
-            return re.sub(r"/(s\\d+|w\\d+-h\\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
-        time.sleep(0.8)
+        driver.switch_to.default_content()
+        urls = dom_or_codemirror_image_urls(driver)
+        new_urls = [
+            u for u in urls
+            if u not in before and ("googleusercontent.com" in u or "bp.blogspot.com" in u)
+        ]
+        if new_urls:
+            return re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", new_urls[0])
+        time.sleep(1.0)
     return ""
 
 
+def upload_image(driver: webdriver.Chrome, path: Path) -> str:
+    """Upload gambar ke Blogger secara ketat dan pastikan URL hosted Blogger benar-benar muncul."""
+    if not path.exists() or not path.is_file():
+        raise RuntimeError(f"File gambar tidak ada: {path}")
 
+    driver.switch_to.default_content()
+    before = set(dom_or_codemirror_image_urls(driver))
+
+    last_err = ""
+    for attempt in range(1, 3):
+        try:
+            driver.switch_to.default_content()
+            button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=12)
+            if button is None:
+                raise RuntimeError("Tombol Insert image tidak ditemukan.")
+            js_click(driver, button)
+            time.sleep(0.6)
+
+            option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=10)
+            if option is None:
+                raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
+            try:
+                ActionChains(driver).move_to_element(option).pause(0.15).click().perform()
+            except WebDriverException:
+                try:
+                    option.click()
+                except WebDriverException:
+                    js_click(driver, option)
+            time.sleep(1.5)
+            # Pastikan frame/modal 'Add Images' benar-benar muncul sebelum mencari input[type='file']
+            try:
+                WebDriverWait(driver, 10).until(
+                    lambda d: len(d.find_elements(By.CSS_SELECTOR, "iframe")) > 1
+                    or len(d.find_elements(By.XPATH, "//*[contains(text(),'Add Images') or contains(text(),'Tambahkan Gambar') or normalize-space()='Browse']")) > 0
+                    or len(d.find_elements(By.CSS_SELECTOR, "input[type='file']")) > 0
+                )
+            except TimeoutException:
+                try:
+                    option.send_keys(Keys.ENTER)
+                except WebDriverException:
+                    try:
+                        ActionChains(driver).send_keys(Keys.ENTER).perform()
+                    except WebDriverException:
+                        pass
+                time.sleep(1.5)
+
+            file_input = None
+            switched_iframe = False
+            deadline = time.time() + 20
+            while time.time() < deadline and file_input is None:
+                driver.switch_to.default_content()
+                inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
+                if inputs:
+                    file_input = inputs[-1]
+                    break
+                for fr in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
+                    try:
+                        if not fr.is_displayed():
+                            continue
+                        driver.switch_to.default_content()
+                        driver.switch_to.frame(fr)
+                        sub_inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
+                        if sub_inputs:
+                            file_input = sub_inputs[-1]
+                            switched_iframe = True
+                            break
+                    except WebDriverException:
+                        continue
+                if file_input is None:
+                    time.sleep(0.35)
+
+            driver.switch_to.default_content()
+            if file_input is None:
+                shadow_el = driver.execute_script(
+                    """
+                    function walk(root) {
+                        for (const el of root.querySelectorAll('*')) {
+                            if (el.tagName === 'INPUT' && el.type === 'file') return el;
+                            if (el.shadowRoot) {
+                                const r = walk(el.shadowRoot);
+                                if (r) return r;
+                            }
+                        }
+                        return null;
+                    }
+                    return walk(document);
+                    """
+                )
+                if shadow_el is None:
+                    raise RuntimeError("Input file upload Blogger tidak muncul.")
+                shadow_el.send_keys(str(path.resolve()))
+            else:
+                file_input.send_keys(str(path.resolve()))
+
+            print(f"      [IMG-SEND] {path.name} dikirim ke Blogger (percobaan {attempt}/2), menunggu URL...")
+            _finish_upload_select_and_oke(driver, switched_iframe, timeout=45)
+            url = _wait_for_uploaded_image_url(driver, before=before, timeout=75)
+            if url:
+                return url
+
+            # Cek sekali lagi setelah pindah ke HTML view (kadang URL baru ter-render di CodeMirror)
+            switch_to_html_editor(driver, retries=2)
+            url_html = _wait_for_uploaded_image_url(driver, before=before, timeout=15)
+            if url_html:
+                return url_html
+
+            last_err = f"Upload {path.name} terkirim tapi URL Blogger tidak muncul."
+        except WebDriverException as exc:
+            last_err = (getattr(exc, "msg", None) or str(exc) or type(exc).__name__).splitlines()[0]
+        try:
+            driver.switch_to.default_content()
+            ActionChains(driver).send_keys(Keys.ESCAPE).perform()
+        except WebDriverException:
+            pass
+        time.sleep(1.0)
+
+    raise RuntimeError(last_err or f"Gagal mengunggah gambar {path.name}.")
 def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> bool:
     field = find_visible(driver, selectors, timeout=1)
     if field is None:
@@ -660,23 +729,17 @@ def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> b
 
 
 def fill_labels_and_slug(driver: webdriver.Chrome, item: Dict[str, Any]) -> list:
-    """Kembalikan daftar kolom yang gagal diisi."""
+    """Isi Label saja; Permalink dilewati sementara sesuai instruksi."""
     failed = []
-    fields = (
-        ("Label", ", ".join(item.get("labels") or [item["label"]]), LABEL_SELECTORS, ("Labels", "Label"), ()),
-        ("Permalink", item["slug"], PERMALINK_SELECTORS, ("Permalink", "Tautan permanen"), PERMALINK_RADIO_XPATHS),
-    )
-    for name, value, selectors, sections, before_input in fields:
-        try:
-            if not fill_field(driver, selectors, value, sections, before_input):
-                failed.append(name)
-                continue
+    label_val = ", ".join(item.get("labels") or [item["label"]])
+    try:
+        if not fill_field(driver, LABEL_SELECTORS, label_val, ("Labels", "Label"), ()):
+            failed.append("Label")
+        else:
             ActionChains(driver).send_keys(Keys.TAB).perform()
-        except WebDriverException:
-            failed.append(name)
+    except WebDriverException:
+        failed.append("Label")
     return failed
-
-
 def click_publish(driver: webdriver.Chrome, publish: bool) -> str:
     if not publish:
         time.sleep(3)  # beri waktu autosave draft sebelum pindah halaman
@@ -806,19 +869,16 @@ def upload_single_post(
     # 1. Isi gambar terlebih dahulu (di mode Compose agar dialog upload Blogger stabil)
     switch_to_compose_editor(driver)
     urls = []
-    img_failed = False
     for path in paths:
         try:
-            urls.append(upload_image(driver, path))
-            print(f"[IMG] {path.name} OK")
+            uploaded_url = upload_image(driver, path)
+            if not uploaded_url:
+                raise RuntimeError(f"URL gambar kosong setelah upload {path.name}.")
+            urls.append(uploaded_url)
+            print(f"[IMG] {path.name} OK -> {uploaded_url}")
         except (WebDriverException, RuntimeError) as e:
-            img_failed = True
             reason = (getattr(e, "msg", None) or str(e) or type(e).__name__).splitlines()[0]
-            print(f"[WARN] Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
-            try:
-                ActionChains(driver).send_keys(Keys.ESCAPE).perform()
-            except WebDriverException:
-                pass
+            raise SessionError(f"Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
 
     # 2. Alihkan ke HTML, Ctrl+A -> Cut isi editor (termasuk tag gambar hasil upload), lalu edit & timpa bersamaan
     if not switch_to_html_editor(driver):
@@ -827,6 +887,8 @@ def upload_single_post(
     cut_snippet = cut_editor_html_to_clipboard(driver)
     cut_urls = extract_image_urls_from_html_snippet(cut_snippet)
     merged_urls = list(dict.fromkeys([u for u in (*urls, *cut_urls) if u]))
+    if paths and not merged_urls:
+        raise SessionError(f'Tidak ada URL gambar terupload untuk {item["sku"]}. {save_diagnostics(driver)}')
 
     page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
     base_html = item.get("long_description_html") or render_html(item, merged_urls, page_url)
@@ -842,7 +904,7 @@ def upload_single_post(
         print(f"[WARN] Kolom gagal diisi: {', '.join(failed)}. {save_diagnostics(driver)}")
 
     status = click_publish(driver, publish=publish and not failed and not img_failed)
-    if not merged_urls and status == "DRAFT_READY":
+    if not merged_urls:
         status = "DRAFT_NO_IMAGE"
     elif failed:
         status = "DRAFT_CHECK_FIELDS"
