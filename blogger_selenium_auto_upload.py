@@ -121,6 +121,33 @@ class SessionError(RuntimeError):
     """Login Blogger bermasalah: semua item pasti gagal, jadi batch dihentikan."""
 
 
+def get_profile_rotation_order(start_profile: str) -> list:
+    """Kembalikan urutan profil Chrome mulai dari profil aktif lalu ke profil lainnya."""
+    keys = list(MASTER_PROFILES.keys())
+    if start_profile in keys:
+        idx = keys.index(start_profile)
+        return keys[idx:] + keys[:idx]
+    return keys
+
+
+def is_limit_or_session_block(text: str) -> bool:
+    low = (text or "").lower()
+    markers = (
+        "limit",
+        "quota",
+        "too many",
+        "try again later",
+        "temporarily unavailable",
+        "sessionerror",
+        "belum login",
+        "accounts.google.com",
+        "servicelogin",
+        "no such window",
+        "target window already closed",
+    )
+    return any(m in low for m in markers)
+
+
 def acquire_lock(profile_key: str, timeout_sec: int = 10) -> IO:
     """Lock tingkat OS: atomik, dan otomatis lepas walau proses crash."""
     lock_path = LOCK_FILE.parent / f"upload_{profile_key}.lock"
@@ -1063,7 +1090,36 @@ def main():
         if not plan:
             print("[SELESAI] Tidak ada produk baru untuk di-upload.")
             return
-        run_profile = prepare_isolated_profile(MASTER_PROFILES[args.profile])
+        profile_order = get_profile_rotation_order(args.profile)
+        active_profile_idx = 0
+        current_profile_key = profile_order[active_profile_idx]
+        current_lock = lock
+
+        def _cleanup_driver_and_profile(drv, prof_dir):
+            try:
+                if drv:
+                    drv.quit()
+            except Exception:
+                pass
+            if prof_dir and Path(prof_dir).exists():
+                shutil.rmtree(prof_dir, ignore_errors=True)
+
+        def _switch_to_profile(target_key: str):
+            nonlocal current_lock, run_profile, driver, current_profile_key
+            _cleanup_driver_and_profile(driver, run_profile)
+            driver = None
+            run_profile = None
+            try:
+                current_lock.close()
+            except Exception:
+                pass
+            current_lock = acquire_lock(target_key, timeout_sec=10)
+            current_profile_key = target_key
+            run_profile = prepare_isolated_profile(MASTER_PROFILES[target_key])
+            driver = create_driver(run_profile, headless=not args.show_browser and HEADLESS)
+            print(f"[PROFILE-SWITCH] Pindah ke profil Chrome '{current_profile_key}' ({MASTER_PROFILES[target_key]}).")
+
+        run_profile = prepare_isolated_profile(MASTER_PROFILES[current_profile_key])
         driver = create_driver(run_profile, headless=not args.show_browser and HEADLESS)
 
         def _is_driver_alive(drv) -> bool:
@@ -1075,47 +1131,70 @@ def main():
                 return True
             except Exception:
                 return False
+
         for idx, item in enumerate(plan, start=1):
             name = item.get("sku") or item.get("code") or f"item-{idx}"
-            print(f"--- [{idx}/{len(plan)}] {name} ---")
+            print(f"--- [{idx}/{len(plan)}] {name} [profil={current_profile_key}] ---")
             if not _is_driver_alive(driver):
-                print('[RECOVER] Sesi Chrome tertutup/crash, membuat ulang sesi Chrome...')
-                try:
-                    if driver:
-                        driver.quit()
-                except Exception:
-                    pass
-                if run_profile and run_profile.exists():
-                    shutil.rmtree(run_profile, ignore_errors=True)
-                run_profile = prepare_isolated_profile(MASTER_PROFILES[args.profile])
+                print("[RECOVER] Sesi Chrome tertutup/crash, membuat ulang sesi Chrome...")
+                _cleanup_driver_and_profile(driver, run_profile)
+                run_profile = prepare_isolated_profile(MASTER_PROFILES[current_profile_key])
                 driver = create_driver(run_profile, headless=not args.show_browser and HEADLESS)
-            try:
-                status = upload_single_post(driver, BLOG_ID, item, login_wait=args.login_wait, publish=args.publish)
-                save_history(BLOG_ID, item_key(item), status)
-                if status not in ("PUBLISHED", "DRAFT_READY"):
-                    problems.append(f"{name}: {status}")
-            except SessionError:
-                raise
-            except Exception as e:
-                print(f"[ERROR] {name}: {e}")
-                problems.append(f"{name}: {type(e).__name__}")
-                if "no such window" in str(e).lower() or "target window already closed" in str(e).lower():
-                    try:
-                        if driver:
-                            driver.quit()
-                    except Exception:
-                        pass
-                    driver = None
-                if args.keep_open_on_error:
-                    input("Periksa Chrome, lalu tekan Enter untuk lanjut...")
+
+            item_done = False
+            for _attempt in range(len(profile_order) + 1):
+                try:
+                    status = upload_single_post(driver, BLOG_ID, item, login_wait=args.login_wait, publish=args.publish)
+                    save_history(BLOG_ID, item_key(item), status)
+                    if status not in ("PUBLISHED", "DRAFT_READY"):
+                        problems.append(f"{name}: {status}")
+                    item_done = True
+                    break
+                except SessionError as e:
+                    msg = str(e)
+                    print(f"[SESSION/LIMIT] {name} di profil '{current_profile_key}': {msg}")
+                    if active_profile_idx + 1 < len(profile_order):
+                        active_profile_idx += 1
+                        next_key = profile_order[active_profile_idx]
+                        try:
+                            _switch_to_profile(next_key)
+                            continue
+                        except Exception as sw_err:
+                            print(f"[ERROR] Gagal pindah ke profil '{next_key}': {sw_err}")
+                    problems.append(f"{name}: SessionError")
+                    break
+                except Exception as e:
+                    msg = str(e)
+                    print(f"[ERROR] {name}: {e}")
+                    if is_limit_or_session_block(msg) and active_profile_idx + 1 < len(profile_order):
+                        active_profile_idx += 1
+                        next_key = profile_order[active_profile_idx]
+                        try:
+                            _switch_to_profile(next_key)
+                            continue
+                        except Exception as sw_err:
+                            print(f"[ERROR] Gagal pindah ke profil '{next_key}': {sw_err}")
+                    problems.append(f"{name}: {type(e).__name__}")
+                    if "no such window" in msg.lower() or "target window already closed" in msg.lower():
+                        _cleanup_driver_and_profile(driver, run_profile)
+                        driver = None
+                        run_profile = None
+                    if args.keep_open_on_error:
+                        input("Periksa Chrome, lalu tekan Enter untuk lanjut...")
+                    break
+            if not item_done and name not in [p.split(":")[0] for p in problems]:
+                problems.append(f"{name}: FAILED")
     finally:
         try:
             if driver:
                 driver.quit()
         finally:
-            if run_profile:
+            if run_profile and Path(run_profile).exists():
                 shutil.rmtree(run_profile, ignore_errors=True)
-            lock.close()
+            try:
+                current_lock.close()
+            except Exception:
+                pass
 
     print(f"[SELESAI] {len(plan) - len(problems)}/{len(plan)} berhasil.")
     if problems:
