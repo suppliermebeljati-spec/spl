@@ -400,54 +400,45 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-5-00A5",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-5-00a5",
     "image": "images/suar-slab-furniture-supplier-5-00a5.webp",
     "images": [
       "images/suar-slab-furniture-supplier-5-00a5.webp"
     ],
-    "title": "Suar Slab Furniture Supplier",
-    "description": "Suar Slab Furniture Supplier",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "#808080",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 300 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Kualitas Premium",
-        "Desain Unik",
-        "Pengiriman Cepat",
-        "Harga Terjangkau"
+        "Serat kayu melengkung alami",
+        "Tepi kasar tidak dipotong",
+        "Warna cokelat tua dominan",
+        "Permukaan rata tanpa kaki"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-5-2-7C4E",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-5-2-7c4e",
     "image": "images/suar-slab-furniture-supplier-5-2-7c4e.webp",
     "images": [
       "images/suar-slab-furniture-supplier-5-2-7c4e.webp"
     ],
-    "title": "Suar Slab Furniture Supplier",
-    "description": "Kayu Suar Slab Furniture Supplier",
+    "description": "Papan kayu utuh dengan serat gelap dan kontras tepi terang, menampilkan tekstur alami yang kaya. Bentuknya tidak beraturan namun simetris, tanpa kaki terlihat karena hanya menampilkan permukaan atas.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Meh (Suar / Trembesi)",
-      "color": "Biru",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 400 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Kayu Suar Slab Furniture Supplier",
-        "Kayu Suar Slab Furniture Supplier",
-        "Kayu Suar Slab Furniture Supplier"
+        "Serat kayu melengkung dramatis",
+        "Kontras warna gelap dan terang",
+        "Tepi alami tanpa pemotongan",
+        "Permukaan halus dan rata"
       ]
     }
   },
