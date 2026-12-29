@@ -1477,6 +1477,7 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-56",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-56",
     "image": "images/suar-slab-furniture-supplier-56.webp",
     "images": [
@@ -1487,47 +1488,39 @@
       "images/suar-slab-furniture-supplier-56-5.webp",
       "images/suar-slab-furniture-supplier-56-6.webp"
     ],
-    "title": "Papan Meja Suar Slab",
-    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "Kayu Suar",
-      "finishing": "Slab",
-      "style": "Sederhana",
-      "dimensions_est": "120 x 120 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Kualitas Tinggi",
-        "Desain Unik",
-        "Kayu Suar Slab",
-        "Papan Meja Suar Slab"
+        "Serat kayu melengkung alami",
+        "Permukaan rata tanpa ukiran",
+        "Tepi tebal dan solid",
+        "Warna cokelat tua dominan"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-56-0E76",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-56-0e76",
     "image": "images/suar-slab-furniture-supplier-56-0e76.webp",
     "images": [
       "images/suar-slab-furniture-supplier-56-0e76.webp"
     ],
-    "title": "Sukan Furniture",
-    "description": "Kayu Suar Slab, Furniture Supplier, 0813325676, 56-0e76",
+    "description": "Meja ini menampilkan papan kayu utuh dengan serat alami yang mengalir dan warna cokelat hangat. Tepi kasar memberikan kesan organik, dipadukan dengan kaki berukir gaya klasik.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Meh (Suar / Trembesi)",
-      "color": "#F8F8F8",
-      "finishing": "Slab",
-      "style": "Sukan Furniture",
-      "dimensions_est": "100 x 100 x 100 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Kayu Suar Slab, Furniture Supplier, 0813325676, 56-0e76"
+        "Serat kayu alami terlihat jelas",
+        "Tepi papan tidak rata",
+        "Kaki berukir gaya klasik",
+        "Finishing emas mengkilap"
       ]
     }
   },
