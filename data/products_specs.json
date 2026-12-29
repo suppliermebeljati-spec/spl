@@ -1943,5 +1943,154 @@
         "Pesanan Custom"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-57-C13B",
+    "filename": "suar-slab-furniture-supplier-57-c13b",
+    "image": "images/suar-slab-furniture-supplier-57-c13b.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-57-c13b.webp"
+    ],
+    "title": "Suar Slab Furniture Supplier",
+    "description": "Suar Slab Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC107",
+      "finishing": "Polished",
+      "style": "Modern",
+      "dimensions_est": "120 x 300 cm",
+      "highlights": [
+        "Kualitas Premium",
+        "Desain Unik",
+        "Harga Terjangkau"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-58",
+    "filename": "suar-slab-furniture-supplier-58",
+    "image": "images/suar-slab-furniture-supplier-58.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-58.webp",
+      "images/suar-slab-furniture-supplier-58-2.webp",
+      "images/suar-slab-furniture-supplier-58-3.webp",
+      "images/suar-slab-furniture-supplier-58-4.webp",
+      "images/suar-slab-furniture-supplier-58-5.webp",
+      "images/suar-slab-furniture-supplier-58-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Saranai Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "#FFD700",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "2-4 kaki panjang",
+      "highlights": [
+        "Kayu Suar",
+        "Slab",
+        "Furniture Supplier"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-59",
+    "filename": "suar-slab-furniture-supplier-59",
+    "image": "images/suar-slab-furniture-supplier-59.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-59.webp",
+      "images/suar-slab-furniture-supplier-59-2.webp",
+      "images/suar-slab-furniture-supplier-59-3.webp",
+      "images/suar-slab-furniture-supplier-59-4.webp",
+      "images/suar-slab-furniture-supplier-59-5.webp",
+      "images/suar-slab-furniture-supplier-59-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sumber Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 1000000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "color": "#FFC300",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "120 x 600 cm",
+      "highlights": [
+        "Kualitas Premium",
+        "Desain Unik",
+        "Konstruksi Stabil",
+        "Pengiriman Cepat"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-60",
+    "filename": "suar-slab-furniture-supplier-60",
+    "image": "images/suar-slab-furniture-supplier-60.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-60.webp",
+      "images/suar-slab-furniture-supplier-60-2.webp",
+      "images/suar-slab-furniture-supplier-60-3.webp",
+      "images/suar-slab-furniture-supplier-60-4.webp",
+      "images/suar-slab-furniture-supplier-60-5.webp",
+      "images/suar-slab-furniture-supplier-60-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sultan Furniture",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "#F8F9",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "120 x 120 cm",
+      "highlights": [
+        "Kayu Trembesi / Suar (Meh)",
+        "Slab",
+        "Modern"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-61",
+    "filename": "suar-slab-furniture-supplier-61",
+    "image": "images/suar-slab-furniture-supplier-61.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-61.webp",
+      "images/suar-slab-furniture-supplier-61-2.webp",
+      "images/suar-slab-furniture-supplier-61-3.webp",
+      "images/suar-slab-furniture-supplier-61-4.webp",
+      "images/suar-slab-furniture-supplier-61-5.webp",
+      "images/suar-slab-furniture-supplier-61-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sumber pemasaran furniture, dengan kualitas dan harga yang terlihat di foto. Kode pemasaran: 61. No. kontak: 08133657.",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "color": "#F8F8F8",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "120 x 240 cm",
+      "highlights": [
+        "Kayu slab, dengan desain modern dan kualitas yang terlihat di foto. Harga yang terlihat di foto adalah 2500000 IDR. Jika ingin mengunjungi atau mengirim inquiry tentang produk, silakan hubungi dengan nomor kontak yang terlihat di foto. 08133657. ..."
+      ]
+    }
   }
 ]
