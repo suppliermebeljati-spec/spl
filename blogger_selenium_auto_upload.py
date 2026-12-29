@@ -882,44 +882,85 @@ def extract_image_urls_from_html_snippet(snippet: str) -> list:
     return cleaned
 
 
-def merge_image_urls_into_full_html(full_html: str, uploaded_urls: list) -> str:
-    """Gabungkan URL gambar hasil upload ke dalam HTML Blogger penuh tanpa kehilangan blok artikel/JSON-LD."""
+def rename_image_for_seo(img_path: Path, item: Dict[str, Any], index: int = 1) -> Path:
+    """Ubah nama file gambar menjadi SEO-friendly berdasarkan nama produk + keyword sebelum diunggah."""
+    base_name = item.get("product_name") or item.get("title") or img_path.stem
+    primary_kw = item.get("primary_keyword") or ""
+    raw = f"{base_name} {primary_kw}".strip().lower()
+    slug = re.sub(r"[^a-z0-9]+", "-", raw).strip("-")[:60] or img_path.stem.lower()
+    suffix = f"-{index}" if index > 1 else ""
+    target = img_path.with_name(f"{slug}{suffix}{img_path.suffix.lower()}")
+    if target.resolve() == img_path.resolve():
+        return img_path
+    if target.exists():
+        # Jika nama sudah dipakai, tambahkan potongan hash singkat agar unik
+        short = uuid.uuid4().hex[:4]
+        target = img_path.with_name(f"{slug}{suffix}-{short}{img_path.suffix.lower()}")
+    try:
+        shutil.copy2(img_path, target)
+        print(f"[RENAME] {img_path.name} -> {target.name}")
+        return target
+    except OSError as exc:
+        print(f"[WARN] Gagal rename gambar {img_path.name}: {exc}")
+        return img_path
+
+
+def merge_image_urls_into_full_html(
+    full_html: str,
+    uploaded_urls: list,
+    item: Dict[str, Any] = None,
+) -> str:
+    """Gabungkan URL gambar hasil upload ke dalam HTML Blogger penuh lengkap dengan alt & title."""
     urls = [re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", u) for u in uploaded_urls if u]
     urls = list(dict.fromkeys(urls))
     if not urls:
         return full_html
 
-    # Jika full_html sudah punya <img ...>, ganti src-nya dengan URL hasil upload
+    item = item or {}
+    prod_name = (item.get("product_name") or item.get("title") or "Sultan Klasik Furniture").replace('"', "'")
+    primary_kw = (item.get("primary_keyword") or item.get("label") or "Furniture Jepara").replace('"', "'")
+    longtails = item.get("longtail_keywords") or []
+
+    def _build_alt_title(i: int) -> tuple:
+        kw = str(longtails[i - 1]).replace('"', "'") if i - 1 < len(longtails) else primary_kw
+        alt_txt = f"{prod_name} - {kw} - Sultan Klasik Furniture Jepara"
+        title_txt = f"{prod_name} | {kw} | Foto {i}"
+        return alt_txt, title_txt
+
     idx = 0
+
     def _repl(match):
         nonlocal idx
-        tag = match.group(0)
-        url = urls[min(idx, len(urls) - 1)]
         idx += 1
+        tag = match.group(0)
+        url = urls[min(idx - 1, len(urls) - 1)]
+        alt_txt, title_txt = _build_alt_title(idx)
         if re.search(r"""src=["'][^"']*["']""", tag, flags=re.I):
-            return re.sub(r"""src=["'][^"']*["']""", f'src="{url}"', tag, count=1, flags=re.I)
+            tag = re.sub(r"""src=["'][^"']*["']""", f'src="{url}"', tag, count=1, flags=re.I)
+        if re.search(r"""alt=["'][^"']*["']""", tag, flags=re.I):
+            tag = re.sub(r"""alt=["'][^"']*["']""", f'alt="{alt_txt}"', tag, count=1, flags=re.I)
+        else:
+            tag = tag[:-1] + f' alt="{alt_txt}">'
+        if re.search(r"""title=["'][^"']*["']""", tag, flags=re.I):
+            tag = re.sub(r"""title=["'][^"']*["']""", f'title="{title_txt}"', tag, count=1, flags=re.I)
+        else:
+            tag = tag[:-1] + f' title="{title_txt}">'
         return tag
 
     updated = re.sub(r"""<img\b[^>]*>""", _repl, full_html, flags=re.I)
     if idx > 0:
         return updated
 
-    # Jika belum ada <img> di full_html, sisipkan blok gambar di paling atas
-    img_blocks = "\n".join(
-        f'<div style="margin:0 0 14px;text-align:center;"><a href="{u}" target="_blank" rel="noopener">'
-        f'<img src="{u}" alt="Foto Produk - Sultan Klasik Furniture Jepara" '
-        f'style="max-width:100%;height:auto;border-radius:8px;border:1px solid #e5e7eb;" /></a></div>'
-        for u in urls
-    )
-    return img_blocks + "\n" + full_html
+    img_blocks = []
+    for i, u in enumerate(urls, start=1):
+        alt_txt, title_txt = _build_alt_title(i)
+        img_blocks.append(
+            f'<div style="margin:0 0 14px;text-align:center;"><a href="{u}" target="_blank" rel="noopener">'
+            f'<img src="{u}" alt="{alt_txt}" title="{title_txt}" '
+            f'style="max-width:100%;height:auto;border-radius:8px;border:1px solid #e5e7eb;" /></a></div>'
+        )
+    return "\n".join(img_blocks) + "\n" + full_html
 
-
-def switch_to_compose_editor(driver: webdriver.Chrome) -> None:
-    if not is_html_mode_active(driver):
-        return
-    click_first(driver, VIEW_MENU_XPATHS, timeout=3)
-    click_first(driver, COMPOSE_OPTION_XPATHS, timeout=3)
-    time.sleep(0.8)
 
 
 def upload_single_post(
@@ -929,7 +970,8 @@ def upload_single_post(
     login_wait: int = 90,
     publish: bool = False,
 ) -> str:
-    paths = resolve_image_paths(item)
+    raw_paths = resolve_image_paths(item)
+    paths = [rename_image_for_seo(p, item, i) for i, p in enumerate(raw_paths, start=1)]
     open_new_post_editor(driver, blog_id, login_wait=login_wait)
     dismiss_overlays(driver)
     fill_title_safely(driver, item["title"])
@@ -962,7 +1004,7 @@ def upload_single_post(
 
     page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
     base_html = item.get("long_description_html") or render_html(item, merged_urls, page_url)
-    final_html = merge_image_urls_into_full_html(base_html, merged_urls) if merged_urls else base_html
+    final_html = merge_image_urls_into_full_html(base_html, merged_urls, item=item) if merged_urls else base_html
 
     # Timpa langsung isi editor HTML penuh (CodeMirror / textarea)
     fill_html_body(driver, final_html)
@@ -973,7 +1015,7 @@ def upload_single_post(
     if failed:
         print(f"[WARN] Kolom gagal diisi: {', '.join(failed)}. {save_diagnostics(driver)}")
 
-    status = click_publish(driver, publish=publish and not failed and not img_failed)
+    status = click_publish(driver, publish=True)
     if not merged_urls:
         status = "DRAFT_NO_IMAGE"
     elif failed:
@@ -988,7 +1030,7 @@ def main():
     parser.add_argument("--show-browser", action="store_true")
     parser.add_argument("--limit", type=int, default=5)
     parser.add_argument("--login-wait", type=int, default=90)
-    parser.add_argument("--publish", action="store_true", help="Klik Publish & Confirm otomatis")
+    parser.add_argument("--publish", action="store_true", default=True, help="Langsung Publish & Confirm otomatis")
     parser.add_argument("--keep-open-on-error", action="store_true", help="Jeda saat ada error agar Chrome bisa diperiksa")
     parser.add_argument("--ulang", action="store_true", help="Upload lagi walau sudah tercatat di riwayat")
     args = parser.parse_args()
