@@ -575,8 +575,47 @@ def _finish_upload_select_and_oke(driver: webdriver.Chrome, switched_iframe: boo
     handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=12, wait_first=2.5)
 
 
-def _switch_to_add_images_frame(driver: webdriver.Chrome, timeout: float = 15.0) -> bool:
-    """Cari dan masuk ke iframe dialog 'Add Images' milik Blogger."""
+def is_google_picker_open(driver: webdriver.Chrome) -> bool:
+    """Deteksi apakah modal Google Picker (docs.google.com/picker) sedang terbuka."""
+    try:
+        driver.switch_to.default_content()
+        for fr in driver.find_elements(By.TAG_NAME, "iframe"):
+            src = (fr.get_attribute("src") or "").lower()
+            if "docs.google.com/picker" in src and fr.is_displayed():
+                return True
+        # Cek tombol Close di modal picker
+        close_btns = driver.find_elements(
+            By.XPATH,
+            "//button[@aria-label='Close' or @aria-label='Tutup'] | //div[@role='dialog']//button[contains(@aria-label,'Close')]",
+        )
+        return any(b.is_displayed() for b in close_btns)
+    except WebDriverException:
+        return False
+
+
+def close_google_picker_safely(driver: webdriver.Chrome) -> None:
+    """Tutup Google Picker jika terbuka agar tidak memblokir editor Blogger."""
+    try:
+        driver.switch_to.default_content()
+        # Coba klik tombol Close di luar iframe picker
+        for b in driver.find_elements(By.XPATH, "//button[@aria-label='Close' or @aria-label='Tutup']"):
+            if b.is_displayed() and b.is_enabled():
+                try:
+                    ActionChains(driver).move_to_element(b).pause(0.1).click().perform()
+                    time.sleep(0.5)
+                    if not is_google_picker_open(driver):
+                        return
+                except WebDriverException:
+                    pass
+        # Fallback ESC
+        ActionChains(driver).send_keys(Keys.ESCAPE).perform()
+        time.sleep(0.5)
+    except WebDriverException:
+        pass
+
+
+def _switch_to_add_images_frame(driver: webdriver.Chrome, timeout: float = 12.0) -> bool:
+    """Cari iframe upload yang punya input[type='file']; abaikan Google Picker kosong."""
     deadline = time.time() + timeout
     while time.time() < deadline:
         driver.switch_to.default_content()
@@ -586,33 +625,27 @@ def _switch_to_add_images_frame(driver: webdriver.Chrome, timeout: float = 15.0)
                 if not fr.is_displayed():
                     continue
                 src = (fr.get_attribute("src") or "").lower()
-                title = (fr.get_attribute("title") or "").lower()
                 driver.switch_to.frame(fr)
-                has_input = len(driver.find_elements(By.CSS_SELECTOR, "input[type='file']")) > 0
-                has_browse = len(driver.find_elements(By.XPATH, "//*[contains(text(),'Add Images') or contains(text(),'Browse') or contains(text(),'drag photos')]")) > 0
-                if has_input or has_browse or "picker" in src or "upload" in src or "images" in title:
+                if driver.find_elements(By.CSS_SELECTOR, "input[type='file']"):
                     return True
-                # Cek nested iframe 1 level
                 for sub in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
                     try:
                         if not sub.is_displayed():
                             continue
                         driver.switch_to.frame(sub)
-                        if driver.find_elements(By.CSS_SELECTOR, "input[type='file']") or driver.find_elements(
-                            By.XPATH, "//*[contains(text(),'Browse') or contains(text(),'drag photos')]"
-                        ):
+                        if driver.find_elements(By.CSS_SELECTOR, "input[type='file']"):
                             return True
                         driver.switch_to.parent_frame()
                     except WebDriverException:
                         pass
                 driver.switch_to.default_content()
+                if "docs.google.com/picker" in src:
+                    continue
             except WebDriverException:
                 driver.switch_to.default_content()
         time.sleep(0.3)
     driver.switch_to.default_content()
     return False
-
-
 def _wait_for_uploaded_image_url(driver: webdriver.Chrome, before: set, timeout: int = 90) -> str:
     deadline = time.time() + timeout
     while time.time() < deadline:
@@ -663,7 +696,12 @@ def upload_image(driver: webdriver.Chrome, path: Path) -> str:
                     js_click(driver, option)
             time.sleep(1.2)
 
-            switched_iframe = _switch_to_add_images_frame(driver, timeout=15)
+            switched_iframe = _switch_to_add_images_frame(driver, timeout=10)
+            if not switched_iframe and is_google_picker_open(driver):
+                print(f"      [PICKER] Google Picker terbuka tanpa input file untuk {path.name}; tutup & coba ulang...")
+                close_google_picker_safely(driver)
+                time.sleep(0.6)
+                continue
             file_input = None
             if switched_iframe:
                 inputs = driver.find_elements(By.CSS_SELECTOR, "input[type='file']")
@@ -908,7 +946,9 @@ def upload_single_post(
             print(f"[IMG] {path.name} OK -> {uploaded_url}")
         except (WebDriverException, RuntimeError) as e:
             reason = (getattr(e, "msg", None) or str(e) or type(e).__name__).splitlines()[0]
-            raise SessionError(f"Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
+            print(f"[WARN] Upload {path.name} gagal ({reason}); lanjut isi HTML & Label sebagai draft.")
+            close_google_picker_safely(driver)
+            break
 
     # 2. Alihkan ke HTML, Ctrl+A -> Cut isi editor (termasuk tag gambar hasil upload), lalu edit & timpa bersamaan
     if not switch_to_html_editor(driver):
@@ -918,7 +958,7 @@ def upload_single_post(
     cut_urls = extract_image_urls_from_html_snippet(cut_snippet)
     merged_urls = list(dict.fromkeys([u for u in (*urls, *cut_urls) if u]))
     if paths and not merged_urls:
-        raise SessionError(f'Tidak ada URL gambar terupload untuk {item["sku"]}. {save_diagnostics(driver)}')
+        print(f"[WARN] Tidak ada URL gambar terupload untuk {item['sku']}; HTML tetap di-cut & ditimpa.")
 
     page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
     base_html = item.get("long_description_html") or render_html(item, merged_urls, page_url)
