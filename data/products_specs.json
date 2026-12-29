@@ -666,6 +666,55 @@
     }
   },
   {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-50-6-476C",
+    "spec_version": 2,
+    "filename": "suar-slab-furniture-supplier-50-6-476c",
+    "image": "images/suar-slab-furniture-supplier-50-6-476c.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-50-6-476c.webp"
+    ],
+    "description": "Papan kayu utuh dengan serat alami yang menonjol dan tepi kasar, menampilkan warna cokelat tua hingga krem. Desainnya minimalis namun elegan, cocok untuk meja atau rak dinding.",
+    "category": "papan meja",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
+      "highlights": [
+        "Serat kayu alami terlihat jelas",
+        "Tepi papan tidak dipotong rata",
+        "Warna cokelat hangat dan kontras",
+        "Bentuk vertikal yang tinggi"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-51",
+    "spec_version": 2,
+    "filename": "suar-slab-furniture-supplier-51",
+    "image": "images/suar-slab-furniture-supplier-51.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-51.webp",
+      "images/suar-slab-furniture-supplier-51-2.webp",
+      "images/suar-slab-furniture-supplier-51-3.webp",
+      "images/suar-slab-furniture-supplier-51-4.webp",
+      "images/suar-slab-furniture-supplier-51-5.webp",
+      "images/suar-slab-furniture-supplier-51-6.webp"
+    ],
+    "description": "",
+    "category": "papan meja",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
+      "highlights": [
+        "Serat kayu melengkung alami",
+        "Permukaan halus mengkilap",
+        "Tepi lurus presisi tinggi",
+        "Warna cokelat hangat natural"
+      ]
+    }
+  },
+  {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-51-2-7CD8",
     "filename": "suar-slab-furniture-supplier-51-2-7cd8",
     "image": "images/suar-slab-furniture-supplier-51-2-7cd8.webp",
