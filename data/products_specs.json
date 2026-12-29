@@ -2460,5 +2460,128 @@
         "Contemporary Style"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-73",
+    "filename": "suar-slab-furniture-supplier-73",
+    "image": "images/suar-slab-furniture-supplier-73.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-73.webp",
+      "images/suar-slab-furniture-supplier-73-2.webp",
+      "images/suar-slab-furniture-supplier-73-3.webp",
+      "images/suar-slab-furniture-supplier-73-4.webp",
+      "images/suar-slab-furniture-supplier-73-5.webp",
+      "images/suar-slab-furniture-supplier-73-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Suar-Slab Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#735343",
+      "finishing": "Rasik",
+      "style": "Modern",
+      "dimensions_est": "100 x 200 x 150 cm",
+      "highlights": [
+        "Kualitas Suar-Slab",
+        "Pesanan Sesuai",
+        "Harga Terjangkau",
+        "Konsultan Furniture"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-74",
+    "filename": "suar-slab-furniture-supplier-74",
+    "image": "images/suar-slab-furniture-supplier-74.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-74.webp",
+      "images/suar-slab-furniture-supplier-74-2.webp",
+      "images/suar-slab-furniture-supplier-74-3.webp",
+      "images/suar-slab-furniture-supplier-74-4.webp",
+      "images/suar-slab-furniture-supplier-74-5.webp",
+      "images/suar-slab-furniture-supplier-74-6.webp"
+    ],
+    "title": "Suar Slab Furniture Supplier",
+    "description": "Foto ini menunjukkan suar slab dari kayu, yang dapat digunakan sebagai meja makan, tempat tidur, atau sebagian dari meja kopi. Suar slab ini memiliki warna yang sangat menarik, dengan teks yang menyatakan bahwa produk ini dapat dijual dengan harga yang sangat terjangkau. Foto ini juga menunjukkan kontak dari pemasaran, yang dapat menjadi referensi bagi pengunjung yang ingin menghubungi dengan pemasaran ini.",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "#FFD700",
+      "finishing": "Suar Slab",
+      "style": "Suar Slab",
+      "dimensions_est": "100 x 200 cm",
+      "highlights": [
+        "Foto ini menunjukkan suar slab dari kayu, yang dapat digunakan sebagai meja makan, tempat tidur, atau sebagian dari meja kopi. Suar slab ini memiliki warna yang sangat menarik, dengan teks yang menyatakan bahwa produk ini dapat dijual dengan harga yang sangat terjangkau. Foto ini juga menunjukkan kontak dari pemasaran, yang dapat menjadi referensi bagi pengunjung yang ingin menghubungi dengan pemasaran ini."
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-75",
+    "filename": "suar-slab-furniture-supplier-75",
+    "image": "images/suar-slab-furniture-supplier-75.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-75.webp",
+      "images/suar-slab-furniture-supplier-75-2.webp",
+      "images/suar-slab-furniture-supplier-75-3.webp",
+      "images/suar-slab-furniture-supplier-75-4.webp",
+      "images/suar-slab-furniture-supplier-75-5.webp",
+      "images/suar-slab-furniture-supplier-75-6.webp"
+    ],
+    "title": "Sua Furniture",
+    "description": "Sua Furniture, Supplier Furniture, 0813375555, 0813375555",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC0C0",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "120 x 120 cm",
+      "highlights": [
+        "Kayu Suar",
+        "Slab",
+        "Meja Kopi"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-76",
+    "filename": "suar-slab-furniture-supplier-76",
+    "image": "images/suar-slab-furniture-supplier-76.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-76.webp",
+      "images/suar-slab-furniture-supplier-76-2.webp",
+      "images/suar-slab-furniture-supplier-76-3.webp",
+      "images/suar-slab-furniture-supplier-76-4.webp",
+      "images/suar-slab-furniture-supplier-76-5.webp",
+      "images/suar-slab-furniture-supplier-76-6.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sukan Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC107",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "120 x 150 cm",
+      "highlights": [
+        "Kayu Slab Furniture Supplier",
+        "Hanya Rp 250.000",
+        "Hubungi 081-1333-5555"
+      ]
+    }
   }
 ]
