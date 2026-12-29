@@ -132,6 +132,7 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-40",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-40",
     "image": "images/suar-slab-furniture-supplier-40.webp",
     "images": [
@@ -142,27 +143,23 @@
       "images/suar-slab-furniture-supplier-40-5.webp",
       "images/suar-slab-furniture-supplier-40-6.webp"
     ],
-    "title": "Furniture Supplier",
-    "description": "Sulian Furniture, 0813666666, 0813666666",
+    "description": "Meja ini menampilkan papan kayu utuh dengan serat alami yang mengalir dan tepi kasar khas slab. Permukaannya berwarna cokelat hangat dengan variasi tekstur yang menonjolkan keaslian material.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
       "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "#FFC0C0",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "2-4 meter panjang",
+      "style": "Slab",
       "highlights": [
-        "Kayu Suar Slab",
-        "Kualitas Terbaik",
-        "Harga Terjangkau"
+        "Serat kayu alami yang jelas terlihat",
+        "Tepi kasar tanpa pemotongan presisi",
+        "Warna cokelat hangat dengan gradasi",
+        "Desain minimalis modern"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-41",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-41",
     "image": "images/suar-slab-furniture-supplier-41.webp",
     "images": [
@@ -173,23 +170,17 @@
       "images/suar-slab-furniture-supplier-41-5.webp",
       "images/suar-slab-furniture-supplier-41-6.webp"
     ],
-    "title": "Furniture Supplier",
-    "description": "Sulan Furniture",
+    "description": "Papan kayu utuh dengan serat alami yang menonjol, menampilkan warna cokelat hangat dan tekstur kasar di tepi. Bentuknya tidak simetris, memberikan kesan organik dan artistik.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
       "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "#FFD700",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "120 x 400 cm",
+      "style": "Slab",
       "highlights": [
-        "Kayu Slab",
-        "Modern Design",
-        "Durabilitas Tinggi",
-        "Harga Murah"
+        "Serat kayu terlihat jelas",
+        "Tepi kasar alami",
+        "Warna cokelat hangat",
+        "Bentuk asimetris"
       ]
     }
   },
