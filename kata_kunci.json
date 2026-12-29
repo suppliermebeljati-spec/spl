@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "brand": "Sultan Klasik Furniture",
+    "location_focus": [
+      "Jepara",
+      "Jawa Tengah",
+      "Indonesia",
+      "Jakarta",
+      "Surabaya",
+      "Bandung",
+      "Bali"
+    ],
+    "updated_at": "2026-12-29",
+    "strategy": "Kombinasi head keyword populer + mid-tail komersial + long-tail low-competition + LSI semantik"
+  },
+  "global_modifiers": {
+    "transactional": [
+      "jual",
+      "harga",
+      "pesan custom",
+      "pengrajin",
+      "produsen",
+      "supplier",
+      "grosir",
+      "katalog"
+    ],
+    "quality_trust": [
+      "kayu solid tanpa sambungan",
+      "kayu oven kering",
+      "asli jepara",
+      "kualitas ekspor",
+      "custom ukuran",
+      "langsung pengrajin"
+    ],
+    "low_competition_angles": [
+      "custom ukuran ruang",
+      "langsung dari workshop jepara",
+      "pre order desain sendiri",
+      "finishing natural doff",
+      "pengiriman seluruh indonesia"
+    ]
+  },
+  "categories": {
+    "papan meja": {
+      "popular": [
+        "papan meja kayu trembesi",
+        "top table kayu suar",
+        "daun meja kayu solid",
+        "papan meja suar slab",
+        "top table trembesi jepara",
+        "meja slab kayu utuh"
+      ],
+      "low_competition": [
+        "papan meja kayu trembesi utuh tanpa sambungan",
+        "top table kayu suar live edge custom ukuran",
+        "daun meja kayu meh tebal 8 cm jepara",
+        "papan meja kayu trembesi 3 meter solid",
+        "harga top table suar slab langsung pengrajin jepara",
+        "papan meja bar kayu trembesi tepi alami"
+      ],
+      "lsi": [
+        "kayu suar",
+        "kayu meh",
+        "live edge",
+        "slab wood",
+        "top table",
+        "daun meja",
+        "serat alami"
+      ],
+      "faq": [
+        {
+          "q": "Berapa ketebalan standar papan meja kayu trembesi (suar)?",
+          "a": "Ketebalan papan meja solid umumnya 6 cm hingga 10 cm dan dapat disesuaikan dengan panjang meja agar tetap kokoh serta proporsional."
+        },
+        {
+          "q": "Apakah ukuran dan bentuk tepi papan meja bisa dipesan custom?",
+          "a": "Bisa. Anda dapat memilih tepi alami (live edge) maupun potongan lurus rata dengan panjang, lebar, serta warna finishing sesuai ruangan."
+        }
+      ]
+    },
+    "pintu": {
+      "popular": [
+        "pintu kayu jati",
+        "pintu utama rumah mewah",
+        "pintu ukir jepara",
+        "pintu kupu tarung jati",
+        "pintu kamar kayu jati",
+        "kusen pintu jati jepara"
+      ],
+      "low_competition": [
+        "pintu utama kupu tarung kayu jati ukir klasik jepara",
+        "harga pintu kayu jati solid perhutani komplit kusen",
+        "daun pintu rumah minimalis mewah kayu jati tua",
+        "pintu gebyok ukiran jepara kayu jati asli",
+        "pesan pintu kayu jati custom ukuran rumah",
+        "pintu kamar kayu mahoni oven cat duco putih"
+      ],
+      "lsi": [
+        "daun pintu",
+        "kusen pintu",
+        "kupu tarung",
+        "ukiran jepara",
+        "pintu utama",
+        "kayu solid"
+      ],
+      "faq": [
+        {
+          "q": "Apakah pemesanan pintu sudah termasuk kusen dan finishing?",
+          "a": "Pemesanan dapat disesuaikan kebutuhan, mulai dari daun pintu saja hingga paket lengkap kusen dan finishing natural, salak brown, atau cat duco."
+        },
+        {
+          "q": "Berapa lama estimasi produksi pintu kayu jati custom?",
+          "a": "Estimasi pengerjaan pre-order berkisar 60 hingga 90 hari tergantung tingkat detail ukiran, dimensi kusen, dan jenis finishing."
+        }
+      ]
+    },
+    "meja makan": {
+      "popular": [
+        "meja makan kayu jati",
+        "set meja makan 6 kursi",
+        "meja makan trembesi solid",
+        "meja makan minimalis jepara",
+        "meja makan kayu suar",
+        "meja makan mewah klasik"
+      ],
+      "low_competition": [
+        "set meja makan kayu trembesi utuh tanpa sambungan 6 kursi",
+        "harga meja makan kayu jati solid jepara langsung pengrajin",
+        "meja makan kayu suar tebal untuk ruang makan mewah",
+        "set meja makan klasik ukir jepara custom warna",
+        "meja makan cafe resto kayu trembesi solid jepara"
+      ],
+      "lsi": [
+        "dining table",
+        "set kursi makan",
+        "ruang makan",
+        "kayu solid",
+        "meja resto",
+        "meja meeting"
+      ],
+      "faq": [
+        {
+          "q": "Bisakah memesan meja makan dengan jumlah kursi custom?",
+          "a": "Bisa. Tersedia konfigurasi 4, 6, 8, hingga 12 kursi dengan ukuran daun meja yang disesuaikan luas ruang makan Anda."
+        }
+      ]
+    },
+    "kursi makan": {
+      "popular": [
+        "kursi makan kayu jati",
+        "kursi makan minimalis jepara",
+        "kursi makan klasik ukir",
+        "kursi cafe kayu jati",
+        "kursi makan ropan jati"
+      ],
+      "low_competition": [
+        "kursi makan kayu jati solid sandaran nyaman jepara",
+        "kursi makan klasik eropa kayu mahoni jok busa",
+        "harga kursi makan kayu jati satuan langsung pengrajin",
+        "kursi makan minimalis modern untuk resto dan rumah"
+      ],
+      "lsi": [
+        "dining chair",
+        "kursi kayu",
+        "jok busa",
+        "sandaran ergonomis",
+        "konstruksi mortise tenon"
+      ],
+      "faq": [
+        {
+          "q": "Apakah warna kain jok dan finishing kursi makan bisa dipilih?",
+          "a": "Bisa. Anda bebas memilih warna kayu finishing serta jenis kain atau kulit sintetis dudukan sesuai konsep interior."
+        }
+      ]
+    },
+    "wall panel": {
+      "popular": [
+        "wall panel kayu jati",
+        "panel dinding kayu",
+        "wall moulding kayu",
+        "backdrop tv kayu jati",
+        "dekorasi dinding kayu jepara"
+      ],
+      "low_competition": [
+        "wall panel kayu jati solid 3d custom ukuran dinding",
+        "panel dinding kayu ukir klasik jepara untuk ruang tamu",
+        "harga wall panel kayu mahoni cat duco mewah",
+        "backdrop dinding kayu jati minimalis modern jepara"
+      ],
+      "lsi": [
+        "panel dinding",
+        "wall cladding",
+        "backdrop ruang tamu",
+        "interior kayu",
+        "aksen dinding"
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana sistem pengukuran untuk pemesanan wall panel kayu?",
+          "a": "Cukup kirimkan ukuran lebar dan tinggi bidang dinding beserta foto lokasi, tim kami akan menyesuaikan modul panel agar rapi saat dipasang."
+        }
+      ]
+    },
+    "bufet": {
+      "popular": [
+        "bufet tv kayu jati",
+        "bufet minimalis jepara",
+        "credenza kayu jati",
+        "bufet klasik ukir",
+        "meja tv kayu solid"
+      ],
+      "low_competition": [
+        "bufet tv kayu jati panjang 2 meter ukir minimalis jepara",
+        "credenza sideboard kayu jati solid ruang tamu",
+        "harga bufet klasik mewah kayu jati langsung pengrajin",
+        "bufet hias ruang makan kayu jati pintu kaca"
+      ],
+      "lsi": [
+        "sideboard",
+        "credenza",
+        "meja tv",
+        "kabinet ruang tamu",
+        "rak penyimpanan"
+      ],
+      "faq": [
+        {
+          "q": "Apakah bagian dalam bufet bisa ditambah sekat laci atau lubang kabel TV?",
+          "a": "Bisa. Tata letak rak, laci, serta jalur kabel perangkat elektronik dapat disesuaikan sebelum produksi."
+        }
+      ]
+    },
+    "lemari": {
+      "popular": [
+        "lemari pakaian kayu jati",
+        "lemari jati 3 pintu",
+        "lemari pakaian minimalis jepara",
+        "lemari hias kayu jati",
+        "almari pakaian klasik"
+      ],
+      "low_competition": [
+        "lemari pakaian kayu jati solid 3 pintu custom sekat",
+        "almari baju klasik ukir jepara kayu jati tua",
+        "lemari pakaian pintu sliding kayu jati minimalis",
+        "lemari hias pajangan ruang tamu kayu jati jepara"
+      ],
+      "lsi": [
+        "almari pakaian",
+        "wardrobe",
+        "lemari baju",
+        "lemari pajangan",
+        "konstruksi knockdown"
+      ],
+      "faq": [
+        {
+          "q": "Apakah lemari berukuran besar dibuat sistem knockdown?",
+          "a": "Untuk ukuran besar atau akses tangga/pintu tertentu, lemari dapat dibuat sistem knockdown agar mudah dirakit di lokasi."
+        }
+      ]
+    },
+    "meja kopi": {
+      "popular": [
+        "meja kopi kayu jati",
+        "coffee table trembesi",
+        "meja tamu kayu solid",
+        "meja kopi minimalis jepara",
+        "meja tamu kayu suar"
+      ],
+      "low_competition": [
+        "coffee table kayu trembesi suar tepi alami ruang tamu",
+        "meja kopi kayu jati solid minimalis modern jepara",
+        "meja tamu bulat kayu suar solid custom ukuran",
+        "harga meja kopi kayu jati jepara langsung workshop"
+      ],
+      "lsi": [
+        "coffee table",
+        "meja tamu",
+        "meja sudut",
+        "side table",
+        "ruang keluarga"
+      ],
+      "faq": [
+        {
+          "q": "Berapa tinggi standar meja kopi agar nyaman dengan sofa?",
+          "a": "Tinggi standar meja kopi berkisar 40 cm hingga 45 cm agar sejajar dengan dudukan sofa ruang tamu."
+        }
+      ]
+    },
+    "tempat tidur": {
+      "popular": [
+        "tempat tidur kayu jati",
+        "dipan kayu jati jepara",
+        "ranjang tidur minimalis jati",
+        "tempat tidur klasik mewah",
+        "dipan ukir jepara"
+      ],
+      "low_competition": [
+        "dipan tempat tidur kayu jati solid ukuran 180x200 jepara",
+        "tempat tidur klasik eropa kayu mahoni duco mewah",
+        "ranjang kayu jati laci bawah minimalis modern",
+        "harga dipan ukir jepara kayu jati langsung pengrajin"
+      ],
+      "lsi": [
+        "dipan",
+        "ranjang tidur",
+        "divan kayu",
+        "kamar tidur utama",
+        "king size 180x200"
+      ],
+      "faq": [
+        {
+          "q": "Ukuran kasur apa saja yang tersedia untuk tempat tidur?",
+          "a": "Tersedia ukuran standar 120x200, 160x200 (Queen), 180x200 (King), 200x200 (Extra King), maupun ukuran khusus."
+        }
+      ]
+    },
+    "furniture": {
+      "popular": [
+        "furniture jepara",
+        "mebel kayu jati jepara",
+        "furniture klasik mewah",
+        "custom furniture kayu solid",
+        "supplier mebel jepara"
+      ],
+      "low_competition": [
+        "jasa pembuatan furniture custom kayu jati solid jepara",
+        "produsen mebel klasik jepara untuk rumah dan hotel",
+        "supplier furniture kayu trembesi dan jati terpercaya",
+        "katalog mebel jepara terbaru langsung dari pengrajin"
+      ],
+      "lsi": [
+        "mebel jepara",
+        "kayu solid",
+        "interior rumah",
+        "custom mebel",
+        "workshop jepara"
+      ],
+      "faq": [
+        {
+          "q": "Apakah menerima pesanan furniture custom berdasarkan gambar desain sendiri?",
+          "a": "Ya, kirimkan foto referensi, sketsa, atau ukuran ruangan Anda untuk kami buatkan penawaran harga dan estimasi waktu produksi."
+        }
+      ]
+    }
+  }
+}

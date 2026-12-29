@@ -415,6 +415,62 @@ def in_frames(driver: webdriver.Chrome, action, depth: int = 0):
     return None
 
 
+def dom_or_codemirror_image_urls(driver: webdriver.Chrome) -> list:
+    return driver.execute_script(
+        """
+        const urls = new Set();
+        const cm = [...document.querySelectorAll('.CodeMirror')].find(e => e.getClientRects().length);
+        if (cm) {
+            const doc = new DOMParser().parseFromString(cm.CodeMirror.getValue(), 'text/html');
+            for (const i of doc.querySelectorAll('img')) {
+                const s = i.getAttribute('src') || '';
+                if (s.startsWith('http')) urls.add(s);
+            }
+        }
+        for (const f of document.querySelectorAll('iframe')) {
+            try {
+                const idoc = f.contentDocument;
+                if (!idoc) continue;
+                for (const i of idoc.querySelectorAll('img')) {
+                    const s = i.getAttribute('src') || '';
+                    if (s.includes('googleusercontent.com') || s.includes('bp.blogspot.com')) urls.add(s);
+                }
+            } catch (e) {}
+        }
+        return [...urls];
+        """
+    )
+
+
+def upload_image_from_compose_or_html(driver: webdriver.Chrome, path: Path) -> str:
+    before = set(dom_or_codemirror_image_urls(driver))
+    button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=10)
+    if button is None:
+        raise RuntimeError("Tombol Insert image tidak ditemukan.")
+    button.click()
+    option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=8)
+    if option is None:
+        raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
+    option.click()
+
+    def send_file(d):
+        inputs = d.find_elements(By.CSS_SELECTOR, "input[type='file']")
+        if inputs:
+            inputs[-1].send_keys(str(path))
+            return True
+
+    WebDriverWait(driver, 30).until(lambda d: in_frames(d, send_file))
+
+    deadline = time.time() + 90
+    while time.time() < deadline:
+        new = [u for u in dom_or_codemirror_image_urls(driver) if u not in before]
+        if new:
+            return re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
+        in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
+        time.sleep(1)
+    raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
+
+
 def upload_image(driver: webdriver.Chrome, path: Path) -> str:
     """Upload satu gambar dan kembalikan URL Blogger-nya."""
     before = set(editor_image_urls(driver))
@@ -465,7 +521,7 @@ def fill_labels_and_slug(driver: webdriver.Chrome, item: Dict[str, Any]) -> list
     """Kembalikan daftar kolom yang gagal diisi."""
     failed = []
     fields = (
-        ("Label", item["label"], LABEL_SELECTORS, ("Labels", "Label"), ()),
+        ("Label", ", ".join(item.get("labels") or [item["label"]]), LABEL_SELECTORS, ("Labels", "Label"), ()),
         ("Permalink", item["slug"], PERMALINK_SELECTORS, ("Permalink", "Tautan permanen"), PERMALINK_RADIO_XPATHS),
     )
     for name, value, selectors, sections, before_input in fields:

@@ -8,7 +8,7 @@ load_dotenv(BASE_DIR / ".env", override=False)
 BRAND_NAME = "Sultan Klasik Furniture"
 SITE_URL = "https://www.furnituresultan.com"
 BLOG_ID = os.getenv("BLOG_ID", "").strip()
-PRICE_MULTIPLIER = 8  # Harga prediksi dikalikan 8
+PRICE_MULTIPLIER = float(os.getenv("PRICE_MULTIPLIER", "1"))
 
 MASTER_PROFILES = {
     "sultan": Path(r"D:\furniture\Sultan Furniture\chrome_bot_profile_sultan"),
@@ -21,6 +21,8 @@ TEMP_PROFILE_ROOT = Path(r"C:\Temp\skf_chrome_runs")
 LOCK_FILE = BASE_DIR / "upload.lock"
 
 SPECS_JSON_PATH = BASE_DIR / "data" / "products_specs.json"
+HARGA_JSON_PATH = BASE_DIR / "harga.json"
+KATA_KUNCI_JSON_PATH = BASE_DIR / "kata_kunci.json"
 PLAN_JSON_PATH = BASE_DIR / "products_plan_local.json"
 IMAGES_DIR = BASE_DIR / "images"
 

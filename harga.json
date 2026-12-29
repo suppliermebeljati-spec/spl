@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "brand": "Sultan Klasik Furniture",
+    "currency": "IDR",
+    "updated_at": "2026-12-29",
+    "source_notes": "Riset pasar furnitur Jepara 2026 (Tokopedia, Shopee, Blibli, Lazada, katalog pengrajin Jepara) + margin custom solid wood",
+    "default_multiplier": 1,
+    "allow_custom_override": true,
+    "rounding_step_idr": 100000
+  },
+  "style_multipliers": {
+    "minimalis": 1.0,
+    "retro": 1.05,
+    "scandinavian": 1.08,
+    "modern": 1.1,
+    "klasik": 1.2,
+    "eropa": 1.25,
+    "ukir": 1.28,
+    "gebyok": 1.35,
+    "slab": 1.25,
+    "live edge": 1.25,
+    "luxury": 1.35,
+    "royal": 1.4
+  },
+  "size_tier_multipliers": {
+    "compact": 0.85,
+    "standard": 1.0,
+    "large": 1.35,
+    "jumbo": 1.75
+  },
+  "categories": {
+    "papan meja": {
+      "label": "Papan Meja",
+      "market_reference_idr": {
+        "min": 1600000,
+        "avg": 4500000,
+        "max": 18000000
+      },
+      "materials": {
+        "Kayu Trembesi / Suar (Meh)": {
+          "min_idr": 3800000,
+          "max_idr": 18500000,
+          "price_per_meter_est": 4200000
+        },
+        "Kayu Jati Solid": {
+          "min_idr": 4500000,
+          "max_idr": 22000000,
+          "price_per_meter_est": 5000000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 3200000,
+          "max_idr": 14000000,
+          "price_per_meter_est": 3500000
+        }
+      },
+      "default_range_idr": [
+        3800000,
+        18500000
+      ]
+    },
+    "pintu": {
+      "label": "Pintu",
+      "market_reference_idr": {
+        "min": 2200000,
+        "avg": 6500000,
+        "max": 26500000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 3500000,
+          "max_idr": 26500000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 2500000,
+          "max_idr": 16500000
+        },
+        "Kayu Trembesi / Suar (Meh)": {
+          "min_idr": 3200000,
+          "max_idr": 19000000
+        }
+      },
+      "default_range_idr": [
+        3000000,
+        24000000
+      ]
+    },
+    "meja makan": {
+      "label": "Meja Makan",
+      "market_reference_idr": {
+        "min": 2400000,
+        "avg": 5800000,
+        "max": 18000000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 3500000,
+          "max_idr": 16500000
+        },
+        "Kayu Trembesi / Suar (Meh)": {
+          "min_idr": 3800000,
+          "max_idr": 18000000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 2800000,
+          "max_idr": 12500000
+        }
+      },
+      "default_range_idr": [
+        3200000,
+        17500000
+      ]
+    },
+    "kursi makan": {
+      "label": "Kursi Makan",
+      "market_reference_idr": {
+        "min": 850000,
+        "avg": 1450000,
+        "max": 3200000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 950000,
+          "max_idr": 3200000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 850000,
+          "max_idr": 2600000
+        }
+      },
+      "default_range_idr": [
+        900000,
+        3000000
+      ]
+    },
+    "wall panel": {
+      "label": "Wall Panel",
+      "market_reference_idr": {
+        "min": 1200000,
+        "avg": 2600000,
+        "max": 8500000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 1800000,
+          "max_idr": 8500000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 1400000,
+          "max_idr": 6800000
+        }
+      },
+      "default_range_idr": [
+        1500000,
+        8000000
+      ]
+    },
+    "bufet": {
+      "label": "Bufet",
+      "market_reference_idr": {
+        "min": 1600000,
+        "avg": 3200000,
+        "max": 9500000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 2400000,
+          "max_idr": 9500000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 2000000,
+          "max_idr": 7800000
+        }
+      },
+      "default_range_idr": [
+        2100000,
+        9000000
+      ]
+    },
+    "lemari": {
+      "label": "Lemari",
+      "market_reference_idr": {
+        "min": 2200000,
+        "avg": 4800000,
+        "max": 15000000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 3500000,
+          "max_idr": 15000000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 2900000,
+          "max_idr": 12000000
+        }
+      },
+      "default_range_idr": [
+        3200000,
+        14500000
+      ]
+    },
+    "meja kopi": {
+      "label": "Meja Kopi",
+      "market_reference_idr": {
+        "min": 1100000,
+        "avg": 2350000,
+        "max": 6500000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 1500000,
+          "max_idr": 5800000
+        },
+        "Kayu Trembesi / Suar (Meh)": {
+          "min_idr": 1800000,
+          "max_idr": 6500000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 1300000,
+          "max_idr": 4800000
+        }
+      },
+      "default_range_idr": [
+        1400000,
+        6200000
+      ]
+    },
+    "tempat tidur": {
+      "label": "Tempat Tidur",
+      "market_reference_idr": {
+        "min": 2500000,
+        "avg": 4800000,
+        "max": 17850000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 3600000,
+          "max_idr": 17850000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 3000000,
+          "max_idr": 14000000
+        }
+      },
+      "default_range_idr": [
+        3200000,
+        16500000
+      ]
+    },
+    "furniture": {
+      "label": "Produk Furniture",
+      "market_reference_idr": {
+        "min": 1800000,
+        "avg": 4200000,
+        "max": 12000000
+      },
+      "materials": {
+        "Kayu Jati Solid": {
+          "min_idr": 2200000,
+          "max_idr": 12000000
+        },
+        "Kayu Mahoni Oven": {
+          "min_idr": 1900000,
+          "max_idr": 9500000
+        },
+        "Kayu Trembesi / Suar (Meh)": {
+          "min_idr": 2400000,
+          "max_idr": 13000000
+        }
+      },
+      "default_range_idr": [
+        2000000,
+        12000000
+      ]
+    }
+  },
+  "product_overrides": {
+    "CONTOH-KODE-PRODUK": {
+      "price_idr": 12500000,
+      "note": "Contoh override manual per kode produk (hapus atau ganti sesuai kebutuhan)"
+    }
+  }
+}
