@@ -50,7 +50,6 @@ TITLE_SELECTORS = [
 ]
 
 HISTORY_PATH = LOCK_FILE.parent / "upload_history.json"
-# Tidak peka huruf besar/kecil; hanya teks pendek agar judul postingan tidak ikut cocok.
 FIND_NEW_POST_JS = r"""
 const re = /(new post|create (a )?(new )?post|postingan baru|buat (sebuah )?(postingan|entri)|entri baru)/i;
 return [...document.querySelectorAll('button, [role="button"], a')].find(e => {
@@ -71,6 +70,12 @@ HTML_OPTION_XPATHS = [
     "//div[@role='button' and contains(., 'HTML')]",
     "//span[normalize-space()='HTML']/ancestor::*[@role='button' or self::button][1]",
     "//li[contains(., 'HTML')]//*[self::button or self::a or @role='menuitem'][1]",
+]
+COMPOSE_OPTION_XPATHS = [
+    "//button[contains(., 'Compose') or contains(., 'Tampilan menulis') or contains(., 'Tulis')]",
+    "//div[@role='button' and (contains(., 'Compose') or contains(., 'Tampilan menulis') or contains(., 'Tulis'))]",
+    "//span[normalize-space()='Compose view' or normalize-space()='Tampilan menulis']/ancestor::*[@role='button' or self::button][1]",
+    "//li[contains(., 'Compose') or contains(., 'Tampilan menulis')]//*[self::button or self::a or @role='menuitem'][1]",
 ]
 IMAGE_BUTTON_SELECTORS = [
     "button[aria-label*='Insert image']",
@@ -110,7 +115,6 @@ class SessionError(RuntimeError):
 
 
 def acquire_lock(profile_key: str, timeout_sec: int = 10) -> IO:
-    """Lock tingkat OS: atomik, dan otomatis lepas walau proses crash."""
     lock_path = LOCK_FILE.parent / f"upload_{profile_key}.lock"
     handle = open(lock_path, "a")
     deadline = time.time() + timeout_sec
@@ -130,7 +134,6 @@ def acquire_lock(profile_key: str, timeout_sec: int = 10) -> IO:
 
 
 def accept_alert_if_present(driver: webdriver.Chrome) -> None:
-    """Tutup alert 'unsaved changes' jika muncul agar Selenium tidak crash."""
     try:
         alert = driver.switch_to.alert
         text = alert.text
@@ -144,7 +147,6 @@ def accept_alert_if_present(driver: webdriver.Chrome) -> None:
 
 
 def find_visible(driver: webdriver.Chrome, selectors, timeout: float = 0):
-    """Elemen pertama yang tampil & aktif, sesuai urutan prioritas selector. None jika tidak ada."""
     deadline = time.time() + timeout
     while True:
         for sel in selectors:
@@ -156,7 +158,7 @@ def find_visible(driver: webdriver.Chrome, selectors, timeout: float = 0):
             except UnexpectedAlertPresentException:
                 accept_alert_if_present(driver)
             except WebDriverException:
-                continue  # elemen keburu di-render ulang
+                continue
         if time.time() >= deadline:
             return None
         time.sleep(0.25)
@@ -199,7 +201,6 @@ def prepare_isolated_profile(master_profile: Path) -> Path:
 
 
 def create_driver(profile_dir: Path, headless: bool = True) -> webdriver.Chrome:
-    # Port debugging diatur otomatis oleh ChromeDriver, tidak perlu dicari manual.
     opts = Options()
     for arg in (
         f"--user-data-dir={profile_dir}",
@@ -221,7 +222,7 @@ def wait_for_blogger_session(driver: webdriver.Chrome, timeout_sec: int = 90) ->
     while time.time() < deadline:
         accept_alert_if_present(driver)
         current = driver.current_url
-        if "blogger.com/blog/" in current and "accounts.google.com" not in current:
+        if ("blogger.com/blog/" in current or "blogger.com/u/" in current) and "accounts.google.com" not in current:
             return
         if ("accounts.google.com" in current or "ServiceLogin" in current) and not notified:
             print("[WAIT] Menunggu validasi login akun Google di Chrome... Selesaikan verifikasi jika diminta.")
@@ -241,13 +242,12 @@ def open_new_post_editor(driver: webdriver.Chrome, blog_id: str, login_wait: int
     if is_editor_url(driver.current_url):
         return
 
-    # Hanya tombol New Post, bukan link /post/edit/ (itu postingan lama).
     try:
         button = WebDriverWait(driver, 30).until(lambda d: d.execute_script(FIND_NEW_POST_JS))
     except TimeoutException:
         raise SessionError(f"Tombol New Post tidak ditemukan. {save_diagnostics(driver)}")
     try:
-        button.click()  # klik asli; JS click hanya cadangan
+        button.click()
     except WebDriverException:
         js_click(driver, button)
     try:
@@ -259,7 +259,6 @@ def open_new_post_editor(driver: webdriver.Chrome, blog_id: str, login_wait: int
 
 
 def save_diagnostics(driver: webdriver.Chrome) -> str:
-    """Simpan screenshot dan daftar tombol untuk dianalisis."""
     driver.switch_to.default_content()
     shot = LOCK_FILE.parent / "debug_blogger.png"
     info = LOCK_FILE.parent / "debug_blogger.txt"
@@ -282,7 +281,6 @@ def is_editor_url(url: str) -> bool:
 def load_history(blog_id: str) -> Dict[str, str]:
     if not HISTORY_PATH.exists():
         return {}
-    # File rusak sengaja dibiarkan error: menganggapnya kosong akan membuat postingan ganda.
     return json.loads(HISTORY_PATH.read_text(encoding="utf-8")).get(blog_id, {})
 
 
@@ -346,6 +344,14 @@ def switch_to_html_editor(driver: webdriver.Chrome, retries: int = 3) -> bool:
     return is_html_mode_active(driver)
 
 
+def switch_to_compose_editor(driver: webdriver.Chrome) -> None:
+    if not is_html_mode_active(driver):
+        return
+    click_first(driver, VIEW_MENU_XPATHS, timeout=3)
+    click_first(driver, COMPOSE_OPTION_XPATHS, timeout=3)
+    time.sleep(0.8)
+
+
 def fill_html_body(driver: webdriver.Chrome, html_content: str) -> None:
     accept_alert_if_present(driver)
     ok = driver.execute_script(
@@ -363,7 +369,7 @@ def fill_html_body(driver: webdriver.Chrome, html_content: str) -> None:
     )
     if not ok:
         raise RuntimeError("Editor HTML tidak ditemukan.")
-    ActionChains(driver).send_keys(Keys.ENTER).perform()  # ketikan asli agar Blogger menyimpan
+    ActionChains(driver).send_keys(Keys.ENTER).perform()
     time.sleep(1)
 
 
@@ -381,19 +387,7 @@ def resolve_image_paths(item: Dict[str, Any]) -> list:
     return found
 
 
-def editor_image_urls(driver: webdriver.Chrome) -> list:
-    return driver.execute_script(
-        """
-        const cm = [...document.querySelectorAll('.CodeMirror')].find(e => e.getClientRects().length);
-        if (!cm) return [];
-        const doc = new DOMParser().parseFromString(cm.CodeMirror.getValue(), 'text/html');
-        return [...doc.querySelectorAll('img')].map(i => i.getAttribute('src')).filter(s => s && s.startsWith('http'));
-        """
-    )
-
-
 def in_frames(driver: webdriver.Chrome, action, depth: int = 0):
-    """Jalankan action di dalam setiap iframe (dialog upload Blogger ada di iframe)."""
     for frame in driver.find_elements(By.TAG_NAME, "iframe"):
         try:
             if not frame.is_displayed():
@@ -442,7 +436,7 @@ def dom_or_codemirror_image_urls(driver: webdriver.Chrome) -> list:
     )
 
 
-def upload_image_from_compose_or_html(driver: webdriver.Chrome, path: Path) -> str:
+def upload_image(driver: webdriver.Chrome, path: Path) -> str:
     before = set(dom_or_codemirror_image_urls(driver))
     button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=10)
     if button is None:
@@ -471,37 +465,6 @@ def upload_image_from_compose_or_html(driver: webdriver.Chrome, path: Path) -> s
     raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
 
 
-def upload_image(driver: webdriver.Chrome, path: Path) -> str:
-    """Upload satu gambar dan kembalikan URL Blogger-nya."""
-    before = set(editor_image_urls(driver))
-    button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=10)
-    if button is None:
-        raise RuntimeError("Tombol Insert image tidak ditemukan.")
-    button.click()
-    option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=8)
-    if option is None:
-        raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
-    option.click()
-
-    def send_file(d):
-        inputs = d.find_elements(By.CSS_SELECTOR, "input[type='file']")
-        if inputs:
-            inputs[-1].send_keys(str(path))
-            return True
-
-    WebDriverWait(driver, 30).until(lambda d: in_frames(d, send_file))
-
-    # Tunggu gambar masuk ke editor; klik Select jika dialog memintanya.
-    deadline = time.time() + 90
-    while time.time() < deadline:
-        new = [u for u in editor_image_urls(driver) if u not in before]
-        if new:
-            return re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
-        in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
-        time.sleep(1)
-    raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
-
-
 def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> bool:
     field = find_visible(driver, selectors, timeout=1)
     if field is None:
@@ -518,7 +481,6 @@ def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> b
 
 
 def fill_labels_and_slug(driver: webdriver.Chrome, item: Dict[str, Any]) -> list:
-    """Kembalikan daftar kolom yang gagal diisi."""
     failed = []
     fields = (
         ("Label", ", ".join(item.get("labels") or [item["label"]]), LABEL_SELECTORS, ("Labels", "Label"), ()),
@@ -537,7 +499,7 @@ def fill_labels_and_slug(driver: webdriver.Chrome, item: Dict[str, Any]) -> list
 
 def click_publish(driver: webdriver.Chrome, publish: bool) -> str:
     if not publish:
-        time.sleep(3)  # beri waktu autosave draft sebelum pindah halaman
+        time.sleep(3)
         return "DRAFT_READY"
     if not click_first(driver, PUBLISH_XPATHS, timeout=10):
         return "PUBLISH_NOT_FOUND"
@@ -557,12 +519,11 @@ def upload_single_post(
     login_wait: int = 90,
     publish: bool = False,
 ) -> str:
-    paths = resolve_image_paths(item)  # cek file sebelum membuat draft
+    paths = resolve_image_paths(item)
     open_new_post_editor(driver, blog_id, login_wait=login_wait)
     dismiss_overlays(driver)
     fill_title_safely(driver, item["title"])
-    if not switch_to_html_editor(driver):
-        raise SessionError("Gagal pindah ke mode HTML.")
+    switch_to_compose_editor(driver)
 
     urls = []
     for path in paths:
@@ -570,9 +531,11 @@ def upload_single_post(
             urls.append(upload_image(driver, path))
             print(f"[IMG] {path.name} OK")
         except (WebDriverException, RuntimeError) as e:
-            # Hentikan batch: kalau upload rusak, jangan membuat banyak draft kosong.
             reason = (getattr(e, "msg", None) or str(e) or type(e).__name__).splitlines()[0]
             raise SessionError(f"Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
+
+    if not switch_to_html_editor(driver):
+        raise SessionError("Gagal pindah ke mode HTML.")
 
     page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
     fill_html_body(driver, render_html(item, urls, page_url))
@@ -588,7 +551,7 @@ def upload_single_post(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Sultan Klasik Furniture Blogger Selenium Uploader ")
+    parser = argparse.ArgumentParser(description="Sultan Klasik Furniture Blogger Selenium Uploader")
     parser.add_argument("--profile", choices=list(MASTER_PROFILES.keys()), default="sultan")
     parser.add_argument("--show-browser", action="store_true")
     parser.add_argument("--limit", type=int, default=5)
@@ -609,7 +572,6 @@ def main():
     driver = None
     problems = []
     try:
-        # Dibaca setelah lock; yang sudah ter-upload disaring SEBELUM --limit.
         plan = json.loads(PLAN_JSON_PATH.read_text(encoding="utf-8"))
         if not args.ulang:
             done = {k for k, v in load_history(BLOG_ID).items() if v != "DRAFT_NO_IMAGE"}
