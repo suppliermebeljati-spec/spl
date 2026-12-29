@@ -1057,5 +1057,115 @@
         "Sulan Furniture"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-51-6-1A37",
+    "filename": "suar-slab-furniture-supplier-51-6-1a37",
+    "image": "images/suar-slab-furniture-supplier-51-6-1a37.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-51-6-1a37.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sumber Furniture, Jl. Suar-Slab Furniture Supplier, 51-6-1a37",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "#FFF",
+      "finishing": "Biru, Kuning, Merah, Hitam",
+      "style": "Modern",
+      "dimensions_est": "100 x 150 cm",
+      "highlights": [
+        "Kualitas Bersama, Harga Terjangkau, Layanan Terbaik"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-52",
+    "filename": "suar-slab-furniture-supplier-52",
+    "image": "images/suar-slab-furniture-supplier-52.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-52.webp",
+      "images/suar-slab-furniture-supplier-52-2.webp",
+      "images/suar-slab-furniture-supplier-52-3.webp",
+      "images/suar-slab-furniture-supplier-52-4.webp",
+      "images/suar-slab-furniture-supplier-52-5.webp",
+      "images/suar-slab-furniture-supplier-52-6.webp"
+    ],
+    "title": "Papan Meja Suar-Slab Furniture Supplier",
+    "description": "Papan Meja Suar-Slab, dengan warna cokelat dan tekstur yang sangat menarik. Dapat digunakan untuk menjadi meja makan, atau sebagian dari kombinasi meja dan lemari. Dengan hanya 250.000, Anda bisa memiliki papan meja ini untuk menjadi pusat kerja atau tempat tidur yang menarik. Hubungi kami untuk pemesanan dan pengiriman. 081-900-900-900",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "color": "Cokelat",
+      "finishing": "Sangat Menarik",
+      "style": "Modern",
+      "dimensions_est": "120 x 600 cm",
+      "highlights": [
+        "Papan Meja Suar-Slab",
+        "Kayu Suar-Slab",
+        "Modern",
+        "Cokelat"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-52-2-877E",
+    "filename": "suar-slab-furniture-supplier-52-2-877e",
+    "image": "images/suar-slab-furniture-supplier-52-2-877e.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-52-2-877e.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Sukan Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC107",
+      "finishing": "Slab",
+      "style": "Modern",
+      "dimensions_est": "120 x 120 cm",
+      "highlights": [
+        "Terbuat dari kayu slab",
+        "Desain modern dan elegan",
+        "Kualitas yang terjamin",
+        "Harga yang terjamin"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-52-3-3414",
+    "filename": "suar-slab-furniture-supplier-52-3-3414",
+    "image": "images/suar-slab-furniture-supplier-52-3-3414.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-52-3-3414.webp"
+    ],
+    "title": "Furniture Supplier",
+    "description": "Selamat Datang, Kami Adalah Supplier Furniture yang Menjual Produk Kualitas dan Harga Terjangkau. Hubungi Kami untuk Pesanan dan Informasi Lebih Lanjut. No. Telp: 021-345-678. Email: info@furnituresupplier.com",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2000000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#FFC0C0",
+      "finishing": "Suar",
+      "style": "Modern",
+      "dimensions_est": "120 x 300 cm",
+      "highlights": [
+        "Kualitas Produk Terjangkau",
+        "Harga Terjangkau",
+        "Kami Menjual Produk Kualitas dan Harga Terjangkau",
+        "Hubungi Kami untuk Pesanan dan Informasi Lebih Lanjut"
+      ]
+    }
   }
 ]
