@@ -72,6 +72,13 @@ HTML_OPTION_XPATHS = [
     "//span[normalize-space()='HTML']/ancestor::*[@role='button' or self::button][1]",
     "//li[contains(., 'HTML')]//*[self::button or self::a or @role='menuitem'][1]",
 ]
+COMPOSE_OPTION_XPATHS = [
+    "//button[contains(., 'Compose') or contains(., 'Tampilan menulis') or contains(., 'Tulis')]",
+    "//div[@role='button' and (contains(., 'Compose') or contains(., 'Tampilan menulis') or contains(., 'Tulis'))]",
+    "//span[normalize-space()='Compose view' or normalize-space()='Tampilan menulis']/ancestor::*[@role='button' or self::button][1]",
+    "//li[contains(., 'Compose') or contains(., 'Tampilan menulis')]//*[self::button or self::a or @role='menuitem'][1]",
+]
+
 IMAGE_BUTTON_SELECTORS = [
     "button[aria-label*='Insert image']",
     "button[aria-label*='Sisipkan gambar']",
@@ -639,6 +646,14 @@ def merge_image_urls_into_full_html(full_html: str, uploaded_urls: list) -> str:
         for u in urls
     )
     return img_blocks + "\n" + full_html
+
+
+def switch_to_compose_editor(driver: webdriver.Chrome) -> None:
+    if not is_html_mode_active(driver):
+        return
+    click_first(driver, VIEW_MENU_XPATHS, timeout=3)
+    click_first(driver, COMPOSE_OPTION_XPATHS, timeout=3)
+    time.sleep(0.8)
 
 
 def upload_single_post(
