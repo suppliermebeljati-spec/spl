@@ -410,6 +410,7 @@ def in_frames(driver: webdriver.Chrome, action, depth: int = 0):
 
 
 def dom_or_codemirror_image_urls(driver: webdriver.Chrome) -> list:
+    driver.switch_to.default_content()
     return driver.execute_script(
         """
         const urls = new Set();
@@ -420,6 +421,10 @@ def dom_or_codemirror_image_urls(driver: webdriver.Chrome) -> list:
                 const s = i.getAttribute('src') || '';
                 if (s.startsWith('http')) urls.add(s);
             }
+        }
+        for (const i of document.querySelectorAll('img')) {
+            const s = i.getAttribute('src') || '';
+            if (s.includes('googleusercontent.com') || s.includes('bp.blogspot.com')) urls.add(s);
         }
         for (const f of document.querySelectorAll('iframe')) {
             try {
@@ -436,30 +441,61 @@ def dom_or_codemirror_image_urls(driver: webdriver.Chrome) -> list:
     )
 
 
+def _find_and_send_file(driver: webdriver.Chrome, path: Path) -> bool:
+    inputs = driver.find_elements(By.CSS_SELECTOR, "input[type='file']")
+    if inputs:
+        inputs[-1].send_keys(str(path))
+        return True
+    # Fallback shadow DOM
+    found = driver.execute_script(
+        """
+        function walk(root) {
+            for (const el of root.querySelectorAll('*')) {
+                if (el.tagName === 'INPUT' && el.type === 'file') return el;
+                if (el.shadowRoot) {
+                    const r = walk(el.shadowRoot);
+                    if (r) return r;
+                }
+            }
+            return null;
+        }
+        return walk(document);
+        """
+    )
+    if found:
+        found.send_keys(str(path))
+        return True
+    return False
+
+
 def upload_image(driver: webdriver.Chrome, path: Path) -> str:
+    driver.switch_to.default_content()
     before = set(dom_or_codemirror_image_urls(driver))
     button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=10)
     if button is None:
         raise RuntimeError("Tombol Insert image tidak ditemukan.")
-    button.click()
+    js_click(driver, button)
     option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=8)
     if option is None:
         raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
-    option.click()
+    js_click(driver, option)
+    time.sleep(0.8)
 
     def send_file(d):
-        inputs = d.find_elements(By.CSS_SELECTOR, "input[type='file']")
-        if inputs:
-            inputs[-1].send_keys(str(path))
+        d.switch_to.default_content()
+        if _find_and_send_file(d, path):
             return True
+        return bool(in_frames(d, lambda fd: _find_and_send_file(fd, path)))
 
-    WebDriverWait(driver, 30).until(lambda d: in_frames(d, send_file))
+    WebDriverWait(driver, 30).until(send_file)
 
     deadline = time.time() + 90
     while time.time() < deadline:
         new = [u for u in dom_or_codemirror_image_urls(driver) if u not in before]
         if new:
             return re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
+        driver.switch_to.default_content()
+        click_first(driver, SELECT_IMAGE_XPATHS)
         in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
         time.sleep(1)
     raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
@@ -526,13 +562,19 @@ def upload_single_post(
     switch_to_compose_editor(driver)
 
     urls = []
+    img_failed = False
     for path in paths:
         try:
             urls.append(upload_image(driver, path))
             print(f"[IMG] {path.name} OK")
         except (WebDriverException, RuntimeError) as e:
+            img_failed = True
             reason = (getattr(e, "msg", None) or str(e) or type(e).__name__).splitlines()[0]
-            raise SessionError(f"Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
+            print(f"[WARN] Upload {path.name} gagal: {reason} {save_diagnostics(driver)}")
+            try:
+                ActionChains(driver).send_keys(Keys.ESCAPE).perform()
+            except WebDriverException:
+                pass
 
     if not switch_to_html_editor(driver):
         raise SessionError("Gagal pindah ke mode HTML.")
@@ -543,8 +585,10 @@ def upload_single_post(
     if failed:
         print(f"[WARN] Kolom gagal diisi: {', '.join(failed)}. {save_diagnostics(driver)}")
 
-    status = click_publish(driver, publish=publish and not failed)
-    if failed:
+    status = click_publish(driver, publish=publish and not failed and not img_failed)
+    if img_failed and status == "DRAFT_READY":
+        status = "DRAFT_NO_IMAGE"
+    elif failed:
         status = "DRAFT_CHECK_FIELDS"
     print(f"[{status}] {item['sku']} | {item['title']} | gambar={len(urls)}")
     return status
