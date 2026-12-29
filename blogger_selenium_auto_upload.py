@@ -478,35 +478,170 @@ def upload_image_from_compose_or_html(driver: webdriver.Chrome, path: Path) -> s
     raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
 
 
+def handle_all_layout_dialogs(
+    driver: webdriver.Chrome,
+    size_value: str = "original",
+    align_value: str = "center",
+    max_popups: int = 12,
+    wait_first: float = 2.5,
+) -> int:
+    closed = 0
+    first_deadline = time.time() + wait_first
+    while closed < max_popups:
+        visible_ok = None
+        poll_end = first_deadline if closed == 0 else (time.time() + 0.8)
+        while time.time() < poll_end:
+            ok_btns = driver.find_elements(
+                By.CSS_SELECTOR,
+                "div[role='dialog'] div.XfpsVe div[role='button'][data-id='EBS5u'], "
+                "div[role='dialog'] div[role='button'][data-id='EBS5u']",
+            )
+            for btn in ok_btns:
+                try:
+                    if btn.is_displayed() and btn.get_attribute("aria-disabled") != "true":
+                        visible_ok = btn
+                        break
+                except WebDriverException:
+                    pass
+            if visible_ok is not None:
+                break
+            time.sleep(0.15)
+        if visible_ok is None:
+            break
+        clicked = driver.execute_script(
+            """
+            const btn = arguments[0];
+            const dialog = btn.closest("div[role='dialog']");
+            if (dialog) {
+                const sizeEl = dialog.querySelector("div[jsname='evgKyf'] div[role='radio'][data-value='" + arguments[1] + "']");
+                if (sizeEl) sizeEl.click();
+                const alignEl = dialog.querySelector("div[jsname='P70Knb'] div[role='radio'][data-value='" + arguments[2] + "']");
+                if (alignEl) alignEl.click();
+            }
+            btn.click();
+            return true;
+            """,
+            visible_ok,
+            size_value,
+            align_value,
+        )
+        if not clicked:
+            break
+        closed += 1
+        time.sleep(0.3)
+    return closed
+
+
+def _finish_upload_select_and_oke(driver: webdriver.Chrome, switched_iframe: bool, timeout: int = 45) -> None:
+    xp = (
+        "//div[@role='button' and (normalize-space()='Pilih' or normalize-space()='Select')] | "
+        "//button[normalize-space()='Pilih' or normalize-space()='Select'] | "
+        "//span[normalize-space()='Pilih' or normalize-space()='Select']/ancestor::div[@role='button'][1]"
+    )
+    wait_end = time.time() + timeout
+    clicked_select = False
+    while time.time() < wait_end:
+        try:
+            for btn in driver.find_elements(By.XPATH, xp):
+                if btn.is_displayed() and btn.get_attribute("aria-disabled") != "true":
+                    js_click(driver, btn)
+                    clicked_select = True
+                    break
+        except WebDriverException:
+            pass
+        if clicked_select:
+            time.sleep(0.4)
+            break
+        try:
+            driver.switch_to.default_content()
+            if driver.find_elements(By.CSS_SELECTOR, "div[role='dialog'] div[data-id='EBS5u']"):
+                break
+            if switched_iframe:
+                for fr in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
+                    if fr.is_displayed():
+                        driver.switch_to.frame(fr)
+                        if driver.find_elements(By.CSS_SELECTOR, "input[type='file']"):
+                            break
+                        driver.switch_to.default_content()
+        except WebDriverException:
+            pass
+        time.sleep(0.25)
+    driver.switch_to.default_content()
+    handle_all_layout_dialogs(driver, size_value="original", align_value="center", max_popups=12, wait_first=2.5)
+
+
 def upload_image(driver: webdriver.Chrome, path: Path) -> str:
-    """Upload satu gambar dan kembalikan URL Blogger-nya."""
-    before = set(editor_image_urls(driver))
-    button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=10)
+    driver.switch_to.default_content()
+    before = set(dom_or_codemirror_image_urls(driver))
+    button = find_visible(driver, IMAGE_BUTTON_SELECTORS, timeout=12)
     if button is None:
         raise RuntimeError("Tombol Insert image tidak ditemukan.")
-    button.click()
-    option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=8)
+    js_click(driver, button)
+    time.sleep(0.5)
+    option = find_visible(driver, UPLOAD_OPTION_XPATHS, timeout=10)
     if option is None:
         raise RuntimeError("Menu 'Upload from computer' tidak muncul.")
-    option.click()
+    js_click(driver, option)
+    time.sleep(1.0)
 
-    def send_file(d):
-        inputs = d.find_elements(By.CSS_SELECTOR, "input[type='file']")
+    file_input = None
+    switched_iframe = False
+    deadline = time.time() + 18
+    while time.time() < deadline and file_input is None:
+        driver.switch_to.default_content()
+        inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
         if inputs:
-            inputs[-1].send_keys(str(path))
-            return True
+            file_input = inputs[0]
+            break
+        for fr in reversed(driver.find_elements(By.TAG_NAME, "iframe")):
+            try:
+                if not fr.is_displayed():
+                    continue
+                driver.switch_to.default_content()
+                driver.switch_to.frame(fr)
+                sub_inputs = [el for el in driver.find_elements(By.CSS_SELECTOR, "input[type='file']") if el.is_enabled()]
+                if sub_inputs:
+                    file_input = sub_inputs[0]
+                    switched_iframe = True
+                    break
+            except WebDriverException:
+                continue
+        if file_input is None:
+            time.sleep(0.3)
 
-    WebDriverWait(driver, 30).until(lambda d: in_frames(d, send_file))
+    driver.switch_to.default_content()
+    if file_input is None:
+        shadow_el = driver.execute_script(
+            """
+            function walk(root) {
+                for (const el of root.querySelectorAll('*')) {
+                    if (el.tagName === 'INPUT' && el.type === 'file') return el;
+                    if (el.shadowRoot) {
+                        const r = walk(el.shadowRoot);
+                        if (r) return r;
+                    }
+                }
+                return null;
+            }
+            return walk(document);
+            """
+        )
+        if shadow_el is None:
+            raise RuntimeError("Elemen <input type='file'> di dialog Upload Blogger tidak ditemukan.")
+        shadow_el.send_keys(str(path.resolve()))
+    else:
+        file_input.send_keys(str(path.resolve()))
 
-    # Tunggu gambar masuk ke editor; klik Select jika dialog memintanya.
-    deadline = time.time() + 90
-    while time.time() < deadline:
-        new = [u for u in editor_image_urls(driver) if u not in before]
+    _finish_upload_select_and_oke(driver, switched_iframe, timeout=45)
+
+    deadline_url = time.time() + 30
+    while time.time() < deadline_url:
+        new = [u for u in dom_or_codemirror_image_urls(driver) if u not in before]
         if new:
-            return re.sub(r"/(s\d+|w\d+-h\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
-        in_frames(driver, lambda d: click_first(d, SELECT_IMAGE_XPATHS))
-        time.sleep(1)
-    raise RuntimeError("Gambar tidak masuk ke editor setelah 90 detik.")
+            return re.sub(r"/(s\\d+|w\\d+-h\\d+)(-[a-z0-9-]+)?/", "/s1600/", new[0])
+        time.sleep(0.8)
+    return ""
+
 
 
 def fill_field(driver, selectors, value: str, sections=(), before_input=()) -> bool:
@@ -691,7 +826,7 @@ def upload_single_post(
 
     cut_snippet = cut_editor_html_to_clipboard(driver)
     cut_urls = extract_image_urls_from_html_snippet(cut_snippet)
-    merged_urls = list(dict.fromkeys([*urls, *cut_urls]))
+    merged_urls = list(dict.fromkeys([u for u in (*urls, *cut_urls) if u]))
 
     page_url = f"{SITE_URL}/{date.today():%Y/%m}/{item['slug']}.html" if publish else ""
     base_html = item.get("long_description_html") or render_html(item, merged_urls, page_url)
@@ -707,7 +842,7 @@ def upload_single_post(
         print(f"[WARN] Kolom gagal diisi: {', '.join(failed)}. {save_diagnostics(driver)}")
 
     status = click_publish(driver, publish=publish and not failed and not img_failed)
-    if img_failed and status == "DRAFT_READY":
+    if not merged_urls and status == "DRAFT_READY":
         status = "DRAFT_NO_IMAGE"
     elif failed:
         status = "DRAFT_CHECK_FIELDS"
