@@ -2706,5 +2706,165 @@
         "Harga Terjangkau"
       ]
     }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-83",
+    "filename": "suar-slab-furniture-supplier-83",
+    "image": "images/suar-slab-furniture-supplier-83.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-83.webp",
+      "images/suar-slab-furniture-supplier-83-2.webp",
+      "images/suar-slab-furniture-supplier-83-3.webp",
+      "images/suar-slab-furniture-supplier-83-4.webp",
+      "images/suar-slab-furniture-supplier-83-5.webp",
+      "images/suar-slab-furniture-supplier-83-6.webp"
+    ],
+    "title": "Papan Meja Suar Slab",
+    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "Biru Tua",
+      "finishing": "Seleng",
+      "style": "Modern",
+      "dimensions_est": "120 x 600 cm",
+      "highlights": [
+        "Kualitas Tinggi",
+        "Desain Unik",
+        "Kayu Suar",
+        "Seleng"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-84",
+    "filename": "suar-slab-furniture-supplier-84",
+    "image": "images/suar-slab-furniture-supplier-84.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-84.webp",
+      "images/suar-slab-furniture-supplier-84-2.webp",
+      "images/suar-slab-furniture-supplier-84-3.webp",
+      "images/suar-slab-furniture-supplier-84-4.webp",
+      "images/suar-slab-furniture-supplier-84-5.webp",
+      "images/suar-slab-furniture-supplier-84-6.webp"
+    ],
+    "title": "Papan Meja Suar Slab",
+    "description": "Papan Meja Suar Slab dengan warna cokelat dan teks yang menarik. Kemudian, ada nomor telepon untuk kontak pemesan. Papan Meja Suar Slab ini sangat cocok untuk meja makan, kursi makan, atau tempat tidur. Dengan warna cokelat yang sangat menarik, papan meja ini dapat menjadi pilihan yang tepat untuk menghiasi ruangan Anda. Kemudian, ada nomor telepon untuk kontak pemesan, yang dapat Anda gunakan untuk mengambil papan meja ini.",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "#800000",
+      "finishing": "Slab",
+      "style": "Suar Slab",
+      "dimensions_est": "120 x 180 cm",
+      "highlights": [
+        "Papan Meja Suar Slab dengan warna cokelat yang sangat menarik",
+        "Kemudian, ada nomor telepon untuk kontak pemesan",
+        "Dengan warna cokelat yang sangat menarik, papan meja ini dapat menjadi pilihan yang tepat untuk menghiasi ruangan Anda.",
+        "Kemudian, ada nomor telepon untuk kontak pemesan, yang dapat Anda gunakan untuk mengambil papan meja ini."
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-85",
+    "filename": "suar-slab-furniture-supplier-85",
+    "image": "images/suar-slab-furniture-supplier-85.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-85.webp",
+      "images/suar-slab-furniture-supplier-85-2.webp",
+      "images/suar-slab-furniture-supplier-85-3.webp",
+      "images/suar-slab-furniture-supplier-85-4.webp",
+      "images/suar-slab-furniture-supplier-85-5.webp",
+      "images/suar-slab-furniture-supplier-85-6.webp"
+    ],
+    "title": "Suar Slab Furniture Supplier",
+    "description": "Suar Slab Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Meh (Suar / Trembesi)",
+      "color": "#FFC0C0",
+      "finishing": "Polished",
+      "style": "Modern",
+      "dimensions_est": "120 x 600 cm",
+      "highlights": [
+        "Kualitas Premium",
+        "Desain Unik",
+        "Kerja Profesional",
+        "Harga Terjangkau"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-86",
+    "filename": "suar-slab-furniture-supplier-86",
+    "image": "images/suar-slab-furniture-supplier-86.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-86.webp",
+      "images/suar-slab-furniture-supplier-86-2.webp",
+      "images/suar-slab-furniture-supplier-86-3.webp",
+      "images/suar-slab-furniture-supplier-86-4.webp",
+      "images/suar-slab-furniture-supplier-86-5.webp",
+      "images/suar-slab-furniture-supplier-86-6.webp"
+    ],
+    "title": "Papan Meja Furniture Supplier",
+    "description": "Papan Meja Furniture Supplier",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "Biru",
+      "finishing": "Suar",
+      "style": "Slab",
+      "dimensions_est": "120 x 600 cm",
+      "highlights": [
+        "Kayu Suar",
+        "Slab",
+        "Furniture Supplier",
+        "Papan Meja"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-9",
+    "filename": "suar-slab-furniture-supplier-9",
+    "image": "images/suar-slab-furniture-supplier-9.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-9.webp",
+      "images/suar-slab-furniture-supplier-9-2.webp",
+      "images/suar-slab-furniture-supplier-9-3.webp",
+      "images/suar-slab-furniture-supplier-9-4.webp",
+      "images/suar-slab-furniture-supplier-9-5.webp",
+      "images/suar-slab-furniture-supplier-9-6.webp"
+    ],
+    "title": "Papan Meja Suar-Slab Furniture Supplier",
+    "description": "Papan meja suar-slab dengan finishing yang menggambarkan kualitas dan keindahan kayu, dengan warna yang menggambarkan keindahan dan keunikan kayu. Papan meja ini dapat digunakan untuk menjadi meja makan, meja kopi, atau tempat tidur. Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia. Harga papan meja ini dapat dikonfirmasi dengan menghubungi nomor telepon yang terlihat pada gambar.",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "color": "#C0C0C0",
+      "finishing": "Finishing yang menggambarkan keindahan dan keunikan kayu",
+      "style": "Stil yang menggambarkan keindahan dan keunikan kayu",
+      "dimensions_est": "Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia",
+      "highlights": [
+        "Papan meja suar-slab dengan finishing yang menggambarkan kualitas dan keindahan kayu",
+        "Papan meja ini dapat digunakan untuk menjadi meja makan, meja kopi, atau tempat tidur",
+        "Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia",
+        "Harga papan meja ini dapat dikonfirmasi dengan menghubungi nomor telepon yang terlihat pada gambar"
+      ]
+    }
   }
 ]
