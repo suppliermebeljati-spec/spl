@@ -91,6 +91,32 @@
     }
   },
   {
+    "code": "PAPAN-MEJA-SUAR-SLAB-4262-MEJA-SLAB-KAYU-UTUH",
+    "filename": "papan-meja-suar-slab-4262-meja-slab-kayu-utuh",
+    "image": "images/papan-meja-suar-slab-4262-meja-slab-kayu-utuh.webp",
+    "images": [
+      "images/papan-meja-suar-slab-4262-meja-slab-kayu-utuh.webp"
+    ],
+    "title": "Papan Meja Suar Slab",
+    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+    "category": "papan meja",
+    "category_source": "filename",
+    "material_source": "filename",
+    "base_price_idr": 2500000,
+    "specs": {
+      "material": "Kayu Suar (Trembesi / Meh)",
+      "color": "Biru Tua",
+      "finishing": "Slab",
+      "style": "Kayu Suar Slab",
+      "dimensions_est": "120 x 300 cm",
+      "highlights": [
+        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+        "Kayu Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+        "Kayu Suar Slab dengan Desain Unik dan Kualitas Tinggi"
+      ]
+    }
+  },
+  {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-4-0CA4",
     "filename": "suar-slab-furniture-supplier-4-0ca4",
     "image": "images/suar-slab-furniture-supplier-4-0ca4.webp",
