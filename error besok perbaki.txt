@@ -1,0 +1,8 @@
+[SUAR-SLAB-FURNITURE-SUPPLIER-4-0CA4]
+  OK
+[SUAR-SLAB-FURNITURE-SUPPLIER-4-2-967A]
+  percobaan 1/3 ditolak: description memuat angka, harga, atau klaim mutu
+  percobaan 2/3 ditolak: description memuat angka, harga, atau klaim mutu
+  percobaan 3/3 ditolak: description memuat angka, harga, atau klaim mutu
+  OK
+Selesai: 2 berhasil, 0 gagal.
