@@ -2341,6 +2341,7 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-81",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-81",
     "image": "images/suar-slab-furniture-supplier-81.webp",
     "images": [
@@ -2351,23 +2352,43 @@
       "images/suar-slab-furniture-supplier-81-5.webp",
       "images/suar-slab-furniture-supplier-81-6.webp"
     ],
-    "title": "Suar Slab Furniture Supplier",
-    "description": "Suar Slab Furniture Supplier",
+    "description": "",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "#FFC0C0",
-      "finishing": "Slab",
-      "style": "Modern",
-      "dimensions_est": "100x200 cm",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Tekstur Unik",
-        "Kualitas Tinggi",
-        "Desain Minimalis",
-        "Harga Terjangkau"
+        "Serat kayu melingkar alami",
+        "Warna cokelat hangat elegan",
+        "Permukaan rata tanpa kaki"
+      ]
+    }
+  },
+  {
+    "code": "SUAR-SLAB-FURNITURE-SUPPLIER-82",
+    "spec_version": 2,
+    "filename": "suar-slab-furniture-supplier-82",
+    "image": "images/suar-slab-furniture-supplier-82.webp",
+    "images": [
+      "images/suar-slab-furniture-supplier-82.webp",
+      "images/suar-slab-furniture-supplier-82-2.webp",
+      "images/suar-slab-furniture-supplier-82-3.webp",
+      "images/suar-slab-furniture-supplier-82-4.webp",
+      "images/suar-slab-furniture-supplier-82-5.webp",
+      "images/suar-slab-furniture-supplier-82-6.webp"
+    ],
+    "description": "",
+    "category": "papan meja",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
+      "highlights": [
+        "Serat kayu melengkung alami",
+        "Permukaan halus mengkilap",
+        "Warna cokelat tua kaya",
+        "Tepi lurus presisi tinggi"
       ]
     }
   },
