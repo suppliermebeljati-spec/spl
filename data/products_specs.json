@@ -2501,6 +2501,7 @@
   },
   {
     "code": "SUAR-SLAB-FURNITURE-SUPPLIER-9",
+    "spec_version": 2,
     "filename": "suar-slab-furniture-supplier-9",
     "image": "images/suar-slab-furniture-supplier-9.webp",
     "images": [
@@ -2511,28 +2512,23 @@
       "images/suar-slab-furniture-supplier-9-5.webp",
       "images/suar-slab-furniture-supplier-9-6.webp"
     ],
-    "title": "Papan Meja Suar-Slab Furniture Supplier",
-    "description": "Papan meja suar-slab dengan finishing yang menggambarkan kualitas dan keindahan kayu, dengan warna yang menggambarkan keindahan dan keunikan kayu. Papan meja ini dapat digunakan untuk menjadi meja makan, meja kopi, atau tempat tidur. Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia. Harga papan meja ini dapat dikonfirmasi dengan menghubungi nomor telepon yang terlihat pada gambar.",
+    "description": "Papan kayu jati utuh dengan serat alami yang mengalir halus, menampilkan warna cokelat hangat dan tekstur organik. Permukaannya rata tanpa kaki tambahan, menonjolkan bentuk minimalis modern.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
       "material": "Kayu Trembesi / Suar (Meh)",
-      "color": "#C0C0C0",
-      "finishing": "Finishing yang menggambarkan keindahan dan keunikan kayu",
-      "style": "Stil yang menggambarkan keindahan dan keunikan kayu",
-      "dimensions_est": "Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia",
+      "style": "Slab",
       "highlights": [
-        "Papan meja suar-slab dengan finishing yang menggambarkan kualitas dan keindahan kayu",
-        "Papan meja ini dapat digunakan untuk menjadi meja makan, meja kopi, atau tempat tidur",
-        "Dimensi papan meja ini dapat disesuaikan sesuai kebutuhan dan ruangan yang tersedia",
-        "Harga papan meja ini dapat dikonfirmasi dengan menghubungi nomor telepon yang terlihat pada gambar"
+        "Serat kayu melengkung alami",
+        "Permukaan polos tanpa ukiran",
+        "Warna cokelat hangat natural",
+        "Bentuk persegi panjang solid"
       ]
     }
   },
   {
     "code": "SUAR-SLAB-SUPPLIER",
+    "spec_version": 2,
     "filename": "suar-slab-supplier",
     "image": "images/suar-slab-supplier.webp",
     "images": [
@@ -2543,23 +2539,17 @@
       "images/suar-slab-supplier-5.webp",
       "images/suar-slab-supplier-6.webp"
     ],
-    "title": "Suar Slab Supplier",
-    "description": "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
+    "description": "Meja ini menampilkan papan kayu utuh dengan serat alami yang mengalir dan warna cokelat gelap yang kaya. Tepi meja dipotong mengikuti kontur akar pohon, menciptakan bentuk organik yang unik tanpa kaki tambahan.",
     "category": "papan meja",
-    "category_source": "filename",
-    "material_source": "filename",
     "base_price_idr": 2500000,
     "specs": {
-      "material": "Kayu Suar (Trembesi / Meh)",
-      "color": "Kayu Suar Slab dengan Finishing Kemasan",
-      "finishing": "Finishing Kemasan",
-      "style": "Stil Modern dan Minimalis",
-      "dimensions_est": "Dimensi Estimasi: 2,5 x 4,5 m",
+      "material": "Kayu Trembesi / Suar (Meh)",
+      "style": "Slab",
       "highlights": [
-        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi",
-        "Kayu Suar Slab dengan Finishing Kemasan",
-        "Stil Modern dan Minimalis",
-        "Papan Meja Suar Slab dengan Desain Unik dan Kualitas Tinggi"
+        "Serat kayu melengkung halus",
+        "Tepi alami tidak rata",
+        "Permukaan mengkilap glossy",
+        "Warna cokelat tua dominan"
       ]
     }
   }
