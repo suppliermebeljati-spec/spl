@@ -757,6 +757,80 @@ def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
         pass
 
 
+def get_live_permalink_url(driver: webdriver.Chrome) -> str:
+    """
+    Membuka panel 'Permalink' di sisi kanan editor Blogger (jika tertutup)
+    dan mengambil URL asli postingan yang sudah dipublikasikan.
+    """
+    driver.switch_to.default_content()
+    try:
+        # Buka panel Permalink jika belum terbuka
+        toggle_xpath = (
+            "//*[@role='button' or self::div or self::span]["
+            "normalize-space(.)='Permalink' or normalize-space(.)='Tautan permanen']"
+        )
+        for t in driver.find_elements(By.XPATH, toggle_xpath):
+            if t.is_displayed():
+                driver.execute_script("arguments[0].click();", t)
+                time.sleep(1)
+                break
+
+        # Cari teks/link URL blog di dalam panel kanan
+        links = driver.find_elements(By.CSS_SELECTOR, "a[href*='furnituresultan.com']")
+        for a in links:
+            href = (a.get_attribute("href") or "").strip()
+            if href and ".html" in href and "blogger.com" not in href:
+                return href
+
+        # Fallback: cari pola URL di dalam teks halaman panel Permalink
+        match = re.search(
+            r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[a-zA-Z0-9_-]+\.html",
+            driver.page_source,
+        )
+        if match:
+            return match.group(0)
+    except Exception as e:
+        print(f"[PERINGATAN] Gagal mengambil live permalink: {e}")
+    return ""
+
+
+def replace_schema_urls(html_content: str, old_slug: str, live_url: str) -> str:
+    """
+    Mengganti semua URL itemid / offer url di HTML schema dengan live URL asli
+    tanpa mengubah slug gambar, judul, maupun SKU.
+    """
+    if not live_url:
+        return html_content
+
+    updated = html_content
+    # Ganti pola URL postingan lama yang berakhiran .html#product, .html#image-1, atau .html
+    pattern = re.compile(
+        r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/"
+        + re.escape(old_slug)
+        + r"\.html(?=#product|#image-\d+|[\"'\s>])"
+    )
+    updated = pattern.sub(live_url, updated)
+
+    # Jika tidak cocok dengan old_slug, tetap ganti URL itemid="#product", itemid="#image-1", dan itemprop="url" di offers
+    if updated == html_content:
+        updated = re.sub(
+            r'(itemid=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"#]+\.html(#product")',
+            rf"\1{live_url}\2",
+            updated,
+        )
+        updated = re.sub(
+            r'(itemid=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"#]+\.html(#image-\d+")',
+            rf"\1{live_url}\2",
+            updated,
+        )
+        updated = re.sub(
+            r'(<link\s+itemprop="url"\s+href=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"]+\.html(")',
+            rf"\1{live_url}\2",
+            updated,
+        )
+    return updated
+
+
 def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
     ensure_html_view(driver)
 
@@ -856,7 +930,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 
 def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Klik tombol Update / Perbarui setelah mengganti judul ke judul asli."""
+    """Klik tombol Update / Perbarui setelah mengganti judul ke judul asli & sinkronisasi URL schema."""
     driver.switch_to.default_content()
     upd_selectors = [
         (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Update" i]'),
@@ -895,13 +969,13 @@ def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
         upd_btn.click()
     except Exception:
         driver.execute_script("arguments[0].click();", upd_btn)
-    print("[OK] Tombol Update diklik (judul asli tersimpan, permalink tetap pendek).")
+    print("[OK] Tombol Update diklik (judul asli & live URL schema tersimpan).")
     time.sleep(3)
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.5 Slug Then Title + Draft Reuse + Category Label"
+        description="Blogger Selenium Auto Upload - v7.6 Live Permalink Schema Sync + Slug Then Title + Draft Reuse"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -938,7 +1012,7 @@ def main():
         return
 
     print("=" * 72)
-    print(" VERSI SCRIPT  : v7.5-SLUG-THEN-TITLE + DRAFT-REUSE + CATEGORY-LABEL")
+    print(" VERSI SCRIPT  : v7.6-LIVE-URL-SCHEMA + SLUG-THEN-TITLE + DRAFT-REUSE")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -984,10 +1058,6 @@ def main():
                 )
                 assert_html_no_base64(post_data["html"])
 
-                GENERATED_HTML_DIR.mkdir(parents=True, exist_ok=True)
-                out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
-                out_file.write_text(post_data["html"], encoding="utf-8")
-
                 category_only = post_data.get("category", "Produk").strip()
 
                 # --- TAHAP 1: Judul pendek "{Kategori} {Nomor}" -> Publish untuk mengunci URL ---
@@ -1001,10 +1071,24 @@ def main():
                 paste_html_to_editor(driver, post_data["html"])
                 click_publish(driver, wait)
 
-                # --- TAHAP 2: Buka ulang postingan yang sama -> ganti ke judul asli -> Update ---
-                print(f"[TAHAP 2] Membuka ulang editor untuk ganti judul asli: {post_data['title']}")
+                # --- TAHAP 2: Buka ulang postingan yang sama -> ambil live URL -> sinkron schema & ganti judul asli -> Update ---
+                print(f"[TAHAP 2] Membuka ulang editor untuk sinkron URL schema & ganti judul asli: {post_data['title']}")
                 driver.get(edit_url)
                 time.sleep(3)
+
+                live_url = get_live_permalink_url(driver)
+                final_html = post_data["html"]
+                if live_url:
+                    print(f"[OK] Live Permalink terdeteksi: {live_url}")
+                    final_html = replace_schema_urls(final_html, post_data["slug"], live_url)
+                    paste_html_to_editor(driver, final_html)
+                else:
+                    print("[INFO] Live Permalink tidak terdeteksi, mempertahankan HTML awal.")
+
+                GENERATED_HTML_DIR.mkdir(parents=True, exist_ok=True)
+                out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
+                out_file.write_text(final_html, encoding="utf-8")
+
                 fill_post_title(driver, post_data["title"])
                 click_update(driver, wait)
 
@@ -1012,7 +1096,7 @@ def main():
                 save_history(history)
                 sukses += 1
                 print(
-                    f"[SELESAI] URL: {short_title_for_slug} | Judul: {post_data['title']} | {out_file.name}"
+                    f"[SELESAI] URL: {live_url or short_title_for_slug} | Judul: {post_data['title']} | {out_file.name}"
                 )
                 time.sleep(2)
 
