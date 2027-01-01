@@ -6568,6 +6568,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PUTTY-BEIGE-172",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-putty-beige-172",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-172.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-172.webp"
+    ],
+    "description": "Dinding panel bergaya Regence Prancis dengan ukiran ornamen halus dan arsitektur simetris. Permukaan berwarna krem lembut tanpa serat kayu terlihat, menciptakan kesan elegan dan tenang.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief floral",
+        "Bentuk lengkungan klasik",
+        "Panel vertikal terstruktur",
+        "Warna netral lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PUTTY-BEIGE-173",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-putty-beige-173",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-173.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-173.webp"
+    ],
+    "description": "Dinding dengan panel ukiran klasik berwarna krem lembut, memiliki tekstur halus seperti plester kapur. Bentuk simetris dengan ornamen melengkung dan tiang dekoratif di tengah.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir melengkung",
+        "Tiang kolom vertikal",
+        "Panel dinding simetris",
+        "Warna krem lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PUTTY-BEIGE-174",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-putty-beige-174",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-174.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-174.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran ornamen klasik dengan warna krem lembut dan tekstur halus. Tidak ada kaki terlihat karena desainnya adalah dinding panel, bukan furnitur berdiri.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir melengkung",
+        "Warna krem lembut",
+        "Tekstur halus tanpa serat",
+        "Tidak ada kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PUTTY-BEIGE-175",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-putty-beige-175",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-175.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-175.webp"
+    ],
+    "description": "Dinding panel kayu dengan ukiran ornamen klasik dan arched frame yang elegan. Permukaannya halus berwarna krem muda, tanpa serat atau kaki terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Panel dinding melengkung",
+        "Warna krem lembut",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PUTTY-BEIGE-176",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-putty-beige-176",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-176.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-putty-beige-176.webp"
+    ],
+    "description": "Dinding dengan panel kayu berukir halus berwarna krem lembut, menampilkan serat alami yang samar. Bentuknya geometris simetris dengan tepi melengkung dan ornamen klasik.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel ukir bergaya barok",
+        "Warna pastel lembut",
+        "Bentuk simetris",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
