@@ -2733,6 +2733,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-332",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-332",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-332.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-332.webp"
+    ],
+    "description": "Dinding ini menampilkan panel kayu dengan ukiran ornamen klasik yang rumit, berwarna krem lembut seperti liwat. Bentuknya simetris dan elegan, tanpa serat atau kaki yang terlihat karena merupakan struktur dinding.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Warna krem lembut",
+        "Bentuk simetris",
+        "Struktur dinding"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-333",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-333",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-333.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-333.webp"
+    ],
+    "description": "Dinding panel bergaya Eropa dengan ukiran ornamen halus dan lengkungan arsitektural. Permukaannya berwarna krem lembut seperti batu kapur, tanpa serat kayu terlihat karena bukan elemen furnitur.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Lengkungan arsitektural",
+        "Warna krem lembut",
+        "Panel dinding klasik"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-334",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-334",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-334.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-334.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris dan bingkai arched yang elegan. Permukaannya halus berwarna krem lembut, tanpa serat kayu terlihat karena bukan objek furnitur melainkan dinding.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief floral",
+        "Bingkai arched tinggi",
+        "Panel vertikal berulang",
+        "Warna krem netral"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-335",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-335",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-335.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-335.webp"
+    ],
+    "description": "Dinding panel bergaya Eropa dengan ukiran ornamen klasik dan lengkungan arsitektural. Permukaannya halus berwarna krem lembut, tanpa serat kayu terlihat karena menggunakan papan solid yang diproses.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Lengkungan arsitektural",
+        "Warna krem lembut",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-336",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-336",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-336.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-336.webp"
+    ],
+    "description": "Dinding dengan panel ukiran halus dan lengkungan arsitektural, dipadukan dengan aksen dekoratif di bagian atas dan bawah. Permukaannya tampak rata tanpa serat kayu yang terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel ukiran ornamen",
+        "Lengkungan arsitektural",
+        "Warna netral lembut",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
