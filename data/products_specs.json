@@ -5254,6 +5254,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-SAGE-STONE-94",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-94",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-94.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-94.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik dan kolom vertikal yang halus. Permukaannya berwarna lembut seperti batu kapur, tanpa serat kayu terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief elegan",
+        "Kolom vertikal bergaris",
+        "Warna abu-abu muda",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-SAGE-STONE-95",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-95",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-95.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-95.webp"
+    ],
+    "description": "Permukaan datar dengan ukiran relief halus di bagian atas dan bawah, dipisahkan oleh panel vertikal. Warna abu-abu lembut menciptakan kesan elegan tanpa menonjolkan tekstur serat kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ukiran floral simetris",
+        "Panel dinding terstruktur",
+        "Warna netral monokrom"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-SAGE-STONE-96",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-96",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-96.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-96.webp"
+    ],
+    "description": "Dinding panel bergaya neoklasik dengan ukiran ornamen simetris dan tiang kolom vertikal. Permukaan halus berwarna hijau keabu-abuan, tanpa serat kayu terlihat karena tidak ada elemen kursi atau meja.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief klasik",
+        "Tiang kolom terukir",
+        "Panel dinding bergaya barok",
+        "Warna lime wash lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-SAGE-STONE-97",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-97",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-97.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-97.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran ornamen klasik dengan warna hijau sage lembut. Permukaan halus tanpa serat kayu terlihat, hanya detail relief yang menonjol.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral terukir",
+        "Panel dinding vertikal",
+        "Warna hijau sage lembut",
+        "Detil relief elegan"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-SAGE-STONE-98",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-98",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-98.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-sage-stone-98.webp"
+    ],
+    "description": "Kursi ini memiliki desain klasik dengan panel dinding yang rumit dan ornamen ukiran. Permukaannya halus berwarna hijau keabu-abuan, tanpa serat kayu terlihat karena menggunakan papan utuh.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran melingkar",
+        "Panel dinding vertikal",
+        "Warna hijau keabu-abuan",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
