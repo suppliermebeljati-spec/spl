@@ -765,6 +765,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PALE-ALABASTER-173",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-pale-alabaster-173",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-173.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-173.webp"
+    ],
+    "description": "Kursi ini memiliki desain minimalis dengan permukaan rata dan tanpa serat kayu yang terlihat. Warna putihnya lembut, menciptakan kesan bersih dan elegan di ruang makan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Permukaan rata tanpa tekstur",
+        "Warna putih lembut",
+        "Desain minimalis modern"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PALE-ALABASTER-174",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-pale-alabaster-174",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-174.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-174.webp"
+    ],
+    "description": "Dinding hias dengan panel ukiran ornamen klasik berwarna putih pudar, tanpa elemen kayu atau serat terlihat. Tidak ada kaki furniture yang tampak karena ini adalah dinding dekoratif.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok halus",
+        "Bentuk geometris simetris",
+        "Warna alabaster lembut",
+        "Permukaan mulus tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PALE-ALABASTER-175",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-pale-alabaster-175",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-175.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-175.webp"
+    ],
+    "description": "Dinding dengan panel ukiran klasik berwarna putih pudar, menampilkan ornamen barok halus di bagian atas dan bawah. Permukaan rata tanpa serat kayu terlihat karena tidak ada elemen furnitur yang terpasang.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding simetris",
+        "Warna putih alabaster",
+        "Permukaan halus polos"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PALE-ALABASTER-176",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-pale-alabaster-176",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-176.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-176.webp"
+    ],
+    "description": "Permukaan kayu tampak halus dengan serat yang tidak terlihat jelas, dipadukan dengan warna putih lembut seperti alabaster. Tidak ada kaki yang terlihat; desainnya menonjolkan dinding panel sebagai elemen utama ruangan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok klasik",
+        "Warna putih alabaster lembut",
+        "Permukaan halus tanpa serat terlihat",
+        "Tanpa kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PALE-ALABASTER-177",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-pale-alabaster-177",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-177.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-pale-alabaster-177.webp"
+    ],
+    "description": "Dinding hias dengan panel ukiran ornamen barok, berwarna putih pudar seperti alabaster. Tidak ada elemen kayu terlihat; hanya relief dinding dan lantai parket.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok halus",
+        "Panel dinding simetris",
+        "Lantai parket motif herringbone",
+        "Warna putih lembut"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
