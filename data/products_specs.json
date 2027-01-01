@@ -2623,6 +2623,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-PARISIAN-GREIGE-97",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-97",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-97.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-97.webp"
+    ],
+    "description": "Dinding panel bergaya Eropa dengan ukiran ornamen halus dan warna abu-abu lembut. Tidak terlihat serat kayu, kaki, atau tepi yang menonjol karena desain dinding tanpa struktur furnitur fisik.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief klasik",
+        "Warna abu-abu netral",
+        "Panel vertikal simetris",
+        "Bentuk arkaik tengah"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-PARISIAN-GREIGE-98",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-98",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-98.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-98.webp"
+    ],
+    "description": "Permukaan dinding menampilkan panel kayu dengan ukiran ornamen klasik yang halus. Warna abu-abu lembut memberikan kesan elegan tanpa menonjolkan serat alami.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ukiran floral rumit",
+        "Panel arched simetris",
+        "Borders geometris rapi",
+        "Finishing matte merata"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-PARISIAN-GREIGE-99",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-99",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-99.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-parisian-greige-99.webp"
+    ],
+    "description": "Dinding panel bergaya Eropa dengan ukiran ornamen halus dan permukaan berwarna abu-abu lembut. Tidak terlihat serat kayu, kaki, atau tepi yang menonjol karena desain dinding ini.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief klasik",
+        "Permukaan halus tanpa tekstur",
+        "Warna netral seragam",
+        "Struktur dinding penuh"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-330",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-330",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-330.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-330.webp"
+    ],
+    "description": "Dinding hias bergaya Eropa dengan panel ukiran ornamen klasik dan tiang kolom vertikal. Permukaannya halus berwarna krem pucat, tanpa serat kayu terlihat karena bukan objek furnitur.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding simetris",
+        "Tiang kolom dekoratif",
+        "Warna krem lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BOISERIE-EROPA-LIMEWASH-TRAVERTINE-CREAM-331",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-331",
+    "image": "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-331.webp",
+    "images": [
+      "images/wall-panel-klasik-boiserie-eropa-limewash-travertine-cream-331.webp"
+    ],
+    "description": "Dinding panel bergaya Eropa dengan ukiran ornamen klasik, berwarna krem lembut seperti kapur. Tidak ada kaki atau serat kayu yang terlihat karena permukaan dinding halus dan rata.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief melengkung",
+        "Panel simetris tinggi",
+        "Warna netral lembut",
+        "Permukaan halus tanpa tekstur"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
