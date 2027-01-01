@@ -3390,6 +3390,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-EROPA-LIMEWASH-PUTTY-BEIGE-73",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-73",
+    "image": "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-73.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-73.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik berwarna krem lembut, tanpa serat kayu terlihat. Permukaan halus dan rata dengan tepi melengkung elegan serta kaki tidak tampak.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief simetris",
+        "Bentuk geometris terstruktur",
+        "Warna netral monokromatik",
+        "Permukaan mulus tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-EROPA-LIMEWASH-PUTTY-BEIGE-74",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-74",
+    "image": "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-74.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-74.webp"
+    ],
+    "description": "Dinding dengan panel ukiran ornamen klasik berwarna krem lembut, tanpa serat kayu terlihat. Permukaan halus dan rata, dipisahkan oleh garis-garis vertikal yang rapi.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral terukir",
+        "Panel dinding simetris",
+        "Bordes atas bergigi",
+        "Warna netral krem"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-EROPA-LIMEWASH-PUTTY-BEIGE-75",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-75",
+    "image": "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-75.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-75.webp"
+    ],
+    "description": "Dinding panel kayu dengan ukiran ornamen klasik dan warna krem lembut. Permukaan halus tanpa serat terlihat, dipadukan dengan lantai kayu jati motif herringbone.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Warna krem lembut",
+        "Permukaan halus",
+        "Lantai motif herringbone"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-EROPA-LIMEWASH-PUTTY-BEIGE-76",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-76",
+    "image": "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-76.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-76.webp"
+    ],
+    "description": "Dinding dihiasi panel kayu dengan ukiran ornamen klasik yang halus, berwarna krem lembut. Permukaan rata tanpa serat terlihat jelas, dipadukan dengan aksen relief simetris di bagian atas dan bawah.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ukiran ornamen klasik",
+        "Warna krem lembut",
+        "Permukaan rata halus",
+        "Ornamen simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-EROPA-LIMEWASH-PUTTY-BEIGE-77",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-77",
+    "image": "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-77.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-eropa-limewash-putty-beige-77.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik yang halus, berwarna krem lembut seperti cat liat. Tidak terlihat serat kayu atau kaki karena seluruh permukaan adalah panel datar tanpa struktur terbuka.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief elegan",
+        "Permukaan halus seragam",
+        "Warna netral hangat",
+        "Struktur dinding penuh"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
