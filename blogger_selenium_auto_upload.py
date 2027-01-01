@@ -226,11 +226,9 @@ def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
     """
     driver.switch_to.default_content()
     draft_xpaths = [
-        # Cari elemen status Draft/Draf lalu klik container baris postingan terdekatnya
         "//*[(normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draft' "
         "or normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draf')]"
         "/ancestor::*[contains(@class,'oqIa7e') or self::li or self::div[@role='listitem']][1]",
-        # Alternatif: link edit yang satu baris dengan label Draft/Draf
         "//a[contains(@href,'/blog/post/edit/') and (ancestor::*[contains(., 'Draft')] or ancestor::*[contains(., 'Draf')])]",
     ]
 
@@ -245,7 +243,6 @@ def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
                 )
                 time.sleep(0.3)
 
-                # Prioritaskan klik overlay .azat atau link judul jika ada di dalam kartu draft
                 targets = item.find_elements(
                     By.CSS_SELECTOR, "a[href*='/blog/post/edit/'], .azat, .wCHCXe"
                 )
@@ -858,9 +855,53 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
     print("[PERINGATAN] Tombol konfirmasi Publish tidak muncul, cek jendela browser.")
 
 
+def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
+    """Klik tombol Update / Perbarui setelah mengganti judul ke judul asli."""
+    driver.switch_to.default_content()
+    upd_selectors = [
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Update" i]'),
+        (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Perbarui" i]'),
+        (By.CSS_SELECTOR, 'button[aria-label*="Update" i]'),
+        (
+            By.XPATH,
+            "//*[@role='button' and (contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'update') "
+            "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'perbarui'))]",
+        ),
+    ]
+
+    upd_btn = None
+    end_time = time.time() + 15
+    while time.time() < end_time and upd_btn is None:
+        for by, locator in upd_selectors:
+            els = driver.find_elements(by, locator)
+            for el in els:
+                try:
+                    if el.is_displayed():
+                        upd_btn = el
+                        break
+                except Exception:
+                    continue
+            if upd_btn is not None:
+                break
+        if upd_btn is None:
+            time.sleep(0.5)
+
+    if upd_btn is None:
+        raise RuntimeError("Tombol Update / Perbarui tidak ditemukan.")
+
+    driver.execute_script("arguments[0].scrollIntoView({block:'center'});", upd_btn)
+    time.sleep(0.5)
+    try:
+        upd_btn.click()
+    except Exception:
+        driver.execute_script("arguments[0].click();", upd_btn)
+    print("[OK] Tombol Update diklik (judul asli tersimpan, permalink tetap pendek).")
+    time.sleep(3)
+
+
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.4 Draft Reuse + Category Label"
+        description="Blogger Selenium Auto Upload - v7.5 Slug Then Title + Draft Reuse + Category Label"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -896,12 +937,12 @@ def main():
         print(f"[INFO] Tidak ada gambar baru di folder: {images_dir}")
         return
 
-    print("=" * 68)
-    print(" VERSI SCRIPT  : v7.4-DRAFT-REUSE + CATEGORY-LABEL + ROBUST-PUBLISH")
+    print("=" * 72)
+    print(" VERSI SCRIPT  : v7.5-SLUG-THEN-TITLE + DRAFT-REUSE + CATEGORY-LABEL")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
-    print("=" * 68)
+    print("=" * 72)
 
     acquire_lock()
     run_profile = prepare_temp_profile(master_dir, args.profile)
@@ -930,6 +971,9 @@ def main():
                 open_existing_draft_or_create_new(driver, timeout=30)
                 time.sleep(2)
 
+                # Simpan URL halaman edit postingan ini agar mudah dibuka ulang di Tahap 2
+                edit_url = driver.current_url
+
                 img_url = upload_image_and_cut_https_url(driver, wait, p, timeout=60)
                 print(f"[OK] URL HTTPS resolusi penuh: {img_url}")
 
@@ -944,20 +988,31 @@ def main():
                 out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
                 out_file.write_text(post_data["html"], encoding="utf-8")
 
-                # Label HANYA kategori produk saja
-                category_only = post_data.get("category", "")
+                category_only = post_data.get("category", "Produk").strip()
 
-                fill_post_title(driver, post_data["title"])
+                # --- TAHAP 1: Judul pendek "{Kategori} {Nomor}" -> Publish untuk mengunci URL ---
+                nomor_url = len(history) + 1
+                short_title_for_slug = f"{category_only} {nomor_url}"
+                print(f"[TAHAP 1] Set judul sementara (kunci URL): {short_title_for_slug}")
+
+                fill_post_title(driver, short_title_for_slug)
                 fill_post_labels(driver, category_only)
                 fill_search_description(driver, post_data["description"])
                 paste_html_to_editor(driver, post_data["html"])
                 click_publish(driver, wait)
 
+                # --- TAHAP 2: Buka ulang postingan yang sama -> ganti ke judul asli -> Update ---
+                print(f"[TAHAP 2] Membuka ulang editor untuk ganti judul asli: {post_data['title']}")
+                driver.get(edit_url)
+                time.sleep(3)
+                fill_post_title(driver, post_data["title"])
+                click_update(driver, wait)
+
                 history.add(p.name)
                 save_history(history)
                 sukses += 1
                 print(
-                    f"[SELESAI] {category_only} | {post_data['style']} | {out_file.name}"
+                    f"[SELESAI] URL: {short_title_for_slug} | Judul: {post_data['title']} | {out_file.name}"
                 )
                 time.sleep(2)
 
@@ -970,9 +1025,9 @@ def main():
                 except Exception:
                     pass
 
-        print("\n" + "=" * 68)
+        print("\n" + "=" * 72)
         print(f" REKAP: {sukses} berhasil, {gagal} gagal dari {len(files)} gambar.")
-        print("=" * 68)
+        print("=" * 72)
     finally:
         if driver:
             try:
