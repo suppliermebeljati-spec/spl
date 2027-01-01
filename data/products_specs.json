@@ -1307,6 +1307,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PARISIAN-GREIGE-126",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-parisian-greige-126",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-126.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-126.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen barok yang halus, berwarna abu-abu lembut seperti limewash. Tidak terlihat serat kayu atau kaki karena permukaan rata dan tertutup relief.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen barok di atas panel tengah",
+        "Ukiran melengkung simetris",
+        "Warna abu-abu lembut seragam",
+        "Permukaan dinding tanpa celah"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PARISIAN-GREIGE-127",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-parisian-greige-127",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-127.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-127.webp"
+    ],
+    "description": "Kursi ini memiliki desain klasik dengan panel dinding yang rumit dan ornamen barok. Permukaannya berwarna abu-abu lembut seperti kapur, tanpa serat kayu terlihat jelas.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen barok rumit",
+        "Warna abu-abu lembut",
+        "Panel dinding klasik",
+        "Tidak ada kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PARISIAN-GREIGE-128",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-parisian-greige-128",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-128.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-128.webp"
+    ],
+    "description": "Permukaan kayu tampak halus dengan serat alami yang tersusun rapi, dipadukan warna abu-abu lembut. Kaki meja tidak terlihat karena desain minimalis tanpa struktur penyangga eksplisit.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Papan kayu utuh tanpa sambungan",
+        "Serat kayu alami terlihat jelas",
+        "Permukaan halus dan rata",
+        "Warna abu-abu netral"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PARISIAN-GREIGE-129",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-parisian-greige-129",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-129.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-129.webp"
+    ],
+    "description": "Permukaan datar dengan ukiran ornamen klasik di tepi dan tengah. Warna abu-abu lembut menciptakan kesan elegan tanpa serat kayu terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok",
+        "Permukaan halus rata",
+        "Warna netral monokrom"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-BAROK-ITALIA-LIMEWASH-PARISIAN-GREIGE-130",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-barok-italia-limewash-parisian-greige-130",
+    "image": "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-130.webp",
+    "images": [
+      "images/wall-panel-klasik-barok-italia-limewash-parisian-greige-130.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen halus dan simetris. Permukaan berwarna abu-abu lembut tanpa serat kayu terlihat, dipadukan dengan lantai kayu jati berpolos.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief dinding",
+        "Warna abu-abu netral",
+        "Lantai kayu polos",
+        "Struktur panel vertikal"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
