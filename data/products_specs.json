@@ -4486,6 +4486,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-PALE-ALABASTER-314",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-314",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-314.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-314.webp"
+    ],
+    "description": "Panel dinding dengan ukiran ornamen klasik yang halus, berwarna putih pudar seperti kapur. Permukaannya rata tanpa serat kayu terlihat, dipadukan dengan balok bawah yang sederhana.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief elegan",
+        "Warna putih lembut",
+        "Bentuk geometris simetris",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-PALE-ALABASTER-315",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-315",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-315.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-315.webp"
+    ],
+    "description": "Kursi ini memiliki desain minimalis dengan permukaan datar dan kaki ramping. Warna kayu terlihat lembut, memberikan kesan hangat namun tetap elegan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Permukaan halus",
+        "Kaki ramping",
+        "Warna netral",
+        "Desain minimalis"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-PALE-ALABASTER-316",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-316",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-316.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-316.webp"
+    ],
+    "description": "Dinding panel berwarna putih lembut dengan ornamen ukiran halus dan simetris. Terlihat bentuk geometris klasik tanpa serat kayu yang jelas, serta tepi melengkung elegan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran halus",
+        "Bentuk geometris klasik",
+        "Warna putih lembut",
+        "Tepi melengkung elegan"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-PALE-ALABASTER-317",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-317",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-317.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-317.webp"
+    ],
+    "description": "Dinding ruangan menampilkan panel ukiran ornamen klasik dengan warna putih lembut dan tekstur halus. Tidak ada elemen kayu atau serat yang terlihat, hanya detail relief arsitektural.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief dinding",
+        "Warna putih lembut",
+        "Struktur simetris",
+        "Detil ukiran klasik"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-NEOKLASIK-LOUIS-XVI-LIMEWASH-PALE-ALABASTER-318",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-318",
+    "image": "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-318.webp",
+    "images": [
+      "images/wall-panel-klasik-neoklasik-louis-xvi-limewash-pale-alabaster-318.webp"
+    ],
+    "description": "Dinding ini menampilkan panel ukiran ornamen klasik dengan tepi melengkung dan detail relief halus. Permukaannya berwarna putih pudar seperti kapur, tanpa serat kayu terlihat karena tidak ada elemen furnitur.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief dinding",
+        "Panel ukir simetris",
+        "Warna putih pudar",
+        "Tiang kolom dekoratif"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
