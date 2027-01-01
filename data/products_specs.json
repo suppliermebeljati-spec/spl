@@ -6130,6 +6130,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PARISIAN-GREIGE-268",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-parisian-greige-268",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-268.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-268.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris dan garis melengkung halus. Permukaan berwarna abu-abu lembut tanpa serat kayu terlihat, dipadukan dengan lantai kayu ringan di bagian bawah.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief melingkar",
+        "Garis dinding vertikal",
+        "Panel dekoratif besar",
+        "Warna netral monokrom"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PARISIAN-GREIGE-269",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-parisian-greige-269",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-269.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-269.webp"
+    ],
+    "description": "Dinding panel kayu dengan ukiran ornamen klasik, warna abu-abu lembut seperti limewash. Permukaan halus tanpa serat terlihat jelas, dipadukan dengan lantai kayu ringan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief dinding",
+        "Warna abu-abu lembut",
+        "Permukaan halus rata",
+        "Lantai kayu herringbone"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PARISIAN-GREIGE-270",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-parisian-greige-270",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-270.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-270.webp"
+    ],
+    "description": "Panel dinding dengan ukiran ornamen klasik yang halus, berwarna abu-abu lembut seperti kapur. Permukaannya rata tanpa serat kayu terlihat, dipadukan dengan detail relief di bagian atas dan bawah.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok",
+        "Warna abu-abu netral",
+        "Permukaan halus rata",
+        "Bentuk geometris simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PARISIAN-GREIGE-271",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-parisian-greige-271",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-271.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-271.webp"
+    ],
+    "description": "Dinding dihiasi panel kayu dengan ukiran ornamen klasik yang halus, berwarna abu-abu lembut. Permukaan tampak rata tanpa serat kayu terlihat jelas.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Warna abu-abu lembut",
+        "Permukaan halus rata",
+        "Tanpa kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-PARISIAN-GREIGE-272",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-parisian-greige-272",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-272.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-parisian-greige-272.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen melengkung di bagian atas dan bawah, dipisahkan oleh garis vertikal halus. Permukaannya berwarna abu-abu lembut (greige) dengan tekstur halus seperti cat kapur atau limewash.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melengkung",
+        "Garis vertikal halus",
+        "Warna greige lembut",
+        "Tekstur halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
