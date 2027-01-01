@@ -194,6 +194,82 @@ def wait_for_blogger_login(
     )
 
 
+def clear_editor_content(driver: webdriver.Chrome) -> None:
+    """Mengosongkan isi CodeMirror atau textarea di editor HTML Blogger."""
+    ensure_html_view(driver)
+    driver.execute_script(
+        """
+        const cmEl = document.querySelector('.CodeMirror');
+        if (cmEl && cmEl.CodeMirror) {
+            cmEl.CodeMirror.setValue('');
+            cmEl.CodeMirror.save();
+            return;
+        }
+        const tas = Array.from(document.querySelectorAll('textarea'));
+        const ta = tas.find(el => {
+            const r = el.getBoundingClientRect();
+            return r.width > 50 && r.height > 50;
+        }) || tas[0];
+        if (ta) {
+            ta.value = '';
+            ta.dispatchEvent(new Event('input', { bubbles: true }));
+            ta.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+        """
+    )
+
+
+def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
+    """
+    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman daftar postingan Blogger.
+    Jika ketemu, langsung diklik agar bisa diedit menjadi postingan baru.
+    """
+    driver.switch_to.default_content()
+    draft_xpaths = [
+        # Cari elemen status Draft/Draf lalu klik container baris postingan terdekatnya
+        "//*[(normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draft' "
+        "or normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draf')]"
+        "/ancestor::*[contains(@class,'oqIa7e') or self::li or self::div[@role='listitem']][1]",
+        # Alternatif: link edit yang satu baris dengan label Draft/Draf
+        "//a[contains(@href,'/blog/post/edit/') and (ancestor::*[contains(., 'Draft')] or ancestor::*[contains(., 'Draf')])]",
+    ]
+
+    for xp in draft_xpaths:
+        items = driver.find_elements(By.XPATH, xp)
+        for item in items:
+            try:
+                if not item.is_displayed():
+                    continue
+                driver.execute_script(
+                    "arguments[0].scrollIntoView({block:'center'});", item
+                )
+                time.sleep(0.3)
+
+                # Prioritaskan klik overlay .azat atau link judul jika ada di dalam kartu draft
+                targets = item.find_elements(
+                    By.CSS_SELECTOR, "a[href*='/blog/post/edit/'], .azat, .wCHCXe"
+                )
+                click_target = targets[0] if targets else item
+                try:
+                    click_target.click()
+                except Exception:
+                    try:
+                        ActionChains(driver).move_to_element(click_target).click().perform()
+                    except Exception:
+                        driver.execute_script("arguments[0].click();", click_target)
+
+                time.sleep(2.5)
+                if "/blog/post/edit/" in driver.current_url:
+                    print(
+                        f"[OK] Draft ditemukan & dibuka untuk diedit ulang: {driver.current_url}"
+                    )
+                    return True
+            except Exception:
+                continue
+
+    return False
+
+
 def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
     print(f"[DEBUG] URL sekarang: {driver.current_url}")
     end_time = time.time() + timeout
@@ -247,6 +323,25 @@ def click_new_post_button(driver: webdriver.Chrome, timeout: int = 30) -> None:
     raise RuntimeError(
         f"Tombol Create New Post tidak bisa diklik. URL terakhir: {driver.current_url}"
     )
+
+
+def open_existing_draft_or_create_new(
+    driver: webdriver.Chrome, timeout: int = 30
+) -> bool:
+    """
+    Cek apakah ada Draft di dashboard Blogger.
+    - Jika ada: buka Draft tersebut dan kosongkan isi editor (return True).
+    - Jika tidak ada: klik tombol Create New Post (return False).
+    """
+    if try_open_existing_draft(driver):
+        time.sleep(1.5)
+        clear_editor_content(driver)
+        print("[OK] Isi HTML lama di dalam Draft sudah dikosongkan.")
+        return True
+
+    print("[INFO] Tidak ada Draft ditemukan, membuat postingan baru...")
+    click_new_post_button(driver, timeout=timeout)
+    return False
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
@@ -568,24 +663,12 @@ def fill_post_title(driver: webdriver.Chrome, title: str) -> None:
     print("[PERINGATAN] Kolom judul tidak ditemukan.")
 
 
-def fill_post_labels(driver: webdriver.Chrome, labels: list[str] | str) -> None:
+def fill_post_labels(driver: webdriver.Chrome, category_label: str) -> None:
     """
-    Mengisi kolom 'Labels' / 'Label' di panel kanan Blogger (dipisah koma).
+    Mengisi kolom 'Labels' / 'Label' di panel kanan Blogger
+    HANYA dengan kategori produk saja.
     """
-    if isinstance(labels, (list, tuple, set)):
-        clean_labels = [str(x).strip() for x in labels if str(x).strip()]
-        # Hapus duplikat dengan mempertahankan urutan
-        seen = set()
-        unique_labels = []
-        for lbl in clean_labels:
-            k = lbl.lower()
-            if k not in seen:
-                seen.add(k)
-                unique_labels.append(lbl)
-        label_str = ", ".join(unique_labels)
-    else:
-        label_str = str(labels or "").strip()
-
+    label_str = str(category_label or "").strip()
     if not label_str:
         return
 
@@ -602,7 +685,6 @@ def fill_post_labels(driver: webdriver.Chrome, labels: list[str] | str) -> None:
             'input[placeholder*="labels" i]',
         ]
 
-        # Pastikan panel Labels terbuka jika tertutup
         label_el = None
         for sel in label_input_selectors:
             els = driver.find_elements(By.CSS_SELECTOR, sel)
@@ -638,7 +720,7 @@ def fill_post_labels(driver: webdriver.Chrome, labels: list[str] | str) -> None:
             label_el.send_keys(Keys.CONTROL, "a")
             label_el.send_keys(label_str)
             label_el.send_keys(Keys.ENTER)
-            print(f"[OK] Label diisi: {label_str}")
+            print(f"[OK] Label (kategori saja) diisi: {label_str}")
             time.sleep(0.5)
         else:
             print("[PERINGATAN] Kolom Labels tidak ditemukan di panel kanan.")
@@ -712,7 +794,6 @@ def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
 
 
 def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    """Klik tombol Publish (fleksibel untuk ikon/spasi di dalamnya) lalu Confirm."""
     driver.switch_to.default_content()
     pub_selectors = [
         (By.CSS_SELECTOR, 'div[role="button"][aria-label*="Publish" i]'),
@@ -779,7 +860,7 @@ def click_publish(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.3 CUT Editor HTML + Labels + Robust Publish"
+        description="Blogger Selenium Auto Upload - v7.4 Draft Reuse + Category Label"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -816,7 +897,7 @@ def main():
         return
 
     print("=" * 68)
-    print(" VERSI SCRIPT  : v7.3-CUT-EDITOR-HTML + LABELS + ROBUST-PUBLISH")
+    print(" VERSI SCRIPT  : v7.4-DRAFT-REUSE + CATEGORY-LABEL + ROBUST-PUBLISH")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -845,8 +926,9 @@ def main():
                     time.sleep(2.5)
                     accept_cookies_recursive(driver)
 
-                click_new_post_button(driver, timeout=30)
-                time.sleep(2.5)
+                # Cek Draft dulu: jika ada pakai & kosongkan, jika tidak ada klik Create New Post
+                open_existing_draft_or_create_new(driver, timeout=30)
+                time.sleep(2)
 
                 img_url = upload_image_and_cut_https_url(driver, wait, p, timeout=60)
                 print(f"[OK] URL HTTPS resolusi penuh: {img_url}")
@@ -862,14 +944,11 @@ def main():
                 out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
                 out_file.write_text(post_data["html"], encoding="utf-8")
 
-                # Ambil label dari post_data (prioritas labels -> category + style)
-                labels = post_data.get("labels") or [
-                    post_data.get("category", ""),
-                    post_data.get("style", ""),
-                ]
+                # Label HANYA kategori produk saja
+                category_only = post_data.get("category", "")
 
                 fill_post_title(driver, post_data["title"])
-                fill_post_labels(driver, labels)
+                fill_post_labels(driver, category_only)
                 fill_search_description(driver, post_data["description"])
                 paste_html_to_editor(driver, post_data["html"])
                 click_publish(driver, wait)
@@ -878,7 +957,7 @@ def main():
                 save_history(history)
                 sukses += 1
                 print(
-                    f"[SELESAI] {post_data['category']} | {post_data['style']} | {out_file.name}"
+                    f"[SELESAI] {category_only} | {post_data['style']} | {out_file.name}"
                 )
                 time.sleep(2)
 
