@@ -221,7 +221,7 @@ def clear_editor_content(driver: webdriver.Chrome) -> None:
 
 def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
     """
-    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman filter Draft Blogger.
+    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman daftar postingan Blogger.
     Jika ketemu, langsung diklik agar bisa diedit menjadi postingan baru.
     """
     driver.switch_to.default_content()
@@ -342,6 +342,14 @@ def open_existing_draft_or_create_new(
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
+    # Tutup sisa menu/overlay lama jika ada
+    driver.switch_to.default_content()
+    try:
+        ActionChains(driver).send_keys(Keys.ESCAPE).perform()
+        time.sleep(0.5)
+    except Exception:
+        pass
+
     if driver.find_elements(By.CSS_SELECTOR, 'input[type="file"]'):
         return
 
@@ -443,7 +451,7 @@ def wait_for_file_input_any_frame(driver: webdriver.Chrome, timeout: int = 25):
     return None
 
 
-def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 60) -> bool:
+def wait_and_select_original_size(driver: webdriver.Chrome, timeout: int = 120) -> bool:
     print("[INFO] Menunggu proses upload gambar selesai & dialog 'Choose a layout.' muncul...")
     end_time = time.time() + timeout
     layout_handled = False
@@ -623,7 +631,7 @@ def cut_editor_html_and_extract_url(driver: webdriver.Chrome, timeout: int = 30)
 
 
 def upload_image_and_cut_https_url(
-    driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 60
+    driver: webdriver.Chrome, wait: WebDriverWait, image_path: Path, timeout: int = 120
 ) -> str:
     open_upload_from_computer(driver, wait)
 
@@ -970,7 +978,7 @@ def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.7 Draft URL + Wall Panel Klasik + Live URL Schema"
+        description="Blogger Selenium Auto Upload - v7.8 Draft URL + Wall Panel Klasik + Timeout 120 + Live URL Schema"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -1007,7 +1015,7 @@ def main():
         return
 
     print("=" * 72)
-    print(" VERSI SCRIPT  : v7.7-DRAFT-URL + WALL-PANEL-KLASIK + LIVE-URL-SCHEMA")
+    print(" VERSI SCRIPT  : v7.8-DRAFT-URL + WALL-PANEL-KLASIK + ESC-RESET + T120")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -1016,7 +1024,6 @@ def main():
     acquire_lock()
     run_profile = prepare_temp_profile(master_dir, args.profile)
     driver = None
-    posts_url = f"https://www.blogger.com/blog/posts/{blog_id}"
     drafts_url = f"https://www.blogger.com/blog/posts/{blog_id}?q=status%3Adraft"
     sukses = 0
     gagal = 0
@@ -1044,7 +1051,7 @@ def main():
                 # Simpan URL halaman edit postingan ini agar mudah dibuka ulang di Tahap 2
                 edit_url = driver.current_url
 
-                img_url = upload_image_and_cut_https_url(driver, wait, p, timeout=60)
+                img_url = upload_image_and_cut_https_url(driver, wait, p, timeout=120)
                 print(f"[OK] URL HTTPS resolusi penuh: {img_url}")
 
                 post_data = build_pdp_html(
@@ -1100,8 +1107,10 @@ def main():
                 gagal += 1
                 print(f"[GAGAL] {p.name} -> {err}")
                 try:
+                    driver.switch_to.default_content()
+                    ActionChains(driver).send_keys(Keys.ESCAPE).perform()
                     driver.get(drafts_url)
-                    time.sleep(2)
+                    time.sleep(3.5)
                 except Exception:
                     pass
 
