@@ -14909,6 +14909,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-DOVE-GREY-36",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-dove-grey-36",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-36.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-36.webp"
+    ],
+    "description": "Kursi ini memiliki permukaan datar dengan ukiran ornamen klasik yang halus. Warna lilin abu-abu memberikan kesan lembut dan elegan pada seluruh bagian kursi.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ukiran relief dinding",
+        "Warna lilin abu-abu",
+        "Permukaan rata",
+        "Ornamen bunga"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-DOVE-GREY-44",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-dove-grey-44",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-44.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-44.webp"
+    ],
+    "description": "Dinding panel kayu dengan ukiran ornamen klasik berwarna abu-abu lembut. Permukaan halus tanpa serat terlihat, tepi rata dan kaki tidak tampak.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding simetris",
+        "Warna abu-abu pudar",
+        "Permukaan polos"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-DOVE-GREY-49",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-dove-grey-49",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-49.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-49.webp"
+    ],
+    "description": "Dinding berpanel dengan ukiran ornamen simetris dan relief melingkar. Permukaan berwarna abu-abu lembut seperti kapur, tanpa serat kayu terlihat karena tidak ada elemen kursi atau meja.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Klasik",
+      "highlights": [
+        "Ornamen ukir melingkar",
+        "Panel dinding vertikal",
+        "Warna abu-abu lembut",
+        "Detail relief simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-DOVE-GREY-7",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-dove-grey-7",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-7.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-dove-grey-7.webp"
+    ],
+    "description": "Dinding dengan panel ukiran ornamen klasik berwarna abu-abu lembut, menampilkan detail relief yang rumit dan simetris. Permukaan halus tanpa serat kayu terlihat, serta tidak ada kaki yang tampak karena merupakan struktur dinding.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran barok",
+        "Panel dinding vertikal",
+        "Lukisan dinding abu-abu",
+        "Struktur dinding tanpa kaki"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PALE-ALABASTER-18",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-pale-alabaster-18",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-pale-alabaster-18.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-pale-alabaster-18.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding vertikal",
+        "Tiang kolom dekoratif",
+        "Korona langit-langit"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
