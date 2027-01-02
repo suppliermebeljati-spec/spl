@@ -14580,6 +14580,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-WARM-IVORY-221",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-warm-ivory-221",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-221.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-221.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Warna krem lembut",
+        "Permukaan halus",
+        "Bentuk simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-WARM-IVORY-222",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-warm-ivory-222",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-222.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-222.webp"
+    ],
+    "description": "Dinding ini menampilkan panel ukiran ornamen klasik dengan tepi melengkung dan detail rumit. Permukaannya berwarna krem lembut, menciptakan kesan elegan tanpa serat kayu yang terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran halus",
+        "Warna krem lembut",
+        "Bentuk melengkung",
+        "Detail simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-WARM-IVORY-223",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-warm-ivory-223",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-223.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-223.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Bentuk geometris simetris",
+        "Warna krem lembut",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-WARM-IVORY-224",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-warm-ivory-224",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-224.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-224.webp"
+    ],
+    "description": "Dinding dengan panel ornamen klasik berwarna krem lembut, menampilkan ukiran rumit dan simetris. Tidak ada elemen kursi atau furnitur terlihat dalam gambar.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen dinding bergaya rococo",
+        "Warna dinding krem hangat",
+        "Panel kayu berlapis di bawah",
+        "Tidak ada kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-WARM-IVORY-225",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-warm-ivory-225",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-225.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-warm-ivory-225.webp"
+    ],
+    "description": "Dinding dengan panel ukiran ornamen klasik berwarna krem lembut, tanpa serat kayu terlihat. Permukaan halus dan rata, dipadukan dengan lantai kayu jati berpolos.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Warna krem lembut",
+        "Permukaan halus",
+        "Lantai kayu polos"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
