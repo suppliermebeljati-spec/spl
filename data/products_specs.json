@@ -10953,6 +10953,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-SAND-LIMESTONE-89",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-89",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-89.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-89.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran halus dengan tepi melengkung dan ornamen floral yang rumit. Permukaan berwarna krem lembut, tanpa serat kayu terlihat karena tidak ada elemen furnitur.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral relief",
+        "Bentuk geometris simetris",
+        "Warna krem lembut",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-SAND-LIMESTONE-90",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-90",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-90.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-90.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran klasik",
+        "Warna krem lembut",
+        "Permukaan halus",
+        "Tanpa kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-SAND-LIMESTONE-91",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-91",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-91.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-91.webp"
+    ],
+    "description": "Permukaan rata dengan ukiran ornamen klasik di tepi, tanpa serat kayu terlihat. Warna krem lembut dipadukan dengan kaki yang tidak tampak.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir klasik",
+        "Permukaan rata halus",
+        "Warna krem lembut",
+        "Tanpa kaki terlihat"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-SAND-LIMESTONE-92",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-92",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-92.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-sand-limestone-92.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran halus dengan ornamen klasik, berwarna krem lembut. Tidak ada elemen kayu atau kaki yang terlihat; hanya permukaan dinding dan lantai parket.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran rumit",
+        "Warna krem lembut",
+        "Panel dinding simetris",
+        "Lantai parket herringbone"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-286",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-286",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-286.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-286.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo yang halus, berwarna krem lembut seperti kapur. Permukaan rata tanpa serat kayu terlihat, dipadukan dengan tiang kolom vertikal dan lengkungan arsitektural.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral di atas panel",
+        "Tiang kolom bergaya klasik",
+        "Lengkungan arsitektural besar",
+        "Panel dinding simetris"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
