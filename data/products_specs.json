@@ -15240,6 +15240,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PARISIAN-GREIGE-51",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-parisian-greige-51",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-parisian-greige-51.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-parisian-greige-51.webp"
+    ],
+    "description": "Kursi ini memiliki desain minimalis dengan permukaan datar dan kaki ramping. Warna kayu alami terlihat hangat, tanpa ukiran atau detail tambahan yang mencolok.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Permukaan rata halus",
+        "Warna kayu alami",
+        "Tanpa hiasan dekoratif"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PUTTY-BEIGE-10",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-putty-beige-10",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-10.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-10.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris di bagian atas dan bawah. Permukaannya halus berwarna krem muda, tanpa serat kayu terlihat karena bukan furnitur.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding vertikal",
+        "Warna krem lembut",
+        "Bentuk geometris rapi"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PUTTY-BEIGE-14",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-putty-beige-14",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-14.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-14.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris, dipadukan dengan tiang kolom vertikal. Permukaannya halus berwarna krem muda seperti plester kapur, tanpa serat kayu terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Panel dinding terkotak",
+        "Tiang kolom vertikal",
+        "Warna krem lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PUTTY-BEIGE-30",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-putty-beige-30",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-30.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-30.webp"
+    ],
+    "description": "Dinding panel kayu dengan ukiran ornamen klasik Eropa, berwarna krem lembut seperti limewash. Permukaan halus tanpa serat terlihat, dipadukan dengan relief melengkung dan motif bunga.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ukiran ornamen klasik",
+        "Warna krem lembut",
+        "Permukaan halus",
+        "Relief melengkung"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-PUTTY-BEIGE-41",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-ukir-eropa-limewash-putty-beige-41",
+    "image": "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-41.webp",
+    "images": [
+      "images/wall-panel-klasik-ukir-eropa-limewash-putty-beige-41.webp"
+    ],
+    "description": "Permukaan dinding berukir dengan panel vertikal simetris, dihiasi ornamen floral dan medallion di tengah. Warna krem lembut menciptakan kesan elegan tanpa menonjolkan tekstur serat kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel ukiran klasik Eropa",
+        "Ornamen floral dan medallion",
+        "Warna krem lembut",
+        "Desain simetris vertikal"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
