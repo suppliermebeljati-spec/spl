@@ -12710,6 +12710,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-PARISIAN-GREIGE-311",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-parisian-greige-311",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-311.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-311.webp"
+    ],
+    "description": "Dinding ini menampilkan panel ukiran ornamen klasik dengan bentuk simetris dan tepi melengkung halus. Permukaannya berwarna abu-abu lembut seperti kapur, tanpa serat kayu yang terlihat.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral rumit",
+        "Bentuk geometris terstruktur",
+        "Warna netral monokrom",
+        "Permukaan halus tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-PARISIAN-GREIGE-312",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-parisian-greige-312",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-312.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-312.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran ornamen klasik dengan tepi melengkung dan detail relief rumit. Permukaan berwarna abu-abu lembut tanpa serat kayu terlihat, menciptakan kesan elegan dan timeless.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief halus",
+        "Bentuk geometris simetris",
+        "Warna netral monokrom",
+        "Detil ukiran klasik"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-PARISIAN-GREIGE-313",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-parisian-greige-313",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-313.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-313.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo, berwarna abu-abu lembut. Permukaan halus tanpa serat kayu terlihat, hanya detail relief yang menonjol di tepi dan sudut.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral rumit",
+        "Panel vertikal simetris",
+        "Warna netral monokrom",
+        "Detil ukiran timbul"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-PARISIAN-GREIGE-314",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-parisian-greige-314",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-314.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-314.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melengkung elegan",
+        "Bentuk geometris terstruktur",
+        "Warna netral monokromatik",
+        "Detail relief tiga dimensi"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-VENETIA-LIMEWASH-PARISIAN-GREIGE-315",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-venetia-limewash-parisian-greige-315",
+    "image": "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-315.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-venetia-limewash-parisian-greige-315.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo yang halus dan simetris. Permukaan berwarna abu-abu lembut seperti kapur, tanpa serat kayu terlihat karena tidak terbuat dari papan kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melingkar rumit",
+        "Panel vertikal tinggi",
+        "Bentuk geometris terstruktur",
+        "Warna netral monokrom"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
