@@ -15,7 +15,12 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
 import config
-from local_seo_builder import build_pdp_html, validate_no_base64_image
+from local_seo_builder import (
+    build_pdp_html,
+    detect_furniture_attributes,
+    slug_to_title,
+    validate_no_base64_image,
+)
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -68,7 +73,7 @@ def slugify_clean(text: str) -> str:
 def extract_number_from_filename(filename: str, fallback: int) -> int:
     """
     Ambil nomor asli di akhir nama file gambar jika ada
-    (misal 'wall-panel-klasik-124.webp' -> 124). Jika tidak ada, pakai fallback.
+    (misal 'wall-panel-klasik-129.webp' -> 129). Jika tidak ada, pakai fallback.
     """
     stem = Path(filename).stem
     m = re.search(r"(\d+)$", stem)
@@ -317,37 +322,49 @@ def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
 
 
 # ---------------------------------------------------------------------------
-# DRAFT REUSE & NEW POST
+# DRAFT REUSE & NEW POST (NO SCROLL)
 # ---------------------------------------------------------------------------
 def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
+    """
+    Langsung ambil URL edit Draft pertama dari halaman ?q=status%3Adraft
+    lalu navigasi dengan driver.get(href) — tanpa scroll naik-turun.
+    """
     driver.switch_to.default_content()
-    draft_xpaths = [
-        "//*[(normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draft' "
-        "or normalize-space(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'))='draf')]"
-        "/ancestor::*[contains(@class,'oqIa7e') or self::li or self::div[@role='listitem']][1]",
-        "//a[contains(@href,'/blog/post/edit/') and (ancestor::*[contains(., 'Draft')] or ancestor::*[contains(., 'Draf')])]",
-    ]
-    for xp in draft_xpaths:
-        for item in driver.find_elements(By.XPATH, xp):
-            try:
-                if not item.is_displayed():
-                    continue
-                driver.execute_script("arguments[0].scrollIntoView({block:'center'});", item)
-                time.sleep(0.3)
-                targets = item.find_elements(
-                    By.CSS_SELECTOR, "a[href*='/blog/post/edit/'], .azat, .wCHCXe"
-                )
-                target = targets[0] if targets else item
-                try:
-                    target.click()
-                except Exception:
-                    driver.execute_script("arguments[0].click();", target)
+    time.sleep(1.5)
+
+    links = driver.execute_script(
+        """
+        const out = [];
+        for (const a of document.querySelectorAll('a[href*="/blog/post/edit/"]')) {
+            const href = a.href || '';
+            if (href.includes('/blog/post/edit/')) {
+                out.push(href);
+            }
+        }
+        return out;
+        """
+    ) or []
+
+    if links:
+        target_url = links[0]
+        driver.get(target_url)
+        time.sleep(2.5)
+        if "/blog/post/edit/" in driver.current_url:
+            print(f"[OK] Draft dibuka langsung: {driver.current_url}")
+            return True
+
+    for el in driver.find_elements(By.CSS_SELECTOR, "a[href*='/blog/post/edit/']"):
+        try:
+            href = (el.get_attribute("href") or "").strip()
+            if "/blog/post/edit/" in href:
+                driver.get(href)
                 time.sleep(2.5)
                 if "/blog/post/edit/" in driver.current_url:
-                    print(f"[OK] Draft dibuka ulang: {driver.current_url}")
+                    print(f"[OK] Draft dibuka langsung: {driver.current_url}")
                     return True
-            except Exception:
-                continue
+        except Exception:
+            continue
+
     return False
 
 
@@ -560,7 +577,6 @@ def cut_editor_html_and_extract_url(driver: webdriver.Chrome, timeout: int = 35)
     if not raw_html or "googleusercontent.com" not in raw_html:
         raise RuntimeError("Timeout: URL googleusercontent.com tidak muncul di editor.")
 
-    # Prioritas href (resolusi penuh /s1600/ atau /s1376/), baru src
     m_href = re.search(
         r'href=["\'](https://[a-zA-Z0-9._-]*googleusercontent\.com/[^"\']+)["\']',
         raw_html,
@@ -698,7 +714,7 @@ def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
 
 
 # ---------------------------------------------------------------------------
-# LIVE PERMALINK & SCHEMA URL SYNC (100% KONSISTEN)
+# LIVE PERMALINK & SCHEMA URL SYNC
 # ---------------------------------------------------------------------------
 def get_live_permalink_url(driver: webdriver.Chrome, fallback_slug: str = "") -> str:
     driver.switch_to.default_content()
@@ -879,7 +895,7 @@ def click_update(driver: webdriver.Chrome) -> None:
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(
-        description="Sultan Klasik Furniture - Blogger Auto Upload v9.0 CLEAN REBUILD"
+        description="Sultan Klasik Furniture - Blogger Auto Upload v9.2 DIRECT LIVE URL"
     )
     parser.add_argument("--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan"))
     parser.add_argument("--limit", type=int, default=getattr(config, "BATCH_LIMIT", 50))
@@ -912,7 +928,7 @@ def main():
         return
 
     print("=" * 72)
-    print(" VERSI SCRIPT  : v9.0-CLEAN-REBUILD (UNIVERSAL + DRAFT-REUSE + LIVE-URL)")
+    print(" VERSI SCRIPT  : v9.2-DIRECT-LIVE-URL (UNIVERSAL + DRAFT-REUSE + NO-SCROLL)")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -935,7 +951,6 @@ def main():
         for idx, p in enumerate(files, start=1):
             print(f"\n[{idx}/{len(files)}] PROSES: {p.name}")
 
-            # Auto-restart driver jika Chrome sempat mati (mencegah WinError 10061 beruntun)
             if not is_driver_alive(driver):
                 print("[PERINGATAN] Koneksi Chrome terputus, membuka ulang browser...")
                 try:
@@ -965,44 +980,52 @@ def main():
                 img_url = upload_image_and_cut_https_url(driver, p, timeout=120)
                 print(f"[OK] URL gambar full: {img_url}")
 
-                # 3. Bangun HTML produk dari local_seo_builder.py
-                post_data = build_pdp_html(
-                    img_url=img_url,
-                    filename_or_path=str(p.resolve()),
-                    price=123,
-                )
-                assert_html_no_base64(post_data["html"])
+                # 3. Ambil kategori & nomor slug DULU agar URL asli tepat sejak awal
+                raw_slug_tmp, raw_title_tmp = slug_to_title(str(p.resolve()))
+                detected_tmp = detect_furniture_attributes(raw_title_tmp)
+                category_only = str(detected_tmp.get("category") or "Produk").strip()
 
-                # 4. Kategori dinamis untuk SEMUA produk & label HANYA kategori produk
-                category_only = str(post_data.get("category") or "Produk").strip()
-
-                # 5. Nomor slug diambil dari nomor di akhir nama file gambar agar konsisten
                 nomor_slug = extract_number_from_filename(p.name, fallback=len(history) + 1)
                 short_title = f"{category_only} {nomor_slug}"
                 expected_slug = slugify_clean(short_title)
+                ym = time.strftime("%Y/%m")
+                expected_live_url = f"https://www.furnituresultan.com/{ym}/{expected_slug}.html"
 
-                # --- TAHAP 1: Publish dengan judul pendek "{Kategori} {Nomor}" (kunci permalink) ---
-                print(f"[TAHAP 1] Publish kunci URL: {short_title} -> /{expected_slug}.html")
+                # 4. Bangun HTML produk LANGSUNG dengan post_url=expected_live_url
+                post_data = build_pdp_html(
+                    img_url=img_url,
+                    filename_or_path=str(p.resolve()),
+                    post_url=expected_live_url,
+                    price=123,
+                )
+                assert_html_no_base64(post_data["html"])
+                synced_html = sync_schema_urls(post_data["html"], expected_live_url)
+
+                # --- TAHAP 1: Publish dengan judul pendek "{Kategori} {Nomor}" + URL schema sudah benar ---
+                print(f"[TAHAP 1] Publish kunci URL: {short_title} -> {expected_live_url}")
                 fill_post_title(driver, short_title)
                 fill_post_labels(driver, category_only)
                 fill_search_description(driver, post_data["description"])
-                paste_html_to_editor(driver, post_data["html"])
+                paste_html_to_editor(driver, synced_html)
                 click_publish(driver)
 
-                # --- TAHAP 2: Buka ulang edit_url -> ambil live permalink -> sinkron schema & ganti judul asli -> Update ---
-                print(f"[TAHAP 2] Sinkron live URL schema & ganti judul asli: {post_data['title']}")
+                # --- TAHAP 2: Buka ulang edit_url -> cek live permalink -> sinkron ulang & ganti judul asli -> Update ---
+                print(f"[TAHAP 2] Update judul asli: {post_data['title']}")
                 driver.get(edit_url)
-                time.sleep(3)
+                time.sleep(3.5)
 
                 live_url = get_live_permalink_url(driver, fallback_slug=expected_slug)
-                final_html = sync_schema_urls(post_data["html"], live_url)
-                paste_html_to_editor(driver, final_html)
+                final_html = sync_schema_urls(synced_html, live_url)
+                if live_url != expected_live_url:
+                    print(f"[INFO] Live URL berbeda ({live_url}), menyinkronkan ulang schema...")
+                    paste_html_to_editor(driver, final_html)
 
                 GENERATED_HTML_DIR.mkdir(parents=True, exist_ok=True)
                 out_file = GENERATED_HTML_DIR / f"{post_data['slug']}.html"
                 out_file.write_text(final_html, encoding="utf-8")
 
                 fill_post_title(driver, post_data["title"])
+                fill_post_labels(driver, category_only)
                 click_update(driver)
 
                 history.add(p.name)
