@@ -7116,6 +7116,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-SAGE-STONE-124",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-sage-stone-124",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-124.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-124.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran halus dengan ornamen melingkar di bagian atas dan bawah. Permukaannya rata tanpa serat kayu terlihat, dipadukan dengan aksen relief vertikal yang rapi.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melingkar",
+        "Panel dinding",
+        "Relief vertikal",
+        "Warna lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-SAGE-STONE-125",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-sage-stone-125",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-125.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-125.webp"
+    ],
+    "description": "Dinding dengan panel ukiran halus berwarna hijau keabu-abuan, dipadukan lantai kayu bergerigi. Tidak ada elemen kursi atau kaki yang terlihat dalam gambar.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel dinding bergaya klasik",
+        "Ukiran ornamen melingkar",
+        "Lantai kayu herringbone",
+        "Warna hijau pudar lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-SAGE-STONE-126",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-sage-stone-126",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-126.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-126.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik berwarna hijau keabu-abuan, tanpa serat atau kaki terlihat. Permukaan halus dengan detail relief simetris yang menonjol di bagian tengah dan bawah.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief klasik",
+        "Warna hijau keabu-abuan",
+        "Permukaan halus",
+        "Simetri vertikal"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-SAGE-STONE-127",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-sage-stone-127",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-127.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-127.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief elegan",
+        "Bentuk geometris terstruktur",
+        "Warna netral monokromatik",
+        "Permukaan halus tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-REGENCE-PRANCIS-LIMEWASH-SAGE-STONE-128",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-regence-prancis-limewash-sage-stone-128",
+    "image": "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-128.webp",
+    "images": [
+      "images/wall-panel-klasik-regence-prancis-limewash-sage-stone-128.webp"
+    ],
+    "description": "Papan kayu utuh dengan ukiran ornamen klasik yang halus, dipadukan warna lembut seperti lilin. Permukaan rata tanpa serat terlihat jelas, didukung oleh struktur panel vertikal yang simetris.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir floral",
+        "Panel dinding bergaya regence",
+        "Warna pastel netral",
+        "Permukaan halus tanpa serat"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
