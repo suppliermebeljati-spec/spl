@@ -7884,6 +7884,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-DOVE-GREY-146",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-dove-grey-146",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-146.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-146.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen melingkar dan motif bunga. Permukaannya halus berwarna abu-abu muda, tanpa serat kayu terlihat karena tidak terbuat dari papan kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Warna abu-abu lembut",
+        "Struktur dinding panel",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-DOVE-GREY-147",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-dove-grey-147",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-147.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-147.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris dan garis vertikal yang rapi. Warna abu-abu lembut memberikan kesan elegan tanpa menonjolkan tekstur kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Garis vertikal halus",
+        "Warna netral lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-DOVE-GREY-148",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-dove-grey-148",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-148.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-148.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris dan lengkungan arsitektural. Warna abu-abu lembut menciptakan kesan elegan tanpa menonjolkan tekstur serat kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran barok halus",
+        "Lengkungan arsitektural dalam",
+        "Panel dinding terstruktur rapi",
+        "Warna monokromatik seragam"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-DOVE-GREY-149",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-dove-grey-149",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-149.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-149.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris dan lengkungan arsitektural. Permukaan halus berwarna abu-abu lembut, tanpa serat kayu terlihat karena tidak terbuat dari papan utuh.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok",
+        "Lengkungan arsitektural",
+        "Panel dinding terstruktur",
+        "Warna abu-abu monokrom"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-DOVE-GREY-150",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-dove-grey-150",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-150.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-dove-grey-150.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran ornamen klasik dengan detail relief rumit. Warna abu-abu lembut memberikan kesan elegan dan tenang pada ruang.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Warna abu-abu lembut",
+        "Panel dinding klasik",
+        "Detil ukiran halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
