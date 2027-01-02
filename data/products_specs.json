@@ -9639,6 +9639,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-111",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-111",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-111.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-111.webp"
+    ],
+    "description": "Permukaan kayu berwarna abu-abu lembut dengan ukiran ornamen klasik yang halus. Tidak terlihat serat, kaki, atau detail tambahan karena hanya menampilkan dinding panel.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief elegan",
+        "Warna abu-abu pudar",
+        "Struktur panel vertikal",
+        "Permukaan rata tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-112",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-112",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-112.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-112.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran Rococo yang halus, berwarna abu-abu lembut. Permukaan rata tanpa serat kayu terlihat, hanya ornamen relief dan garis-garis geometris yang menonjol.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melingkar rumit",
+        "Panel vertikal simetris",
+        "Warna abu-abu pudar",
+        "Permukaan halus tanpa tekstur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-113",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-113",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-113.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-113.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik berwarna abu-abu pudar, menampilkan detail relief simetris di setiap bagian. Permukaan halus tanpa serat kayu terlihat, dipadukan dengan aksen dekoratif yang menonjolkan gaya arsitektural lama.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief simetris",
+        "Warna abu-abu lembut",
+        "Permukaan halus tanpa tekstur",
+        "Bentuk geometris terstruktur"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-114",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-114",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-114.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-114.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran halus dengan motif oval dan ornamen rococo, dipadukan warna abu-abu lembut. Tidak ada elemen kursi atau furnitur terlihat dalam gambar ini.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen oval simetris",
+        "Ukiran dinding klasik",
+        "Warna abu-abu lembut",
+        "Panel kayu terukir"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-115",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-115",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-115.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-115.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ornamen Rococo, dicat dalam warna abu-abu pudar. Permukaan halus tanpa serat kayu terlihat karena lapisan cat tebal menutupi seluruh permukaan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Bentuk oval simetris",
+        "Warna abu-abu lembut",
+        "Permukaan rata dan halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
