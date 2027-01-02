@@ -8980,6 +8980,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-SAGE-STONE-287",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-sage-stone-287",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-287.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-287.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen simetris, dua nichen melengkung di sisi, dan panel persegi panjang di tengah. Warna dinding abu-abu muda lembut menciptakan kesan tenang dan elegan.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir barok",
+        "Niche melengkung",
+        "Panel dinding vertikal",
+        "Warna abu-abu lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-SAGE-STONE-288",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-sage-stone-288",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-288.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-288.webp"
+    ],
+    "description": "Dinding dengan panel ukiran klasik berwarna hijau keabu-abuan, tanpa elemen kaki atau serat kayu terlihat. Permukaan halus dengan detail ornamen simetris di bagian atas dan bawah setiap panel.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel dinding berukir",
+        "Warna hijau pudar lembut",
+        "Bentuk arkaik di kedua sisi",
+        "Ornamen floral klasik"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-SAGE-STONE-289",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-sage-stone-289",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-289.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-289.webp"
+    ],
+    "description": "Dinding dihiasi panel ukiran ornamen klasik dengan lengkungan simetris dan detail relief rumit. Permukaan berwarna lembut seperti batu kapur, tanpa serat kayu terlihat karena bukan objek kayu.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melengkung di atas",
+        "Panel dinding berukir",
+        "Warna abu-abu muda",
+        "Tidak ada kaki"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-SAGE-STONE-290",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-sage-stone-290",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-290.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-290.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Panel dinding ukir arsitektural",
+        "Warna hijau sage lembut",
+        "Ornamen renaissance klasik",
+        "Tidak ada kaki atau struktur pendukung"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-RENAISSANCE-EROPA-LIMEWASH-SAGE-STONE-291",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-renaissance-eropa-limewash-sage-stone-291",
+    "image": "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-291.webp",
+    "images": [
+      "images/wall-panel-klasik-renaissance-eropa-limewash-sage-stone-291.webp"
+    ],
+    "description": "Kursi ini menampilkan panel dinding dengan ukiran ornamen klasik dan dua nisan melengkung di tengah. Dindingnya berwarna hijau keabu-abuan lembut, dengan detail relief halus yang menonjolkan tekstur arsitektural Eropa.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melengkung",
+        "Panel dinding terukir",
+        "Nisan simetris",
+        "Warna netral elegan"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
