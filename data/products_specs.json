@@ -11283,6 +11283,116 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-297",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-297",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-297.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-297.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo, menampilkan bentuk simetris dan tepi melengkung yang halus. Permukaannya berwarna krem lembut tanpa serat kayu terlihat, serta tidak memiliki kaki karena merupakan elemen dinding.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral rumit",
+        "Panel vertikal terukir",
+        "Bentuk lengkungan elegan",
+        "Warna krem netral"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-298",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-298",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-298.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-298.webp"
+    ],
+    "description": "Dinding dengan panel ukiran ornamen klasik berwarna krem lembut, menampilkan detail relief rumit tanpa serat kayu terlihat. Permukaan halus dan rata dengan tepi melengkung simetris serta kaki tidak tampak karena fokus pada dinding.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir rumit",
+        "Warna krem lembut",
+        "Permukaan halus rata",
+        "Bentuk melengkung simetris"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-299",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-299",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-299.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-299.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen rumit dan garis vertikal yang halus. Permukaannya berwarna krem lembut, tanpa serat kayu terlihat karena tidak terbuat dari papan utuh.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief rumit",
+        "Garis vertikal simetris",
+        "Bentuk lengkungan arsitektural",
+        "Warna krem lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-300",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-300",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-300.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-300.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo, menampilkan warna krem lembut dan tekstur halus tanpa serat kayu terlihat. Bentuknya simetris dengan lengkungan arsitektural yang elegan serta tepi terukir rumit.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen floral melengkung",
+        "Kolom vertikal bergaris",
+        "Lengkungan arsitektural",
+        "Panel dinding terukir"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-TRAVERTINE-CREAM-301",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-301",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-301.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-travertine-cream-301.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukiran rumit",
+        "Warna krem lembut",
+        "Bentuk simetris",
+        "Permukaan halus"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
