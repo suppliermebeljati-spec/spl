@@ -221,7 +221,7 @@ def clear_editor_content(driver: webdriver.Chrome) -> None:
 
 def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
     """
-    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman daftar postingan Blogger.
+    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman filter Draft Blogger.
     Jika ketemu, langsung diklik agar bisa diedit menjadi postingan baru.
     """
     driver.switch_to.default_content()
@@ -764,7 +764,6 @@ def get_live_permalink_url(driver: webdriver.Chrome) -> str:
     """
     driver.switch_to.default_content()
     try:
-        # Buka panel Permalink jika belum terbuka
         toggle_xpath = (
             "//*[@role='button' or self::div or self::span]["
             "normalize-space(.)='Permalink' or normalize-space(.)='Tautan permanen']"
@@ -775,14 +774,12 @@ def get_live_permalink_url(driver: webdriver.Chrome) -> str:
                 time.sleep(1)
                 break
 
-        # Cari teks/link URL blog di dalam panel kanan
         links = driver.find_elements(By.CSS_SELECTOR, "a[href*='furnituresultan.com']")
         for a in links:
             href = (a.get_attribute("href") or "").strip()
             if href and ".html" in href and "blogger.com" not in href:
                 return href
 
-        # Fallback: cari pola URL di dalam teks halaman panel Permalink
         match = re.search(
             r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[a-zA-Z0-9_-]+\.html",
             driver.page_source,
@@ -803,7 +800,6 @@ def replace_schema_urls(html_content: str, old_slug: str, live_url: str) -> str:
         return html_content
 
     updated = html_content
-    # Ganti pola URL postingan lama yang berakhiran .html#product, .html#image-1, atau .html
     pattern = re.compile(
         r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/"
         + re.escape(old_slug)
@@ -811,7 +807,6 @@ def replace_schema_urls(html_content: str, old_slug: str, live_url: str) -> str:
     )
     updated = pattern.sub(live_url, updated)
 
-    # Jika tidak cocok dengan old_slug, tetap ganti URL itemid="#product", itemid="#image-1", dan itemprop="url" di offers
     if updated == html_content:
         updated = re.sub(
             r'(itemid=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"#]+\.html(#product")',
@@ -975,7 +970,7 @@ def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.6 Live Permalink Schema Sync + Slug Then Title + Draft Reuse"
+        description="Blogger Selenium Auto Upload - v7.7 Draft URL + Wall Panel Klasik + Live URL Schema"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -1012,7 +1007,7 @@ def main():
         return
 
     print("=" * 72)
-    print(" VERSI SCRIPT  : v7.6-LIVE-URL-SCHEMA + SLUG-THEN-TITLE + DRAFT-REUSE")
+    print(" VERSI SCRIPT  : v7.7-DRAFT-URL + WALL-PANEL-KLASIK + LIVE-URL-SCHEMA")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -1022,12 +1017,13 @@ def main():
     run_profile = prepare_temp_profile(master_dir, args.profile)
     driver = None
     posts_url = f"https://www.blogger.com/blog/posts/{blog_id}"
+    drafts_url = f"https://www.blogger.com/blog/posts/{blog_id}?q=status%3Adraft"
     sukses = 0
     gagal = 0
 
     try:
         driver = create_driver(run_profile, show_browser=args.show_browser)
-        driver.get(posts_url)
+        driver.get(drafts_url)
         time.sleep(2)
         accept_cookies_recursive(driver)
         wait_for_blogger_login(driver, blog_id, wait_seconds=args.login_wait)
@@ -1036,8 +1032,8 @@ def main():
         for idx, p in enumerate(files, start=1):
             print(f"\n[{idx}/{len(files)}] PROSES: {p.name}")
             try:
-                if f"/blog/posts/{blog_id}" not in driver.current_url:
-                    driver.get(posts_url)
+                if "status%3adraft" not in driver.current_url.lower():
+                    driver.get(drafts_url)
                     time.sleep(2.5)
                     accept_cookies_recursive(driver)
 
@@ -1058,7 +1054,7 @@ def main():
                 )
                 assert_html_no_base64(post_data["html"])
 
-                category_only = post_data.get("category", "Produk").strip()
+                category_only = "Wall Panel Klasik"
 
                 # --- TAHAP 1: Judul pendek "{Kategori} {Nomor}" -> Publish untuk mengunci URL ---
                 nomor_url = len(history) + 1
@@ -1104,7 +1100,7 @@ def main():
                 gagal += 1
                 print(f"[GAGAL] {p.name} -> {err}")
                 try:
-                    driver.get(posts_url)
+                    driver.get(drafts_url)
                     time.sleep(2)
                 except Exception:
                     pass
