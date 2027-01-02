@@ -9530,6 +9530,115 @@
     }
   },
   {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-106",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-106",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-106.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-106.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ornamen rococo, dicat abu-abu pudar. Permukaan halus tanpa serat kayu terlihat, hanya detail ukiran relief yang menonjol.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen oval tengah",
+        "Panel vertikal simetris",
+        "Warna abu-abu lembut"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-107",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-107",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-107.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-107.webp"
+    ],
+    "description": "Dinding panel bergaya klasik dengan ukiran ornamen Rococo yang halus dan simetris. Permukaannya berwarna abu-abu lembut seperti lilin, tanpa serat kayu terlihat karena lapisan cat tebal menutupi seluruh detail.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melingkar rumit",
+        "Bentuk geometris terstruktur",
+        "Warna abu-abu lembut",
+        "Lapisan cat tebal"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-108",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-108",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-108.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-108.webp"
+    ],
+    "description": "Dinding dihiasi panel kayu dengan ukiran ornamen klasik berwarna abu-abu lembut. Permukaan halus tanpa serat terlihat, dipadukan dengan lantai kayu berpolos herringbone.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen ukir rococo",
+        "Panel dinding vertikal",
+        "Warna abu-abu lembut",
+        "Lantai herringbone"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-109",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-109",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-109.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-109.webp"
+    ],
+    "description": "Dinding panel dengan ukiran ornamen klasik berwarna abu-abu lembut, menampilkan bentuk simetris dan tepi melengkung. Tidak terlihat serat kayu atau kaki karena permukaan dinding yang halus.",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen melengkung arsitektural",
+        "Warna abu-abu lembut",
+        "Permukaan halus tanpa tekstur",
+        "Simetri visual terencana"
+      ]
+    }
+  },
+  {
+    "code": "WALL-PANEL-KLASIK-ROCOCO-LOUIS-XV-LIMEWASH-DOVE-GREY-110",
+    "spec_version": 2,
+    "filename": "wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-110",
+    "image": "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-110.webp",
+    "images": [
+      "images/wall-panel-klasik-rococo-louis-xv-limewash-dove-grey-110.webp"
+    ],
+    "description": "",
+    "category": "wall panel",
+    "base_price_idr": 0,
+    "specs": {
+      "material": "Kayu Jati Solid",
+      "style": "Slab",
+      "highlights": [
+        "Ornamen relief barok",
+        "Bingkai oval dekoratif",
+        "Panel dinding terstruktur",
+        "Warna lilah lembut"
+      ]
+    }
+  },
+  {
     "code": "WALL-PANEL-KLASIK-UKIR-EROPA-LIMEWASH-SAND-LIMESTONE-1",
     "spec_version": 2,
     "filename": "wall-panel-klasik-ukir-eropa-limewash-sand-limestone-1",
