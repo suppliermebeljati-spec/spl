@@ -55,6 +55,13 @@ def save_history(history: set) -> None:
     )
 
 
+def slugify_simple(text: str) -> str:
+    """Ubah 'Wall Panel Klasik 62' -> 'wall-panel-klasik-62'."""
+    s = (text or "").lower().strip()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-")
+
+
 def prepare_temp_profile(master_dir: Path, profile_key: str) -> Path:
     temp_root = getattr(config, "TEMP_PROFILE_ROOT", Path(r"C:\Temp\skf_chrome_runs"))
     temp_root.mkdir(parents=True, exist_ok=True)
@@ -221,7 +228,7 @@ def clear_editor_content(driver: webdriver.Chrome) -> None:
 
 def try_open_existing_draft(driver: webdriver.Chrome) -> bool:
     """
-    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman daftar postingan Blogger.
+    Mencari postingan berstatus 'Draft' atau 'Draf' di halaman filter Draft Blogger.
     Jika ketemu, langsung diklik agar bisa diedit menjadi postingan baru.
     """
     driver.switch_to.default_content()
@@ -342,7 +349,6 @@ def open_existing_draft_or_create_new(
 
 
 def open_upload_from_computer(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
-    # Tutup sisa menu/overlay lama jika ada
     driver.switch_to.default_content()
     try:
         ActionChains(driver).send_keys(Keys.ESCAPE).perform()
@@ -765,76 +771,82 @@ def fill_search_description(driver: webdriver.Chrome, description: str) -> None:
         pass
 
 
-def get_live_permalink_url(driver: webdriver.Chrome) -> str:
+def get_live_permalink_url(
+    driver: webdriver.Chrome, fallback_short_title: str = ""
+) -> str:
     """
-    Membuka panel 'Permalink' di sisi kanan editor Blogger (jika tertutup)
-    dan mengambil URL asli postingan yang sudah dipublikasikan.
+    1. Cari link https://www.furnituresultan.com/YYYY/MM/...html di halaman edit Blogger
+       (membuka panel Permalink hanya jika belum ada link yang terlihat).
+    2. Jika belum ketemu, klik panel Permalink lalu scan ulang.
+    3. Jika masih kosong, bangun URL akurat dari judul sementara Tahap 1
+       (contoh: 'Wall Panel Klasik 62' -> '.../2027/01/wall-panel-klasik-62.html').
     """
     driver.switch_to.default_content()
+    pattern_url = re.compile(
+        r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[a-zA-Z0-9_-]+\.html"
+    )
+
+    def _scan_url() -> str:
+        for a in driver.find_elements(By.CSS_SELECTOR, "a[href*='furnituresultan.com']"):
+            href = (a.get_attribute("href") or "").strip()
+            if pattern_url.fullmatch(href):
+                return href
+        matches = pattern_url.findall(driver.page_source)
+        for m in matches:
+            if "/p/" not in m:
+                return m
+        return ""
+
+    found = _scan_url()
+    if found:
+        return found
+
     try:
         toggle_xpath = (
             "//*[@role='button' or self::div or self::span]["
-            "normalize-space(.)='Permalink' or normalize-space(.)='Tautan permanen']"
+            "contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'permalink') "
+            "or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'tautan permanen')]"
         )
         for t in driver.find_elements(By.XPATH, toggle_xpath):
             if t.is_displayed():
                 driver.execute_script("arguments[0].click();", t)
-                time.sleep(1)
+                time.sleep(1.5)
                 break
-
-        links = driver.find_elements(By.CSS_SELECTOR, "a[href*='furnituresultan.com']")
-        for a in links:
-            href = (a.get_attribute("href") or "").strip()
-            if href and ".html" in href and "blogger.com" not in href:
-                return href
-
-        match = re.search(
-            r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[a-zA-Z0-9_-]+\.html",
-            driver.page_source,
-        )
-        if match:
-            return match.group(0)
+        found = _scan_url()
+        if found:
+            return found
     except Exception as e:
-        print(f"[PERINGATAN] Gagal mengambil live permalink: {e}")
+        print(f"[PERINGATAN] Gagal klik panel Permalink: {e}")
+
+    if fallback_short_title:
+        ym = time.strftime("%Y/%m")
+        return f"https://www.furnituresultan.com/{ym}/{slugify_simple(fallback_short_title)}.html"
+
     return ""
 
 
 def replace_schema_urls(html_content: str, old_slug: str, live_url: str) -> str:
     """
-    Mengganti semua URL itemid / offer url di HTML schema dengan live URL asli
-    tanpa mengubah slug gambar, judul, maupun SKU.
+    Mengganti SEMUA kemunculan URL postingan lama (.html, .html#product, .html#image-*)
+    di dalam HTML schema menjadi live_url asli tanpa menyentuh URL gambar googleusercontent.com.
     """
     if not live_url:
         return html_content
 
-    updated = html_content
-    pattern = re.compile(
-        r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/"
-        + re.escape(old_slug)
-        + r"\.html(?=#product|#image-\d+|[\"'\s>])"
-    )
-    updated = pattern.sub(live_url, updated)
+    def _repl(match: re.Match) -> str:
+        suffix = match.group(1) or ""
+        return f"{live_url}{suffix}"
 
-    if updated == html_content:
-        updated = re.sub(
-            r'(itemid=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"#]+\.html(#product")',
-            rf"\1{live_url}\2",
-            updated,
-        )
-        updated = re.sub(
-            r'(itemid=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"#]+\.html(#image-\d+")',
-            rf"\1{live_url}\2",
-            updated,
-        )
-        updated = re.sub(
-            r'(<link\s+itemprop="url"\s+href=")https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[^"]+\.html(")',
-            rf"\1{live_url}\2",
-            updated,
-        )
+    updated = re.sub(
+        r"https://(?:www\.)?furnituresultan\.com/\d{4}/\d{2}/[a-zA-Z0-9_-]+\.html(#product|#image-\d+)?",
+        _repl,
+        html_content,
+    )
     return updated
 
 
 def paste_html_to_editor(driver: webdriver.Chrome, html_content: str) -> None:
+    driver.switch_to.default_content()
     ensure_html_view(driver)
 
     injected = driver.execute_script(
@@ -978,7 +990,7 @@ def click_update(driver: webdriver.Chrome, wait: WebDriverWait) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Blogger Selenium Auto Upload - v7.8 Draft URL + Wall Panel Klasik + Timeout 120 + Live URL Schema"
+        description="Blogger Selenium Auto Upload - v7.9 Accurate Live URL Schema + Slug Then Title + Draft Reuse"
     )
     parser.add_argument(
         "--profile", default=getattr(config, "ACTIVE_PROFILE_KEY", "sultan")
@@ -1015,7 +1027,7 @@ def main():
         return
 
     print("=" * 72)
-    print(" VERSI SCRIPT  : v7.8-DRAFT-URL + WALL-PANEL-KLASIK + ESC-RESET + T120")
+    print(" VERSI SCRIPT  : v7.9-ACCURATE-LIVE-URL + DRAFT-URL + ESC-RESET + T120")
     print(f" Profil aktif  : {args.profile} -> {master_dir}")
     print(f" BLOG_ID       : {blog_id}")
     print(f" Total antrian : {len(files)} gambar (ANTI-BASE64 aktif)")
@@ -1079,11 +1091,19 @@ def main():
                 driver.get(edit_url)
                 time.sleep(3)
 
-                live_url = get_live_permalink_url(driver)
+                live_url = get_live_permalink_url(
+                    driver, fallback_short_title=short_title_for_slug
+                )
                 final_html = post_data["html"]
                 if live_url:
-                    print(f"[OK] Live Permalink terdeteksi: {live_url}")
-                    final_html = replace_schema_urls(final_html, post_data["slug"], live_url)
+                    print(f"[OK] Live Permalink dipakai untuk schema: {live_url}")
+                    final_html = replace_schema_urls(
+                        final_html, post_data["slug"], live_url
+                    )
+                    if post_data["slug"] in final_html and live_url not in final_html:
+                        print(
+                            "[PERINGATAN] URL schema belum terganti, cek format HTML dari local_seo_builder."
+                        )
                     paste_html_to_editor(driver, final_html)
                 else:
                     print("[INFO] Live Permalink tidak terdeteksi, mempertahankan HTML awal.")
